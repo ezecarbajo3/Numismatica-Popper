@@ -2354,7 +2354,7 @@
     "group_id": "pe-sol-fauna-2018",
     "group_label": "Fauna 2018",
     "reference": "KM# 410",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 391,
@@ -2370,7 +2370,9 @@
     "group_id": "pe-sol-fauna-2017",
     "group_label": "Fauna 2017",
     "reference": "KM# 404",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-11-30T22:59:27.233230+00:00"
   },
   {
     "id": 392,
@@ -2386,7 +2388,7 @@
     "group_id": "pe-sol-fauna-2019",
     "group_label": "Fauna 2019",
     "reference": "KM# 415",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 393,
@@ -2419,7 +2421,9 @@
     "group_id": "pe-sol-fauna-2019",
     "group_label": "Fauna 2019",
     "reference": "KM# 417",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-11-30T22:59:27.233230+00:00"
   },
   {
     "id": 395,
@@ -2452,7 +2456,9 @@
     "group_id": "pe-sol-fauna-2018",
     "group_label": "Fauna 2018",
     "reference": "KM# 412",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-11-30T22:59:27.233230+00:00"
   },
   {
     "id": 397,
@@ -2485,7 +2491,9 @@
     "group_id": "pe-sol-fauna-2018",
     "group_label": "Fauna 2018",
     "reference": "KM# 411",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-11-30T22:59:27.233230+00:00"
   },
   {
     "id": 399,
