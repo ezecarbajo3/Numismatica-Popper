@@ -7720,7 +7720,7 @@
   },
   {
     "id": 973,
-    "cantidad": 1,
+    "cantidad": 0,
     "title": "Blister 1 y 10 Dinar 1976 FAO",
     "country": "Yugoslavia",
     "metal": "Cuproníquel",
@@ -7737,7 +7737,9 @@
     "reference": "KM# 61 / 63",
     "mintage": 500000,
     "commemorates": "FAO (Organización de las Naciones Unidas para la Alimentación y la Agricultura)",
-    "description": "Emisión conmemorativa de la FAO. De cada ejemplar se hicieron tan solo 500.000 unidades. Blister FAO."
+    "description": "Emisión conmemorativa de la FAO. De cada ejemplar se hicieron tan solo 500.000 unidades. Blister FAO.",
+    "status": "sold",
+    "soldAt": "2026-11-30T22:56:01.405491+00:00"
   },
   {
     "id": 982,
