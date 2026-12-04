@@ -676,7 +676,9 @@
     "peso": 3.3,
     "diametro": 20,
     "description": "",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
     "id": 128,
@@ -4308,7 +4310,9 @@
     "description": "limpiada",
     "group_id": "ar-2centavos-1940",
     "group_label": "2 Centavos 1940",
-    "reference": "CJ# 175"
+    "reference": "CJ# 175",
+    "status": "sold",
+    "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
     "id": 631,
@@ -4338,7 +4342,9 @@
     "description": "limpiada",
     "group_id": "ar-2centavos-1941",
     "group_label": "2 Centavos 1941",
-    "reference": "CJ# 176"
+    "reference": "CJ# 176",
+    "status": "sold",
+    "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
     "id": 633,
@@ -4518,7 +4524,9 @@
     "description": "limpiada",
     "group_id": "ar-2centavos-1949",
     "group_label": "2 Centavos 1949",
-    "reference": "CJ# 183"
+    "reference": "CJ# 183",
+    "status": "sold",
+    "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
     "id": 651,
