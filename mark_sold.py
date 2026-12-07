@@ -59,7 +59,7 @@ def parse_sales_text(text):
             elif motivo.upper() in coin_map:
                 cid = coin_map[motivo.upper()]['id']
             else:
-                id_m = re.search(r'\b([A-Za-z]?\d{1,5})\b', motivo)
+                id_m = re.search(r'\b((?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d{1,5})\b', motivo)
                 if id_m:
                     m_val = id_m.group(1).upper()
                     if (int(m_val) if m_val.isdigit() else m_val) in coin_map:
@@ -78,8 +78,8 @@ def parse_sales_text(text):
             continue
 
         # 2. Patrón clásico por ID
-        m1 = re.match(r'^(?:id\s+)?(?P<id>[A-Za-z]?\d+)\s+(?:a\s+|por\s+)?(?P<price>[$]?\d+(?:[\.,]\d+)?(?:\s*(?:usd|dolar(?:es)?))?)\s+(?P<clients>.+)$', line_clean, re.IGNORECASE)
-        m2 = re.match(r'^(?:id\s+)?(?P<id>[A-Za-z]?\d+)\s+(?P<clients>.+?)\s+(?:a\s+|por\s+)?(?P<price>[$]?\d+(?:[\.,]\d+)?(?:\s*(?:usd|dolar(?:es)?))?)$', line_clean, re.IGNORECASE)
+        m1 = re.match(r'^(?:id\s+)?(?P<id>(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+)\s+(?:a\s+|por\s+)?(?P<price>[$]?\d+(?:[\.,]\d+)?(?:\s*(?:usd|dolar(?:es)?))?)\s+(?P<clients>.+)$', line_clean, re.IGNORECASE)
+        m2 = re.match(r'^(?:id\s+)?(?P<id>(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+)\s+(?P<clients>.+?)\s+(?:a\s+|por\s+)?(?P<price>[$]?\d+(?:[\.,]\d+)?(?:\s*(?:usd|dolar(?:es)?))?)$', line_clean, re.IGNORECASE)
         m = m1 or m2
         if m:
             raw_id = m.group('id').upper()
@@ -92,7 +92,7 @@ def parse_sales_text(text):
             continue
 
         # 3. Sub-pattern / IDs que realmente existan en coins.json
-        id_matches = re.findall(r'\b(?:id\s*)?([A-Za-z]?\d{1,5})\b', line_clean, re.IGNORECASE)
+        id_matches = re.findall(r'\b(?:id\s*)?((?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d{1,5})\b', line_clean, re.IGNORECASE)
         for mid in id_matches:
             raw_id = mid.upper()
             lookup_key = int(raw_id) if raw_id.isdigit() else raw_id
@@ -176,6 +176,13 @@ def main():
         status = coin.get('status', '')
         
         if not args.mark_available:
+            # En subasta: bloqueada para cualquier otra venta. Solo la resolución de la
+            # subasta (POPPER_PERMITIR_SUBASTA=1) puede venderla.
+            if coin.get('subasta') and os.environ.get('POPPER_PERMITIR_SUBASTA') != '1':
+                verification_errors.append(
+                    f"ID {cid} ({title}) está EN SUBASTA hasta {coin['subasta'].get('hasta', '?')}: "
+                    "no se puede vender por otro medio. Se resuelve desde el widget (Robot > Subastas).")
+                continue
             if status == 'sold':
                 current_stock = 0
             else:
@@ -208,6 +215,7 @@ def main():
             if 'soldAt' in coin:
                 del coin['soldAt']
             coin['cantidad'] = max(1, req_qty)
+            coin.pop('subasta', None)
             updated_coins.append((coin, "available", coin['cantidad'], req_qty))
         else:
             # Marcar como vendido o reducir stock
@@ -217,6 +225,8 @@ def main():
                 current_stock = int(coin.get('cantidad', 1))
                 
             new_stock = max(0, current_stock - req_qty)
+            # Vendida en su subasta: deja de estar en subasta (con stock > 1 vuelve a la venta).
+            coin.pop('subasta', None)
             
             if new_stock == 0:
                 coin['status'] = 'sold'

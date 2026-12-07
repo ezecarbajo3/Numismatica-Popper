@@ -124,15 +124,15 @@
     "soldAt": "2026-10-22T01:27:27.575966+00:00"
   },
   {
-    "id": 18,
+    "id": "AR21",
     "title": "2 Centavos 1890",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1890,
     "price": "2.5 USD",
     "images": [
-      "images/18A.jpeg",
-      "images/18B.jpeg"
+      "images/AR21A.jpeg",
+      "images/AR21B.jpeg"
     ],
     "reference": "CJ# 31",
     "grade": "Bueno",
@@ -144,15 +144,15 @@
     "group_label": "2 Centavos 1890"
   },
   {
-    "id": 19,
+    "id": "AR17",
     "title": "2 Centavos 1891",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1891,
     "price": "3 USD",
     "images": [
-      "images/19A.jpeg",
-      "images/19B.jpeg"
+      "images/AR17A.jpeg",
+      "images/AR17B.jpeg"
     ],
     "reference": "CJ# 32",
     "grade": "Bueno",
@@ -638,15 +638,15 @@
     "soldAt": "2026-10-21T12:43:07.594870+00:00"
   },
   {
-    "id": 113,
+    "id": "AR1",
     "title": "2 Centavos 1944",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1944,
     "price": "20 USD",
     "images": [
-      "images/113A.jpeg",
-      "images/113B.jpeg"
+      "images/AR1A.jpeg",
+      "images/AR1B.jpeg"
     ],
     "reference": "CJ# 178",
     "grade": "Excelente",
@@ -3598,15 +3598,15 @@
     }
   },
   {
-    "id": 548,
+    "id": "AR7",
     "title": "2 Centavos 1883",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1883,
     "price": "8 USD",
     "images": [
-      "images/548A.jpeg",
-      "images/548B.jpeg"
+      "images/AR7A.jpeg",
+      "images/AR7B.jpeg"
     ],
     "reference": "CJ# 25",
     "grade": "Muy Bueno -",
@@ -4239,27 +4239,27 @@
     "soldAt": "2026-10-26T23:44:09.820724+00:00"
   },
   {
-    "id": 618,
+    "id": "AR2",
     "title": "Centavo 1944",
     "country": "Argentina",
     "year": 1944,
     "price": "2 USD",
     "images": [
-      "images/618A.jpeg",
-      "images/618B.jpeg"
+      "images/AR2A.jpeg",
+      "images/AR2B.jpeg"
     ],
     "description": "marron",
     "reference": "CJ# 191"
   },
   {
-    "id": 627,
+    "id": "AR12",
     "title": "2 Centavos 1939",
     "country": "Argentina",
     "year": 1939,
     "price": "1 USD",
     "images": [
-      "images/627A.jpeg",
-      "images/627B.jpeg"
+      "images/AR12A.jpeg",
+      "images/AR12B.jpeg"
     ],
     "description": "limpiada",
     "group_id": "ar-2centavos-1939",
@@ -4267,14 +4267,14 @@
     "reference": "CJ# 174"
   },
   {
-    "id": 628,
+    "id": "AR3",
     "title": "2 Centavos 1939",
     "country": "Argentina",
     "year": 1939,
     "price": "1.5 USD",
     "images": [
-      "images/628A.jpeg",
-      "images/628B.jpeg"
+      "images/AR3A.jpeg",
+      "images/AR3B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1939",
@@ -4283,14 +4283,14 @@
     "cantidad": 1
   },
   {
-    "id": 629,
+    "id": "AR11",
     "title": "2 Centavos 1939",
     "country": "Argentina",
     "year": 1939,
     "price": "2 USD",
     "images": [
-      "images/629A.jpeg",
-      "images/629B.jpeg"
+      "images/AR11A.jpeg",
+      "images/AR11B.jpeg"
     ],
     "description": "brillo original",
     "group_id": "ar-2centavos-1939",
@@ -4315,14 +4315,14 @@
     "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
-    "id": 631,
+    "id": "AR5",
     "title": "2 Centavos 1940",
     "country": "Argentina",
     "year": 1940,
     "price": "1.5 USD",
     "images": [
-      "images/631A.jpeg",
-      "images/631B.jpeg"
+      "images/AR5A.jpeg",
+      "images/AR5B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1940",
@@ -4347,14 +4347,14 @@
     "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
-    "id": 633,
+    "id": "AR10",
     "title": "2 Centavos 1941",
     "country": "Argentina",
     "year": 1941,
     "price": "1.5 USD",
     "images": [
-      "images/633A.jpeg",
-      "images/633B.jpeg"
+      "images/AR10A.jpeg",
+      "images/AR10B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1941",
@@ -4362,14 +4362,14 @@
     "reference": "CJ# 176"
   },
   {
-    "id": 634,
+    "id": "AR9",
     "title": "2 Centavos 1941",
     "country": "Argentina",
     "year": 1941,
     "price": "2 USD",
     "images": [
-      "images/634A.jpeg",
-      "images/634B.jpeg"
+      "images/AR9A.jpeg",
+      "images/AR9B.jpeg"
     ],
     "description": "brillo original",
     "group_id": "ar-2centavos-1941",
@@ -4377,14 +4377,14 @@
     "reference": "CJ# 176"
   },
   {
-    "id": 636,
+    "id": "AR6",
     "title": "2 Centavos 1942",
     "country": "Argentina",
     "year": 1942,
     "price": "2 USD",
     "images": [
-      "images/636A.jpeg",
-      "images/636B.jpeg"
+      "images/AR6A.jpeg",
+      "images/AR6B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1942",
@@ -4392,14 +4392,14 @@
     "reference": "CJ# 177"
   },
   {
-    "id": 637,
+    "id": "AR4",
     "title": "2 Centavos 1942",
     "country": "Argentina",
     "year": 1942,
     "price": "2.5 USD",
     "images": [
-      "images/637A.jpeg",
-      "images/637B.jpeg"
+      "images/AR4A.jpeg",
+      "images/AR4B.jpeg"
     ],
     "description": "brillo original",
     "group_id": "ar-2centavos-1942",
@@ -4407,14 +4407,14 @@
     "reference": "CJ# 177"
   },
   {
-    "id": 638,
+    "id": "AR8",
     "title": "2 Centavos 1945",
     "country": "Argentina",
     "year": 1945,
     "price": "1 USD",
     "images": [
-      "images/638A.jpeg",
-      "images/638B.jpeg"
+      "images/AR8A.jpeg",
+      "images/AR8B.jpeg"
     ],
     "description": "limpiada",
     "group_id": "ar-2centavos-1945",
@@ -4422,14 +4422,14 @@
     "reference": "CJ# 179"
   },
   {
-    "id": 639,
+    "id": "AR13",
     "title": "2 Centavos 1945",
     "country": "Argentina",
     "year": 1945,
     "price": "1.5 USD",
     "images": [
-      "images/639A.jpeg",
-      "images/639B.jpeg"
+      "images/AR13A.jpeg",
+      "images/AR13B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1945",
@@ -4437,14 +4437,14 @@
     "reference": "CJ# 179"
   },
   {
-    "id": 640,
+    "id": "AR23",
     "title": "2 Centavos 1945",
     "country": "Argentina",
     "year": 1945,
     "price": "2 USD",
     "images": [
-      "images/640A.jpeg",
-      "images/640B.jpeg"
+      "images/AR23A.jpeg",
+      "images/AR23B.jpeg"
     ],
     "description": "brillo original",
     "group_id": "ar-2centavos-1945",
@@ -4452,14 +4452,14 @@
     "reference": "CJ# 179"
   },
   {
-    "id": 641,
+    "id": "AR22",
     "title": "2 Centavos 1946",
     "country": "Argentina",
     "year": 1946,
     "price": "2 USD",
     "images": [
-      "images/641A.jpeg",
-      "images/641B.jpeg"
+      "images/AR22A.jpeg",
+      "images/AR22B.jpeg"
     ],
     "description": "limpiada",
     "group_id": "ar-2centavos-1946",
@@ -4467,14 +4467,14 @@
     "reference": "CJ# 180"
   },
   {
-    "id": 642,
+    "id": "AR20",
     "title": "2 Centavos 1946",
     "country": "Argentina",
     "year": 1946,
     "price": "2.5 USD",
     "images": [
-      "images/642A.jpeg",
-      "images/642B.jpeg"
+      "images/AR20A.jpeg",
+      "images/AR20B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1946",
@@ -4482,14 +4482,14 @@
     "reference": "CJ# 180"
   },
   {
-    "id": 644,
+    "id": "AR16",
     "title": "2 Centavos 1947",
     "country": "Argentina",
     "year": 1947,
     "price": "1 USD",
     "images": [
-      "images/644A.jpeg",
-      "images/644B.jpeg"
+      "images/AR16A.jpeg",
+      "images/AR16B.jpeg"
     ],
     "description": "limpiada",
     "group_id": "ar-2centavos-1947",
@@ -4497,14 +4497,14 @@
     "reference": "CJ# 181"
   },
   {
-    "id": 645,
+    "id": "AR14",
     "title": "2 Centavos 1947",
     "country": "Argentina",
     "year": 1947,
     "price": "2 USD",
     "images": [
-      "images/645A.jpeg",
-      "images/645B.jpeg"
+      "images/AR14A.jpeg",
+      "images/AR14B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1947",
@@ -4529,14 +4529,14 @@
     "soldAt": "2026-12-04T12:40:32.046411+00:00"
   },
   {
-    "id": 651,
+    "id": "AR19",
     "title": "2 Centavos 1949",
     "country": "Argentina",
     "year": 1949,
     "price": "1.5 USD",
     "images": [
-      "images/651A.jpeg",
-      "images/651B.jpeg"
+      "images/AR19A.jpeg",
+      "images/AR19B.jpeg"
     ],
     "description": "marron",
     "group_id": "ar-2centavos-1949",
@@ -9371,15 +9371,15 @@
     "cantidad": 1
   },
   {
-    "id": 1220,
+    "id": "AR24",
     "title": "2 Centavos 1885",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1885,
     "price": "5 USD",
     "images": [
-      "images/1220A.jpeg",
-      "images/1220B.jpeg"
+      "images/AR24A.jpeg",
+      "images/AR24B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Muy Bueno -",
@@ -9393,15 +9393,15 @@
     "group_label": "2 Centavos 1885"
   },
   {
-    "id": 1221,
+    "id": "AR15",
     "title": "2 Centavos 1889",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1889,
     "price": "2 USD",
     "images": [
-      "images/1221A.jpeg",
-      "images/1221B.jpeg"
+      "images/AR15A.jpeg",
+      "images/AR15B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Bueno",
@@ -11816,15 +11816,15 @@
     "soldAt": "2026-11-02T19:43:36.152210+00:00"
   },
   {
-    "id": 1412,
+    "id": "AR18",
     "title": "2 Centavos 1889",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1889,
     "price": "4.5 USD",
     "images": [
-      "images/1412A.jpeg",
-      "images/1412B.jpeg"
+      "images/AR18A.jpeg",
+      "images/AR18B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Muy Bueno -",
