@@ -53,7 +53,7 @@ def buscar(sku):
     if not sku:
         return {"ok": False, "motivo": "SKU vacio"}
     # SKU = id de la pagina: 1088 o, desde el 25/11/2026, letra del pais + numero (D15).
-    if not re.fullmatch(r"(?:PR|AR|[A-Z])?\d+", sku):
+    if not re.fullmatch(r"(?:PR|AR|TO|ME|LI|BL|[A-Z])?\d+", sku):
         return {"ok": False, "motivo": f"{sku} no es un id de la pagina"}
 
     uid = ml_api.user_id()

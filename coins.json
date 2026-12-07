@@ -260,15 +260,15 @@
     "soldAt": "2026-10-07T19:07:45.325322+00:00"
   },
   {
-    "id": 34,
+    "id": "AR76",
     "title": "20 Centavos 1931",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1931,
     "price": "15 USD",
     "images": [
-      "images/34A.jpeg",
-      "images/34B.jpeg"
+      "images/AR76A.jpeg",
+      "images/AR76B.jpeg"
     ],
     "reference": "CJ# 81",
     "grade": "Muy Bueno +",
@@ -359,15 +359,15 @@
     "soldAt": "2026-10-02T02:09:04.482010+00:00"
   },
   {
-    "id": 50,
+    "id": "AR70",
     "title": "Centavo 1895",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1895,
     "price": "15 USD",
     "images": [
-      "images/50A.jpeg",
-      "images/50B.jpeg"
+      "images/AR70A.jpeg",
+      "images/AR70B.jpeg"
     ],
     "reference": "CJ# 50",
     "grade": "Regular +",
@@ -437,15 +437,15 @@
     "description": "Token salarial de la bodega Francisco Fratia, acuñado en la Matricería Cuyo (Mendoza)"
   },
   {
-    "id": 66,
+    "id": "TO1",
     "title": "Porsche 2001",
     "country": "Token",
     "metal": "Cobre",
     "year": 2001,
     "price": "10 USD",
     "images": [
-      "images/66A.jpeg",
-      "images/66B.jpeg"
+      "images/TO1A.jpeg",
+      "images/TO1B.jpeg"
     ],
     "reference": "",
     "grade": "Muy Bueno +",
@@ -1091,15 +1091,15 @@
     "description": ""
   },
   {
-    "id": 194,
+    "id": "AR65",
     "title": "Centavo 1975",
     "country": "Argentina",
     "metal": "Aluminio",
     "year": 1975,
     "price": "2.5 USD",
     "images": [
-      "images/194A.jpeg",
-      "images/194B.jpeg"
+      "images/AR65A.jpeg",
+      "images/AR65B.jpeg"
     ],
     "reference": "CJ# 360",
     "grade": "Excelente **",
@@ -1130,15 +1130,15 @@
     "soldAt": "2026-10-01T12:44:32.734764+00:00"
   },
   {
-    "id": 202,
+    "id": "U3",
     "title": "5 Centésimos 1948",
     "country": "Uruguay",
     "metal": "Bronce",
     "year": 1948,
     "price": "6 USD",
     "images": [
-      "images/202A.jpeg",
-      "images/202B.jpeg"
+      "images/U3A.jpeg",
+      "images/U3B.jpeg"
     ],
     "reference": "KM# 21a",
     "grade": "Excelente",
@@ -1563,15 +1563,15 @@
     "group_label": "10 Centavos 1940"
   },
   {
-    "id": 274,
+    "id": "A29",
     "title": "10 Halalat 1972",
     "country": "Arabia Saudita",
     "metal": "Cuproníquel",
     "year": 1972,
     "price": "4.5 USD",
     "images": [
-      "images/274A.jpeg",
-      "images/274B.jpeg"
+      "images/A29A.jpeg",
+      "images/A29B.jpeg"
     ],
     "reference": "KM# 46",
     "grade": "Muy Bueno +",
@@ -3205,15 +3205,15 @@
     "reference": "KM# 381"
   },
   {
-    "id": 493,
+    "id": "C32",
     "title": "25 Cents 2000",
     "country": "Canadá",
     "metal": "Níquel",
     "year": 2000,
     "price": "2.5 USD",
     "images": [
-      "images/506A.jpeg",
-      "images/506B.jpeg"
+      "images/C32A.jpeg",
+      "images/C32B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -3224,15 +3224,15 @@
     "reference": "KM# 377"
   },
   {
-    "id": 494,
+    "id": "C34",
     "title": "25 Cents 2000",
     "country": "Canadá",
     "metal": "Níquel",
     "year": 2000,
     "price": "2.5 USD",
     "images": [
-      "images/507A.jpeg",
-      "images/507B.jpeg"
+      "images/C34A.jpeg",
+      "images/C34B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -6400,29 +6400,29 @@
     "reference": "KM# 826"
   },
   {
-    "id": 826,
+    "id": "AR66",
     "title": "5 Pesos 1994",
     "country": "Argentina",
     "metal": "Níquel",
     "year": 1994,
     "price": "4 USD",
     "images": [
-      "images/826A.jpeg",
-      "images/826B.jpeg"
+      "images/AR66A.jpeg",
+      "images/AR66B.jpeg"
     ],
     "reference": "CJ# 8.1.1",
     "cantidad": 2
   },
   {
-    "id": 827,
+    "id": "ME1",
     "title": "Medalla Centenario Argentino 1810-1910",
     "country": "Medalla",
     "metal": "Bronce de aluminio",
     "year": 1910,
     "price": "4 USD",
     "images": [
-      "images/827A.jpeg",
-      "images/827B.jpeg"
+      "images/ME1A.jpeg",
+      "images/ME1B.jpeg"
     ],
     "reference": "CEMI# AGL01",
     "grade": "Excelente",
@@ -6464,15 +6464,15 @@
     "soldAt": "2026-10-18T23:48:28.538961+00:00"
   },
   {
-    "id": 833,
+    "id": "AR69",
     "title": "5 Centavos 1939",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1939,
     "price": "2 USD",
     "images": [
-      "images/833A.jpeg",
-      "images/833B.jpeg"
+      "images/AR69A.jpeg",
+      "images/AR69B.jpeg"
     ],
     "reference": "CJ# 169",
     "grade": "Excelente +",
@@ -7295,15 +7295,15 @@
     "cantidad": 1
   },
   {
-    "id": 917,
+    "id": "J3",
     "title": "10 Yen 1972",
     "country": "Japón",
     "metal": "Bronce",
     "year": 1972,
     "price": "2.5 USD",
     "images": [
-      "images/917A.jpeg",
-      "images/917B.jpeg"
+      "images/J3A.jpeg",
+      "images/J3B.jpeg"
     ],
     "grade": "Excelente",
     "grade_short": "EX",
@@ -7373,15 +7373,15 @@
     "soldAt": "2026-11-16T21:56:10.943172-03:00"
   },
   {
-    "id": 927,
+    "id": "F10",
     "title": "10 Centimes 1919",
     "country": "Francia",
     "metal": "Bronce",
     "year": 1919,
     "price": "3 USD",
     "images": [
-      "images/927A.jpeg",
-      "images/927B.jpeg"
+      "images/F10A.jpeg",
+      "images/F10B.jpeg"
     ],
     "grade": "Muy Bueno",
     "grade_short": "MB",
@@ -9534,15 +9534,15 @@
     "cantidad": 2
   },
   {
-    "id": 1241,
+    "id": "C33",
     "title": "25 Cents 2004 Día del Recuerdo (Amapola)",
     "country": "Canadá",
     "metal": "Acero niquelado",
     "year": 2004,
     "price": "2.5 USD",
     "images": [
-      "images/1241A.jpeg",
-      "images/1241B.jpeg"
+      "images/C33A.jpeg",
+      "images/C33B.jpeg"
     ],
     "reference": "KM# 510",
     "grade": "Sin Circular",
@@ -10165,15 +10165,15 @@
     "cantidad": 2
   },
   {
-    "id": 1283,
+    "id": "AR68",
     "title": "1 Centavo 1974",
     "country": "Argentina",
     "metal": "Aluminio",
     "year": 1974,
     "price": "2 USD",
     "images": [
-      "images/1283A.jpeg",
-      "images/1283B.jpeg"
+      "images/AR68A.jpeg",
+      "images/AR68B.jpeg"
     ],
     "reference": "CJ# 359",
     "grade": "Sin Circular",
@@ -10676,15 +10676,15 @@
     "soldAt": "2026-11-02T19:40:52.687150+00:00"
   },
   {
-    "id": 1314,
+    "id": "AR73",
     "title": "5 Centavos 1975",
     "country": "Argentina",
     "metal": "Aluminio",
     "year": 1975,
     "price": "4 USD",
     "images": [
-      "images/1314A.jpeg",
-      "images/1314B.jpeg"
+      "images/AR73A.jpeg",
+      "images/AR73B.jpeg"
     ],
     "reference": "CJ# 354",
     "grade": "Sin Circular",
@@ -10990,15 +10990,15 @@
     "group_label": "10 Centavos 1882"
   },
   {
-    "id": 1342,
+    "id": "AR72",
     "title": "10 Centavos 1882",
     "country": "Argentina",
     "metal": "Plata .900",
     "year": 1882,
     "price": "25 USD",
     "images": [
-      "images/1342A.jpeg",
-      "images/1342B.jpeg"
+      "images/AR72A.jpeg",
+      "images/AR72B.jpeg"
     ],
     "reference": "CJ# 22",
     "grade": "Excelente+",
@@ -11012,15 +11012,15 @@
     "group_label": "10 Centavos 1882"
   },
   {
-    "id": 1343,
+    "id": "AR75",
     "title": "10 Centavos 1882",
     "country": "Argentina",
     "metal": "Plata .900",
     "year": 1882,
     "price": "23 USD",
     "images": [
-      "images/1343A.jpeg",
-      "images/1343B.jpeg"
+      "images/AR75A.jpeg",
+      "images/AR75B.jpeg"
     ],
     "reference": "CJ# 22",
     "grade": "Excelente",
@@ -11859,15 +11859,15 @@
     "group_label": "2 Bolivianos 2025"
   },
   {
-    "id": 1414,
+    "id": "AR71",
     "title": "2 Pesos 1994",
     "country": "Argentina",
     "metal": "Níquel",
     "year": 1994,
     "price": "3.5 USD",
     "images": [
-      "images/1414A.jpeg",
-      "images/1414B.jpeg"
+      "images/AR71A.jpeg",
+      "images/AR71B.jpeg"
     ],
     "reference": "CJ# 7.1.1",
     "grade": "Sin Circular-",
@@ -12680,15 +12680,15 @@
     "soldAt": "2026-10-07T22:35:13.330549+00:00"
   },
   {
-    "id": 1456,
+    "id": "P4",
     "title": "10 Céntimos 1940",
     "country": "Perú",
     "metal": "Cuproníquel",
     "year": 1940,
     "price": "4 USD",
     "images": [
-      "images/1456A.jpeg",
-      "images/1456B.jpeg"
+      "images/P4A.jpeg",
+      "images/P4B.jpeg"
     ],
     "reference": "KM# 214.2",
     "grade": "Excelente",
@@ -12806,15 +12806,15 @@
     "soldAt": "2026-09-30T00:29:28.453376+00:00"
   },
   {
-    "id": 1462,
+    "id": "U4",
     "title": "50 Centésimos 1943",
     "country": "Uruguay",
     "metal": "Plata .720",
     "year": 1943,
     "price": "10 USD",
     "images": [
-      "images/1462A.jpeg",
-      "images/1462B.jpeg"
+      "images/U4A.jpeg",
+      "images/U4B.jpeg"
     ],
     "reference": "KM# 31",
     "grade": "Muy Bueno+",
@@ -13200,15 +13200,15 @@
     "soldAt": "2026-10-07T19:37:51.365485+00:00"
   },
   {
-    "id": 1481,
+    "id": "AR74",
     "title": "1 Centavo 1884",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1884,
     "price": "4 USD",
     "images": [
-      "images/1481A.jpeg",
-      "images/1481B.jpeg"
+      "images/AR74A.jpeg",
+      "images/AR74B.jpeg"
     ],
     "reference": "CJ# 40",
     "grade": "Muy Bueno",
@@ -13242,15 +13242,15 @@
     "soldAt": "2026-10-01T12:44:32.734764+00:00"
   },
   {
-    "id": 1483,
+    "id": "AR63",
     "title": "10 Australes 1989",
     "country": "Argentina",
     "metal": "Aluminio",
     "year": 1989,
     "price": "8 USD",
     "images": [
-      "images/1483A.jpeg",
-      "images/1483B.jpeg"
+      "images/AR63A.jpeg",
+      "images/AR63B.jpeg"
     ],
     "reference": "CJ# 378.2",
     "grade": "Excelente+",
@@ -14096,15 +14096,15 @@
     "soldAt": "2026-11-10T23:31:13.652042+00:00"
   },
   {
-    "id": 1525,
+    "id": "AR64",
     "title": "20 Centavos 1961",
     "country": "Argentina",
     "metal": "Níquel",
     "year": 1961,
     "price": "10 USD",
     "images": [
-      "images/1525A.jpeg",
-      "images/1525B.jpeg"
+      "images/AR64A.jpeg",
+      "images/AR64B.jpeg"
     ],
     "reference": "CJ# 267",
     "grade": "Sin Circular",
@@ -14335,15 +14335,15 @@
     "soldAt": "2026-11-11T12:21:07.841653+00:00"
   },
   {
-    "id": 1536,
+    "id": "P3",
     "title": "2 1/2 Gulden 1960",
     "country": "Países Bajos",
     "metal": "Plata .720",
     "year": 1960,
     "price": "20 USD",
     "images": [
-      "images/1536A.jpeg",
-      "images/1536B.jpeg"
+      "images/P3A.jpeg",
+      "images/P3B.jpeg"
     ],
     "reference": "KM# 185",
     "grade": "Excelente +",
@@ -15219,15 +15219,15 @@
     "cantidad": 2
   },
   {
-    "id": 1578,
+    "id": "AR67",
     "title": "5 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "6 USD",
     "images": [
-      "images/1578A.jpeg",
-      "images/1578B.jpeg"
+      "images/AR67A.jpeg",
+      "images/AR67B.jpeg"
     ],
     "reference": "CJ# 139",
     "grade": "Muy Bueno",
@@ -17924,15 +17924,15 @@
     "soldAt": "2026-11-08T21:46:26.837766+00:00"
   },
   {
-    "id": 1707,
+    "id": "G9",
     "title": "2 Euros 2002",
     "country": "Grecia",
     "metal": "Bimetálica (centro de níquel-latón en anillo de cuproníquel)",
     "year": 2002,
     "price": "3.5 USD",
     "images": [
-      "images/1707A.jpeg",
-      "images/1707B.jpeg"
+      "images/G9A.jpeg",
+      "images/G9B.jpeg"
     ],
     "reference": "KM# 188",
     "grade": "Excelente",
@@ -18199,15 +18199,15 @@
     "soldAt": "2026-11-09T03:21:46.554201+00:00"
   },
   {
-    "id": 1720,
+    "id": "E60",
     "title": "1000 Sucres 1996",
     "country": "Ecuador",
     "metal": "Bimetálica",
     "year": 1996,
     "price": "4 USD",
     "images": [
-      "images/1720A.jpeg",
-      "images/1720B.jpeg"
+      "images/E60A.jpeg",
+      "images/E60B.jpeg"
     ],
     "reference": "KM# 99",
     "grade": "Sin Circular -",
@@ -18890,15 +18890,15 @@
     "commemorates": "Escudo chico"
   },
   {
-    "id": 1753,
+    "id": "A30",
     "title": "10 Pfennig 1902",
     "country": "Alemania",
     "metal": "Cuproníquel",
     "year": 1902,
     "price": "4 USD",
     "images": [
-      "images/1753A.jpeg",
-      "images/1753B.jpeg"
+      "images/A30A.jpeg",
+      "images/A30B.jpeg"
     ],
     "reference": "KM# 12",
     "grade": "Muy Bueno +",
@@ -22950,15 +22950,15 @@
     "soldAt": "2026-11-23T00:11:29.771575+00:00"
   },
   {
-    "id": 1951,
+    "id": "M16",
     "title": "50 Tögrög 1997",
     "country": "Mongolia",
     "metal": "Cuproníquel",
     "year": 1997,
     "price": "4.5 USD",
     "images": [
-      "images/1951A.jpeg",
-      "images/1951B.jpeg"
+      "images/M16A.jpeg",
+      "images/M16B.jpeg"
     ],
     "reference": "KM# 123",
     "grade": "Muy Bueno +",
@@ -23074,15 +23074,15 @@
     "soldAt": "2026-11-22T19:30:22.484015-03:00"
   },
   {
-    "id": 1957,
+    "id": "S3",
     "title": "5 Chelines 1951",
     "country": "Sudáfrica",
     "metal": "Plata .500",
     "year": 1951,
     "price": "55 USD",
     "images": [
-      "images/1957A.jpeg",
-      "images/1957B.jpeg"
+      "images/S3A.jpeg",
+      "images/S3B.jpeg"
     ],
     "reference": "KM# 40.2",
     "grade": "Sin Circular",
