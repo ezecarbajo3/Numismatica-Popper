@@ -756,15 +756,15 @@
     "description": "Reverso moneda y un importante giro."
   },
   {
-    "id": 145,
+    "id": "TO2",
     "title": "Dante Unali",
     "country": "Token",
     "metal": "Cuproníquel",
     "year": "",
     "price": "8 USD",
     "images": [
-      "images/145A.jpeg",
-      "images/145B.jpeg"
+      "images/TO2A.jpeg",
+      "images/TO2B.jpeg"
     ],
     "reference": "",
     "grade": "Sin Circular",
@@ -12594,15 +12594,15 @@
     "sala_nota": "El patacón nació con la Ley 1130 de 1881, que creó el peso nacional y ordenó un país donde circulaban monedas provinciales y extranjeras. Se acuñó solo entre 1881 y 1883, en la nueva Casa de Moneda de Buenos Aires."
   },
   {
-    "id": 1452,
+    "id": "P5",
     "title": "5 Balboas 1970",
     "country": "Panamá",
     "metal": "Plata .925",
     "year": 1970,
     "price": "80 USD",
     "images": [
-      "images/1452A.jpeg",
-      "images/1452B.jpeg"
+      "images/P5A.jpeg",
+      "images/P5B.jpeg"
     ],
     "reference": "KM# 28",
     "grade": "Sin Circular",
@@ -14848,15 +14848,15 @@
     }
   },
   {
-    "id": 1560,
+    "id": "C35",
     "title": "1 Peso 1861",
     "country": "Chile",
     "metal": "Oro",
     "year": 1861,
     "price": "250 USD",
     "images": [
-      "images/1560A.jpeg",
-      "images/1560B.jpeg"
+      "images/C35A.jpeg",
+      "images/C35B.jpeg"
     ],
     "reference": "KM# 133",
     "grade": "Muy Bueno",
@@ -17375,15 +17375,15 @@
     "publishedAt": "2026-10-30T03:24:31.299134+00:00"
   },
   {
-    "id": 1681,
+    "id": "F11",
     "title": "50 Francos 1978",
     "country": "Francia",
     "metal": "Plata .900",
     "year": 1978,
     "price": "80 USD",
     "images": [
-      "images/1681A.jpeg",
-      "images/1681B.jpeg"
+      "images/F11A.jpeg",
+      "images/F11B.jpeg"
     ],
     "reference": "KM# 941",
     "grade": "Sin Circular",
@@ -17416,15 +17416,15 @@
     "soldAt": "2026-11-12T19:33:37.565930+00:00"
   },
   {
-    "id": 1683,
+    "id": "U5",
     "title": "200 Pesos Uruguayos 1999 Año 2000",
     "country": "Uruguay",
     "metal": "Plata .900",
     "year": 1999,
     "price": "90 USD",
     "images": [
-      "images/1683A.jpeg",
-      "images/1683B.jpeg"
+      "images/U5A.jpeg",
+      "images/U5B.jpeg"
     ],
     "reference": "KM# 115",
     "grade": "Sin Circular",
@@ -20941,15 +20941,15 @@
     "publishedAt": "2026-11-14T22:47:17.551573+00:00"
   },
   {
-    "id": 1853,
+    "id": "U6",
     "title": "1000 Pesos 1969 FAO",
     "country": "Uruguay",
     "metal": "Cobre",
     "year": 1969,
     "price": "80 USD",
     "images": [
-      "images/1853A.jpeg",
-      "images/1853B.jpeg"
+      "images/U6A.jpeg",
+      "images/U6B.jpeg"
     ],
     "reference": "KM# 55a",
     "grade": "Sin Circular",
@@ -21328,15 +21328,15 @@
     "soldAt": "2026-11-16T14:26:23.148837+00:00"
   },
   {
-    "id": 1871,
+    "id": "I15",
     "title": "50 Peniques 2002",
     "country": "Islas Malvinas",
     "metal": "Cuproníquel",
     "year": 2002,
     "price": "22.5 USD",
     "images": [
-      "images/1871A.jpeg",
-      "images/1871B.jpeg"
+      "images/I15A.jpeg",
+      "images/I15B.jpeg"
     ],
     "reference": "KM# 73.1",
     "grade": "Sin Circular",
