@@ -23674,5 +23674,25 @@
     "publishedAt": "2026-11-27T15:21:45.739176+00:00",
     "status": "sold",
     "soldAt": "2026-11-27T20:03:02.225537+00:00"
+  },
+  {
+    "id": "V1",
+    "title": "10 Centesimi 1937",
+    "country": "Vaticano, Ciudad del",
+    "metal": "Bronce",
+    "year": 1937,
+    "price": "20 USD",
+    "images": [
+      "images/V1A.jpeg",
+      "images/V1B.jpeg"
+    ],
+    "reference": "KM# 2",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 81000,
+    "peso": "5.5",
+    "diametro": "22.5",
+    "description": "",
+    "publishedAt": "2026-12-07T13:19:48.531175+00:00"
   }
 ]
