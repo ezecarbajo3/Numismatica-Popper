@@ -23752,5 +23752,63 @@
     "diametro": "28",
     "description": "Ceca Mo",
     "publishedAt": "2026-12-07T14:16:07.871008+00:00"
+  },
+  {
+    "id": "E62",
+    "title": "1 Dime (10 Centavos) 1962",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1962,
+    "price": "5 USD",
+    "images": [
+      "images/E62A.jpeg",
+      "images/E62B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-07T15:54:03.573164+00:00"
+  },
+  {
+    "id": "AR78",
+    "title": "1 Centavo 1896",
+    "country": "Argentina",
+    "metal": "Bronce",
+    "year": 1896,
+    "price": "40 USD",
+    "images": [
+      "images/AR78A.jpeg",
+      "images/AR78B.jpeg"
+    ],
+    "reference": "KM# 32",
+    "grade": "Bueno",
+    "grade_short": "B",
+    "mintage": 174000,
+    "peso": "5",
+    "diametro": "25",
+    "description": "",
+    "publishedAt": "2026-12-07T15:54:03.573164+00:00"
+  },
+  {
+    "id": "E63",
+    "title": "10 Para 1863",
+    "country": "Egipto",
+    "metal": "Bronce",
+    "year": 1863,
+    "price": "5.5 USD",
+    "images": [
+      "images/E63A.jpeg",
+      "images/E63B.jpeg"
+    ],
+    "reference": "KM# 241",
+    "grade": "Bueno",
+    "grade_short": "B",
+    "peso": "6.07",
+    "diametro": "30",
+    "description": "Abdulaziz",
+    "publishedAt": "2026-12-07T15:54:03.573164+00:00"
   }
 ]
