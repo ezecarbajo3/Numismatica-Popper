@@ -23718,16 +23718,19 @@
     "id": "E61",
     "title": "1 Dólar Morgan 1921",
     "country": "Estados Unidos",
+    "metal": "Plata .900",
     "year": 1921,
     "price": "70 USD",
     "images": [
       "images/E61A.jpeg",
       "images/E61B.jpeg"
     ],
-    "reference": "",
+    "reference": "KM# 110",
     "grade": "Excelente",
     "grade_short": "EX",
     "description": "Excelente Pátina.",
-    "publishedAt": "2026-12-07T13:38:03.988232+00:00"
+    "publishedAt": "2026-12-07T13:38:03.988232+00:00",
+    "peso": "26.73",
+    "diametro": "38.1"
   }
 ]
