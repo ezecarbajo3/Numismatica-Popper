@@ -9681,7 +9681,7 @@
     "diametro": "24.2",
     "description": "Homenaje al legendario futbolista ecuatoriano Alberto Spencer, máximo goleador histórico de la Copa Libertadores.",
     "publishedAt": "2026-08-30T02:31:10.888065+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": "F7",
@@ -12904,7 +12904,9 @@
     "peso": "7.25",
     "diametro": "23.7",
     "description": "",
-    "publishedAt": "2026-09-29T15:51:50.301485+00:00"
+    "publishedAt": "2026-09-29T15:51:50.301485+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-07T23:40:00.187316+00:00"
   },
   {
     "id": 1467,
@@ -19731,7 +19733,9 @@
     "peso": "4.1",
     "diametro": "19.75",
     "description": "",
-    "publishedAt": "2026-11-08T00:24:54.899100+00:00"
+    "publishedAt": "2026-11-08T00:24:54.899100+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-07T23:40:00.187316+00:00"
   },
   {
     "id": 1795,
