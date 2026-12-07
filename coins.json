@@ -19180,15 +19180,15 @@
     "commemorates": "Bolesław Prus"
   },
   {
-    "id": 1767,
+    "id": "M15",
     "title": "5 Centavos 1940",
     "country": "México",
     "metal": "Cuproníquel",
     "year": 1940,
     "price": "3 USD",
     "images": [
-      "images/1767A.jpeg",
-      "images/1767B.jpeg"
+      "images/M15A.jpeg",
+      "images/M15B.jpeg"
     ],
     "reference": "KM# 423",
     "grade": "",
@@ -21496,15 +21496,15 @@
     "soldAt": "2026-11-26T12:41:58.935407+00:00"
   },
   {
-    "id": 1879,
+    "id": "M13",
     "title": "50 Centavos 1957",
     "country": "Mozambique",
     "metal": "Bronce",
     "year": 1957,
     "price": "4.5 USD",
     "images": [
-      "images/1879A.jpeg",
-      "images/1879B.jpeg"
+      "images/M13A.jpeg",
+      "images/M13B.jpeg"
     ],
     "reference": "KM# 81",
     "grade": "Excelente",
@@ -22950,15 +22950,15 @@
     "soldAt": "2026-11-23T00:11:29.771575+00:00"
   },
   {
-    "id": "M16",
+    "id": "M14",
     "title": "50 Tögrög 1997",
     "country": "Mongolia",
     "metal": "Cuproníquel",
     "year": 1997,
     "price": "4.5 USD",
     "images": [
-      "images/M16A.jpeg",
-      "images/M16B.jpeg"
+      "images/M14A.jpeg",
+      "images/M14B.jpeg"
     ],
     "reference": "KM# 123",
     "grade": "Muy Bueno +",
