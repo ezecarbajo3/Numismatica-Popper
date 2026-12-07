@@ -23732,5 +23732,25 @@
     "publishedAt": "2026-12-07T13:38:03.988232+00:00",
     "peso": "26.73",
     "diametro": "38.1"
+  },
+  {
+    "id": "M17",
+    "title": "5 Centavos 1914",
+    "country": "México",
+    "metal": "Bronce",
+    "year": 1914,
+    "price": "15 USD",
+    "images": [
+      "images/M17A.jpeg",
+      "images/M17B.jpeg"
+    ],
+    "reference": "KM# 422",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "mintage": 2500000,
+    "peso": "9",
+    "diametro": "28",
+    "description": "Ceca Mo",
+    "publishedAt": "2026-12-07T14:16:07.871008+00:00"
   }
 ]
