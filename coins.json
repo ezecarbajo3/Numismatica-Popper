@@ -23694,5 +23694,24 @@
     "diametro": "22.5",
     "description": "",
     "publishedAt": "2026-12-07T13:19:48.531175+00:00"
+  },
+  {
+    "id": "AR77",
+    "title": "20 Centavos 1883",
+    "country": "Argentina",
+    "metal": "Plata .900",
+    "year": 1883,
+    "price": "25 USD",
+    "images": [
+      "images/AR77A.jpeg",
+      "images/AR77B.jpeg"
+    ],
+    "reference": "CJ# 20",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "5",
+    "diametro": "23.3",
+    "description": "",
+    "publishedAt": "2026-12-07T13:34:01.996597+00:00"
   }
 ]
