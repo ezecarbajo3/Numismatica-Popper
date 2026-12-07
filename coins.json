@@ -20811,7 +20811,9 @@
     "grade_short": "EX",
     "description": "Confederación Argentina.",
     "publishedAt": "2026-11-13T18:54:04.419107+00:00",
-    "sala_nota": "La Rioja tuvo una de las cecas más activas del interior, alimentada por la plata y el oro del Famatina, y sus piezas circularon mucho más allá de la provincia. Este medio real es de los años de la Confederación Argentina, cuando, sin moneda nacional, las provincias seguían acuñando. Piezas chicas y muy gastadas: rara vez aparecen así."
+    "sala_nota": "La Rioja tuvo una de las cecas más activas del interior, alimentada por la plata y el oro del Famatina, y sus piezas circularon mucho más allá de la provincia. Este medio real es de los años de la Confederación Argentina, cuando, sin moneda nacional, las provincias seguían acuñando. Piezas chicas y muy gastadas: rara vez aparecen así.",
+    "status": "sold",
+    "soldAt": "2026-12-07T12:57:03.671924-03:00"
   },
   {
     "id": 1847,
