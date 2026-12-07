@@ -21636,15 +21636,15 @@
     "cantidad": 1
   },
   {
-    "id": 1886,
+    "id": "A31",
     "title": "50 Dram 2003",
     "country": "Armenia",
     "metal": "Latón",
     "year": 2003,
     "price": "3.5 USD",
     "images": [
-      "images/1886A.jpeg",
-      "images/1886B.jpeg"
+      "images/A31A.jpeg",
+      "images/A31B.jpeg"
     ],
     "reference": "KM# 94",
     "grade": "Muy Bueno",
