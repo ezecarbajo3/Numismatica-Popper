@@ -20093,15 +20093,15 @@
     "group_label": "20 Centavos 1908"
   },
   {
-    "id": 1812,
+    "id": "AR62",
     "title": "20 Centavos 1899",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "6.5 USD",
     "images": [
-      "images/1812A.jpeg",
-      "images/1812B.jpeg"
+      "images/AR62A.jpeg",
+      "images/AR62B.jpeg"
     ],
     "reference": "CJ# 55",
     "grade": "Regular +",
@@ -20115,15 +20115,15 @@
     "group_label": "20 Centavos 1899"
   },
   {
-    "id": 1813,
+    "id": "AR61",
     "title": "20 Centavos 1899",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "4.5 USD",
     "images": [
-      "images/1813A.jpeg",
-      "images/1813B.jpeg"
+      "images/AR61A.jpeg",
+      "images/AR61B.jpeg"
     ],
     "reference": "CJ# 55",
     "grade": "Regular",
