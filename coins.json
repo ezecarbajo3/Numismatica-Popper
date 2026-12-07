@@ -12028,15 +12028,15 @@
     "group_label": "2 Centavos 1896"
   },
   {
-    "id": 1425,
+    "id": "PR2",
     "title": "2 Centavos 1854",
     "country": "Argentina",
     "metal": "Cobre",
     "year": 1854,
     "price": "25 USD",
     "images": [
-      "images/1425A.jpeg",
-      "images/1425B.jpeg"
+      "images/PR2A.jpeg",
+      "images/PR2B.jpeg"
     ],
     "reference": "CJ# 2",
     "grade": "Muy Bueno",
@@ -14717,15 +14717,15 @@
     "sala_nota": "Los níqueles con la cabeza de la Libertad circularon en la Argentina de 1896 a 1942 y pasaron por millones de manos. 1908 es una de las fechas más buscadas de la serie, y encontrarla en buen estado no es fácil."
   },
   {
-    "id": 1554,
+    "id": "PR3",
     "title": "2 Centavos 1854",
     "country": "Argentina - Confed. Arg.",
     "metal": "Cobre",
     "year": 1854,
     "price": "8 USD",
     "images": [
-      "images/1554A.jpeg",
-      "images/1554B.jpeg"
+      "images/PR3A.jpeg",
+      "images/PR3B.jpeg"
     ],
     "reference": "KM# 24",
     "grade": "Regular +",
@@ -14762,15 +14762,15 @@
     "soldAt": "2026-11-19T15:37:06.928090-03:00"
   },
   {
-    "id": 1556,
+    "id": "PR1",
     "title": "2 Centavos 1854",
     "country": "Argentina - Confed. Arg.",
     "metal": "Cobre",
     "year": 1854,
     "price": "15 USD",
     "images": [
-      "images/1556A.jpeg",
-      "images/1556B.jpeg"
+      "images/PR1A.jpeg",
+      "images/PR1B.jpeg"
     ],
     "reference": "KM# 24",
     "grade": "Muy Bueno -",
@@ -22710,15 +22710,15 @@
     "publishedAt": "2026-11-18T02:08:37.598053+00:00"
   },
   {
-    "id": 1939,
+    "id": "PR5",
     "title": "2 Reales 1854",
     "country": "Argentina - Buenos Aires",
     "metal": "Cobre",
     "year": 1854,
     "price": "15 USD",
     "images": [
-      "images/1939A.jpeg",
-      "images/1939B.jpeg"
+      "images/PR5A.jpeg",
+      "images/PR5B.jpeg"
     ],
     "reference": "KM# 19",
     "grade": "Bueno",
@@ -23201,15 +23201,15 @@
     "commemorates": "Fundación de Montevideo"
   },
   {
-    "id": 1963,
+    "id": "PR4",
     "title": "1 Real 1842",
     "country": "Córdoba, Provincia de",
     "metal": "Plata",
     "year": 1842,
     "price": "150 USD",
     "images": [
-      "images/1963A.jpeg",
-      "images/1963B.jpeg"
+      "images/PR4A.jpeg",
+      "images/PR4B.jpeg"
     ],
     "reference": "KM# 38",
     "grade": "Excelente -",
@@ -23287,15 +23287,15 @@
     "publishedAt": "2026-11-25T21:53:32.891565+00:00"
   },
   {
-    "id": "A26",
+    "id": "PR6",
     "title": "2 Reales 1860",
     "country": "Argentina - Buenos Aires",
     "metal": "Cobre",
     "year": 1860,
     "price": "15 USD",
     "images": [
-      "images/A26A.jpeg",
-      "images/A26B.jpeg"
+      "images/PR6A.jpeg",
+      "images/PR6B.jpeg"
     ],
     "reference": "CJ# 23",
     "grade": "Muy Bueno -",

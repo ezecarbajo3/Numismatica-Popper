@@ -69,8 +69,6 @@
 "1864B": true,
 "1864C": false,
 "1864D": true,
-"1963A": true,
-"1963B": true,
 "1A": true,
 "1B": true,
 "421A": true,
@@ -91,5 +89,7 @@
 "E53A": true,
 "E53B": true,
 "M10A": true,
-"M10B": true
+"M10B": true,
+"PR4A": true,
+"PR4B": true
 }
