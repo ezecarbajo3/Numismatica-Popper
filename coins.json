@@ -16672,15 +16672,15 @@
     "publishedAt": "2026-10-27T18:04:46.192212+00:00"
   },
   {
-    "id": 1648,
+    "id": "AR79",
     "title": "25 Pesos 1994",
     "country": "Argentina",
     "metal": "Oro",
     "year": 1994,
     "price": "600 USD",
     "images": [
-      "images/1648A.jpeg",
-      "images/1648B.jpeg"
+      "images/AR79A.jpeg",
+      "images/AR79B.jpeg"
     ],
     "reference": "KM# 116",
     "grade": "Sin Circular",
@@ -20791,7 +20791,9 @@
     "diametro": "14.6",
     "description": "Casa de Moneda de Córdoba. Variante con sol de 8 puntas (A1 - R1).",
     "publishedAt": "2026-11-13T18:54:04.419107+00:00",
-    "sala_nota": "Medio real cordobés de 1853, el año de la Constitución Nacional, cuando la plata provincial todavía era la moneda del interior. La ceca de Córdoba trabajaba con cuños grabados a mano, y por eso cada combinación de anverso y reverso se puede identificar: esta lleva el sol de ocho puntas, una variante que buscan los especialistas."
+    "sala_nota": "Medio real cordobés de 1853, el año de la Constitución Nacional, cuando la plata provincial todavía era la moneda del interior. La ceca de Córdoba trabajaba con cuños grabados a mano, y por eso cada combinación de anverso y reverso se puede identificar: esta lleva el sol de ocho puntas, una variante que buscan los especialistas.",
+    "status": "sold",
+    "soldAt": "2026-12-07T12:56:53.405026-03:00"
   },
   {
     "id": 1846,
@@ -21515,15 +21517,15 @@
     "publishedAt": "2026-11-17T17:44:04.068004+00:00"
   },
   {
-    "id": 1880,
+    "id": "U7",
     "title": "5 Centésimos 1854",
     "country": "Uruguay",
     "metal": "Cobre",
     "year": 1854,
     "price": "50 USD",
     "images": [
-      "images/1880A.jpeg",
-      "images/1880B.jpeg"
+      "images/U7A.jpeg",
+      "images/U7B.jpeg"
     ],
     "reference": "KM# 1",
     "grade": "Muy Bueno",
