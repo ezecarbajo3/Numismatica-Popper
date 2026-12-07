@@ -11249,7 +11249,9 @@
     "diametro": "17.9",
     "description": "Mercury Dime",
     "publishedAt": "2026-09-09T20:41:29.872932+00:00",
-    "commemorates": "Mercury Dime"
+    "commemorates": "Mercury Dime",
+    "status": "sold",
+    "soldAt": "2026-12-07T09:07:15.572812-03:00"
   },
   {
     "id": 1367,
