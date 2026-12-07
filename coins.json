@@ -24014,5 +24014,25 @@
     "description": "",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
     "cantidad": 4
+  },
+  {
+    "id": "E65",
+    "title": "1 Cent 2009 Conmemorativo",
+    "country": "Estados Unidos",
+    "metal": "Zinc chapado en cobre",
+    "year": 2009,
+    "price": "5 USD",
+    "images": [
+      "images/E65A.jpeg",
+      "images/E65B.jpeg"
+    ],
+    "reference": "KM# 441-444",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": 2.5,
+    "diametro": 19.05,
+    "description": "Bicentenario del nacimiento de Lincoln: las 4 escenas del reverso (cabaña natal de 1809, juventud en Indiana, vida profesional en Illinois y Capitolio)",
+    "publishedAt": "2026-12-07T22:59:01.704974+00:00",
+    "cantidad": 4
   }
 ]
