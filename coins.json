@@ -3575,15 +3575,15 @@
     "sala_nota": "Medio boliviano de la Casa de Moneda de Potosí, que acuñaba desde 1573. Según los catálogos, 1903 es la fecha más escasa del tipo. Esta pieza suma un cuño girado unos 45 grados, un error que pocas veces se ve."
   },
   {
-    "id": 544,
+    "id": "AR59",
     "title": "20 Centavos 1882",
     "country": "Argentina",
     "metal": "Plata .900",
     "year": 1882,
     "price": "28 USD",
     "images": [
-      "images/544A.jpeg",
-      "images/544B.jpeg"
+      "images/AR59A.jpeg",
+      "images/AR59B.jpeg"
     ],
     "reference": "CJ# 19",
     "grade": "Excelente -",
