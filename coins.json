@@ -279,15 +279,15 @@
     "description": ""
   },
   {
-    "id": 38,
+    "id": "AR45",
     "title": "Centavo 1885",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1885,
     "price": "6 USD",
     "images": [
-      "images/38A.jpeg",
-      "images/38B.jpeg"
+      "images/AR45A.jpeg",
+      "images/AR45B.jpeg"
     ],
     "reference": "CJ# 41",
     "grade": "Regular",
@@ -319,15 +319,15 @@
     "soldAt": "2026-10-18T23:48:28.538961+00:00"
   },
   {
-    "id": 43,
+    "id": "AR60",
     "title": "Centavo 1886",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1886,
     "price": "9 USD",
     "images": [
-      "images/43A.jpeg",
-      "images/43B.jpeg"
+      "images/AR60A.jpeg",
+      "images/AR60B.jpeg"
     ],
     "reference": "CJ# 42",
     "grade": "Bueno **",
@@ -507,15 +507,15 @@
     "description": ""
   },
   {
-    "id": 101,
+    "id": "AR37",
     "title": "2 Centavos 1895",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1895,
     "price": "4 USD",
     "images": [
-      "images/101A.jpeg",
-      "images/101B.jpeg"
+      "images/AR37A.jpeg",
+      "images/AR37B.jpeg"
     ],
     "reference": "CJ# 33",
     "grade": "",
@@ -571,15 +571,15 @@
     "soldAt": "2026-10-19T18:25:18.058221+00:00"
   },
   {
-    "id": 107,
+    "id": "AR32",
     "title": "20 Centavos 1899",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "30 USD",
     "images": [
-      "images/107A.jpeg",
-      "images/107B.jpeg"
+      "images/AR32A.jpeg",
+      "images/AR32B.jpeg"
     ],
     "reference": "CJ# 55",
     "grade": "Bueno +",
@@ -922,15 +922,15 @@
     "description": "Acuñada en la Real Ceca de Kongsberg bajo el reinado de Carlos IV durante la unión personal con Suecia, representa una de las últimas emisiones fraccionarias del histórico sistema del Speciedaler y el Skilling. Testimonio de la soberanía económica que el parlamento noruego defendió celosamente en el siglo XIX, esta escasa pieza precedió a la reforma de 1875 que abolió el skilling para dar paso a la corona decimal escandinava."
   },
   {
-    "id": 178,
+    "id": "AR36",
     "title": "2 Centavos 1896",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1896,
     "price": "15 USD",
     "images": [
-      "images/178A.jpeg",
-      "images/178B.jpeg"
+      "images/AR36A.jpeg",
+      "images/AR36B.jpeg"
     ],
     "reference": "CJ# 37",
     "grade": "Muy Bueno +",
@@ -1188,15 +1188,15 @@
     "soldAt": "2026-10-22T00:37:27.870444+00:00"
   },
   {
-    "id": 210,
+    "id": "AR51",
     "title": "1 Peso 1995 FALSA",
     "country": "Argentina",
     "metal": "Monometálica",
     "year": 1995,
     "price": "4 USD",
     "images": [
-      "images/210A.jpeg",
-      "images/210B.jpeg"
+      "images/AR51A.jpeg",
+      "images/AR51B.jpeg"
     ],
     "grade": "Muy Bueno",
     "grade_short": "MB",
@@ -1365,15 +1365,15 @@
     "cantidad": 4
   },
   {
-    "id": 254,
+    "id": "AR39",
     "title": "20 Centavos 1936",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1936,
     "price": "5 USD",
     "images": [
-      "images/254A.jpeg",
-      "images/254B.jpeg"
+      "images/AR39A.jpeg",
+      "images/AR39B.jpeg"
     ],
     "reference": "CJ# 83",
     "grade": "Muy Bueno",
@@ -3617,15 +3617,15 @@
     "cantidad": 1
   },
   {
-    "id": 549,
+    "id": "AR38",
     "title": "2 Centavos 1894",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1894,
     "price": "15 USD",
     "images": [
-      "images/549A.jpeg",
-      "images/549B.jpeg"
+      "images/AR38A.jpeg",
+      "images/AR38B.jpeg"
     ],
     "reference": "CJ# 35",
     "grade": "Excelente -",
@@ -5635,30 +5635,30 @@
     "soldAt": "2026-10-18T23:48:28.538961+00:00"
   },
   {
-    "id": 746,
+    "id": "AR33",
     "title": "10 Centavos 1935",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1935,
     "price": "3 USD",
     "images": [
-      "images/746A.jpeg",
-      "images/746B.jpeg"
+      "images/AR33A.jpeg",
+      "images/AR33B.jpeg"
     ],
     "reference": "CJ# 122",
     "group_id": "ar-10centavos-1935",
     "group_label": "10 Centavos 1935"
   },
   {
-    "id": 747,
+    "id": "AR31",
     "title": "10 Centavos 1935",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1935,
     "price": "3 USD",
     "images": [
-      "images/747A.jpeg",
-      "images/747B.jpeg"
+      "images/AR31A.jpeg",
+      "images/AR31B.jpeg"
     ],
     "reference": "CJ# 122",
     "group_id": "ar-10centavos-1935",
@@ -5712,15 +5712,15 @@
     "soldAt": "2026-10-19T00:02:24.353941+00:00"
   },
   {
-    "id": 754,
+    "id": "AR25",
     "title": "10 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "3 USD",
     "images": [
-      "images/754A.jpeg",
-      "images/754B.jpeg"
+      "images/AR25A.jpeg",
+      "images/AR25B.jpeg"
     ],
     "reference": "CJ# 97"
   },
@@ -5757,15 +5757,15 @@
     "soldAt": "2026-10-19T18:25:18.058221+00:00"
   },
   {
-    "id": 757,
+    "id": "AR29",
     "title": "10 Centavos 1897",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1897,
     "price": "1.5 USD",
     "images": [
-      "images/757A.jpeg",
-      "images/757B.jpeg"
+      "images/AR29A.jpeg",
+      "images/AR29B.jpeg"
     ],
     "reference": "CJ# 91",
     "group_id": "ar-10centavos-1897",
@@ -5787,15 +5787,15 @@
     "soldAt": "2026-10-18T23:43:44.267091+00:00"
   },
   {
-    "id": 759,
+    "id": "AR28",
     "title": "10 Centavos 1914",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1914,
     "price": "6 USD",
     "images": [
-      "images/759A.jpeg",
-      "images/759B.jpeg"
+      "images/AR28A.jpeg",
+      "images/AR28B.jpeg"
     ],
     "reference": "CJ# 103",
     "mintage": "750.733",
@@ -5882,15 +5882,15 @@
     "soldAt": "2026-10-19T00:02:24.353941+00:00"
   },
   {
-    "id": 765,
+    "id": "AR42",
     "title": "20 Centavos 1914",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1914,
     "price": "10 USD",
     "images": [
-      "images/765A.jpeg",
-      "images/765B.jpeg"
+      "images/AR42A.jpeg",
+      "images/AR42B.jpeg"
     ],
     "reference": "CJ# 65",
     "mintage": "526.770",
@@ -5948,15 +5948,15 @@
     "soldAt": "2026-10-18T23:43:44.267091+00:00"
   },
   {
-    "id": 769,
+    "id": "AR44",
     "title": "20 Centavos 1911",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1911,
     "price": "3.5 USD",
     "images": [
-      "images/769A.jpeg",
-      "images/769B.jpeg"
+      "images/AR44A.jpeg",
+      "images/AR44B.jpeg"
     ],
     "reference": "CJ# 62",
     "group_id": "ar-20centavos-1911",
@@ -5980,15 +5980,15 @@
     "soldAt": "2026-10-19T18:25:18.058221+00:00"
   },
   {
-    "id": 771,
+    "id": "AR40",
     "title": "20 Centavos 1909",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1909,
     "price": "2 USD",
     "images": [
-      "images/771A.jpeg",
-      "images/771B.jpeg"
+      "images/AR40A.jpeg",
+      "images/AR40B.jpeg"
     ],
     "reference": "CJ# 60",
     "group_id": "ar-20centavos-1909",
@@ -6012,15 +6012,15 @@
     "soldAt": "2026-10-19T00:02:24.353941+00:00"
   },
   {
-    "id": 773,
+    "id": "AR26",
     "title": "20 Centavos 1905",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1905,
     "price": "3.5 USD",
     "images": [
-      "images/773A.jpeg",
-      "images/773B.jpeg"
+      "images/AR26A.jpeg",
+      "images/AR26B.jpeg"
     ],
     "reference": "CJ# 56",
     "group_id": "ar-20centavos-1905",
@@ -6059,15 +6059,15 @@
     "soldAt": "2026-10-18T23:43:44.267091+00:00"
   },
   {
-    "id": 776,
+    "id": "AR34",
     "title": "20 Centavos 1896",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1896,
     "price": "6 USD",
     "images": [
-      "images/776A.jpeg",
-      "images/776B.jpeg"
+      "images/AR34A.jpeg",
+      "images/AR34B.jpeg"
     ],
     "reference": "CJ# 52",
     "group_id": "ar-20centavos-1896",
@@ -6483,15 +6483,15 @@
     "grade_short": "EX+"
   },
   {
-    "id": 834,
+    "id": "AR53",
     "title": "5 Centavos 1931",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1931,
     "price": "5 USD",
     "images": [
-      "images/834A.jpeg",
-      "images/834B.jpeg"
+      "images/AR53A.jpeg",
+      "images/AR53B.jpeg"
     ],
     "reference": "CJ# 162",
     "grade": "Excelente",
@@ -7528,15 +7528,15 @@
     "description": "Acuñación con la leyenda FNRJ (República Federativa Popular de Yugoslavia) y las 5 antorchas."
   },
   {
-    "id": 943,
+    "id": "AR27",
     "title": "10 Centavos 1899",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "2 USD",
     "images": [
-      "images/943A.jpeg",
-      "images/943B.jpeg"
+      "images/AR27A.jpeg",
+      "images/AR27B.jpeg"
     ],
     "reference": "CJ# 27",
     "grade": "Regular +",
@@ -10863,15 +10863,15 @@
     "publishedAt": "2026-09-04T22:41:19.721383+00:00"
   },
   {
-    "id": 1328,
+    "id": "AR49",
     "title": "1 Esquiú 1990",
     "country": "Argentina - Catamarca",
     "metal": "Plata .900",
     "year": 1990,
     "price": "50 USD",
     "images": [
-      "images/1328A.jpeg",
-      "images/1328B.jpeg"
+      "images/AR49A.jpeg",
+      "images/AR49B.jpeg"
     ],
     "reference": "KM# Tn1",
     "grade": "Excelente",
@@ -10886,15 +10886,15 @@
     "commemorates": "Fray Mamerto Esquiú"
   },
   {
-    "id": 1329,
+    "id": "AR52",
     "title": "1 Esquiú 1990",
     "country": "Argentina - Catamarca",
     "metal": "Plata .900",
     "year": 1990,
     "price": "50 USD",
     "images": [
-      "images/1329A.jpeg",
-      "images/1329B.jpeg"
+      "images/AR52A.jpeg",
+      "images/AR52B.jpeg"
     ],
     "reference": "KM# Tn1",
     "grade": "Excelente",
@@ -10972,15 +10972,15 @@
     "publishedAt": "2026-09-07T13:57:48.788113+00:00"
   },
   {
-    "id": 1340,
+    "id": "AR50",
     "title": "10 Centavos 1882",
     "country": "Argentina",
     "metal": "Plata .900",
     "year": 1882,
     "price": "23 USD",
     "images": [
-      "images/1340A.jpeg",
-      "images/1340B.jpeg"
+      "images/AR50A.jpeg",
+      "images/AR50B.jpeg"
     ],
     "reference": "CJ# 22",
     "grade": "Excelente",
@@ -12009,15 +12009,15 @@
     "publishedAt": "2026-09-16T22:30:04.665033+00:00"
   },
   {
-    "id": 1424,
+    "id": "AR35",
     "title": "2 Centavos 1896",
     "country": "Argentina",
     "metal": "Cobre",
     "year": 1896,
     "price": "8 USD",
     "images": [
-      "images/1424A.jpeg",
-      "images/1424B.jpeg"
+      "images/AR35A.jpeg",
+      "images/AR35B.jpeg"
     ],
     "reference": "CJ# 37",
     "grade": "Bueno-",
@@ -14624,15 +14624,15 @@
     "soldAt": "2026-11-12T19:33:37.565930+00:00"
   },
   {
-    "id": 1550,
+    "id": "AR30",
     "title": "20 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "35 USD",
     "images": [
-      "images/1550A.jpeg",
-      "images/1550B.jpeg"
+      "images/AR30A.jpeg",
+      "images/AR30B.jpeg"
     ],
     "reference": "CJ# 59",
     "grade": "Muy Bueno",
@@ -14646,15 +14646,15 @@
     "group_label": "20 Centavos 1908"
   },
   {
-    "id": 1551,
+    "id": "AR43",
     "title": "20 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "20 USD",
     "images": [
-      "images/1551A.jpeg",
-      "images/1551B.jpeg"
+      "images/AR43A.jpeg",
+      "images/AR43B.jpeg"
     ],
     "reference": "CJ# 59",
     "grade": "Bueno",
@@ -14668,15 +14668,15 @@
     "group_label": "20 Centavos 1908"
   },
   {
-    "id": 1552,
+    "id": "AR41",
     "title": "20 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "50 USD",
     "images": [
-      "images/1552A.jpeg",
-      "images/1552B.jpeg"
+      "images/AR41A.jpeg",
+      "images/AR41B.jpeg"
     ],
     "reference": "CJ# 59",
     "grade": "Muy Bueno +",
@@ -20007,15 +20007,15 @@
     "publishedAt": "2026-11-11T23:05:25.212186+00:00"
   },
   {
-    "id": 1808,
+    "id": "AR57",
     "title": "2 Centavos 1894",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1894,
     "price": "4 USD",
     "images": [
-      "images/1808A.jpeg",
-      "images/1808B.jpeg"
+      "images/AR57A.jpeg",
+      "images/AR57B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Muy Bueno",
@@ -20073,15 +20073,15 @@
     "soldAt": "2026-11-12T19:33:37.565930+00:00"
   },
   {
-    "id": 1811,
+    "id": "AR56",
     "title": "20 Centavos 1908",
     "country": "Argentina",
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "8 USD",
     "images": [
-      "images/1811A.jpeg",
-      "images/1811B.jpeg"
+      "images/AR56A.jpeg",
+      "images/AR56B.jpeg"
     ],
     "reference": "CJ# 59",
     "grade": "Bueno -",
@@ -22320,15 +22320,15 @@
     "publishedAt": "2026-11-17T19:53:40.147287+00:00"
   },
   {
-    "id": 1920,
+    "id": "AR54",
     "title": "2 Centavos 1888",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1888,
     "price": "23 USD",
     "images": [
-      "images/1920A.jpeg",
-      "images/1920B.jpeg"
+      "images/AR54A.jpeg",
+      "images/AR54B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Sin Circular",
@@ -22380,15 +22380,15 @@
     "publishedAt": "2026-11-17T19:53:40.147287+00:00"
   },
   {
-    "id": 1923,
+    "id": "AR48",
     "title": "50 Centavos 1993",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1993,
     "price": "5 USD",
     "images": [
-      "images/1923A.jpeg",
-      "images/1923B.jpeg"
+      "images/AR48A.jpeg",
+      "images/AR48B.jpeg"
     ],
     "reference": "CJ# 5",
     "grade": "Sin Circular",
@@ -22401,15 +22401,15 @@
     "group_label": "50 Centavos 1993"
   },
   {
-    "id": 1924,
+    "id": "AR47",
     "title": "50 Centavos 1993",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1993,
     "price": "5 USD",
     "images": [
-      "images/1924A.jpeg",
-      "images/1924B.jpeg"
+      "images/AR47A.jpeg",
+      "images/AR47B.jpeg"
     ],
     "reference": "CJ# 5",
     "grade": "Sin Circular",
@@ -22810,15 +22810,15 @@
     "soldAt": "2026-11-23T00:11:29.771575+00:00"
   },
   {
-    "id": 1944,
+    "id": "AR58",
     "title": "2 Centavos 1896",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1896,
     "price": "18 USD",
     "images": [
-      "images/1944A.jpeg",
-      "images/1944B.jpeg"
+      "images/AR58A.jpeg",
+      "images/AR58B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Excelente -",
