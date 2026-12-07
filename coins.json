@@ -23814,5 +23814,205 @@
     "diametro": "30",
     "description": "Abdulaziz",
     "publishedAt": "2026-12-07T15:54:03.573164+00:00"
+  },
+  {
+    "id": "C36",
+    "title": "25 Centavos 2025",
+    "country": "Curazao",
+    "metal": "Níquel",
+    "year": 2025,
+    "price": "2.5 USD",
+    "images": [
+      "images/C36A.jpeg",
+      "images/C36B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "3.65",
+    "diametro": "20",
+    "description": "canto ondulado",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 3
+  },
+  {
+    "id": "S4",
+    "title": "25 Centavos 2025",
+    "country": "San Martín",
+    "metal": "Níquel",
+    "year": 2025,
+    "price": "2.5 USD",
+    "images": [
+      "images/S4A.jpeg",
+      "images/S4B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "3.65",
+    "diametro": "20",
+    "description": "General San Martín - borde irregular/ondulado (posible error de acuñación)",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 2,
+    "commemorates": "General San Martín"
+  },
+  {
+    "id": "E64",
+    "title": "1 Dime (10 Centavos) 2026 250 años",
+    "country": "Estados Unidos",
+    "metal": "Cuproníquel",
+    "year": 2026,
+    "price": "2 USD",
+    "images": [
+      "images/E64A.jpeg",
+      "images/E64B.jpeg"
+    ],
+    "reference": "KM# 825",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.268",
+    "diametro": "17.91",
+    "description": "250 años - Ceca Filadelfia (P)",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 6,
+    "commemorates": "250 años"
+  },
+  {
+    "id": "N1",
+    "title": "20 Centavos 2025",
+    "country": "Namibia",
+    "metal": "Cobre",
+    "year": 2025,
+    "price": "2.5 USD",
+    "images": [
+      "images/N1A.jpeg",
+      "images/N1B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2",
+    "diametro": "17.5",
+    "description": "",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00"
+  },
+  {
+    "id": "Y2",
+    "title": "1 Dinar 1938",
+    "country": "Yugoslavia",
+    "metal": "Bronce",
+    "year": 1938,
+    "price": "4 USD",
+    "images": [
+      "images/Y2A.jpeg",
+      "images/Y2B.jpeg"
+    ],
+    "reference": "KM# 19",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.5",
+    "diametro": "21",
+    "description": "",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 2
+  },
+  {
+    "id": "M16",
+    "title": "20 Pesos 2026",
+    "country": "México",
+    "metal": "Bimetálica",
+    "year": 2026,
+    "price": "6 USD",
+    "images": [
+      "images/M16A.jpeg",
+      "images/M16B.jpeg"
+    ],
+    "reference": "N# 581114",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "12.67",
+    "diametro": "30",
+    "description": "Mundial FIFA 2026 - Ceca Mo",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "commemorates": "Mundial FIFA 2026"
+  },
+  {
+    "id": "I16",
+    "title": "5 Rupias 2016",
+    "country": "India",
+    "metal": "Níquel",
+    "year": 2016,
+    "price": "3 USD",
+    "images": [
+      "images/I16A.jpeg",
+      "images/I16B.jpeg"
+    ],
+    "reference": "KM# 496",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "6",
+    "diametro": "23",
+    "description": "Universidad de Mysore - Ceca Mumbai (rombo)",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "commemorates": "Universidad de Mysore"
+  },
+  {
+    "id": "B18",
+    "title": "50 Centavos 2026",
+    "country": "Belice",
+    "metal": "Níquel",
+    "year": 2026,
+    "price": "3.5 USD",
+    "images": [
+      "images/B18A.jpeg",
+      "images/B18B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.25",
+    "diametro": "27.74",
+    "description": "",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00"
+  },
+  {
+    "id": "A32",
+    "title": "1 Céntimo 1964",
+    "country": "Argelia",
+    "metal": "Aluminio",
+    "year": 1964,
+    "price": "2.5 USD",
+    "images": [
+      "images/A32A.jpeg",
+      "images/A32B.jpeg"
+    ],
+    "reference": "KM# 94",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "0.5",
+    "diametro": "16",
+    "description": "",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 3
+  },
+  {
+    "id": "P6",
+    "title": "1 Rupia 2021",
+    "country": "Pakistán",
+    "metal": "Aluminio",
+    "year": 2021,
+    "price": "2.5 USD",
+    "images": [
+      "images/P6A.jpeg",
+      "images/P6B.jpeg"
+    ],
+    "reference": "KM# 67",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1.75",
+    "diametro": "20",
+    "description": "",
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "cantidad": 4
   }
 ]
