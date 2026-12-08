@@ -24122,5 +24122,25 @@
     "group_id": "ar-2-1-2-pesos-1880",
     "group_label": "2 1/2 Pesos 1880",
     "commemorates": "Ejemplares acuñados con cuños orginales robados de Casa de Moneda. Esto lo hace un ejemplar único por la naturaleza de su existencia. En catalogo Janson los cataloga como Ensayos Nacionales."
+  },
+  {
+    "id": "E66",
+    "title": "1 Centavo 2009",
+    "country": "Estados Unidos",
+    "metal": "Cobre",
+    "year": 2009,
+    "price": "1.5 USD",
+    "images": [
+      "images/E66A.jpeg",
+      "images/E66B.jpeg"
+    ],
+    "reference": "KM# 444",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.5",
+    "diametro": "19.05",
+    "description": "Bicentenario de Lincoln",
+    "publishedAt": "2026-12-08T15:53:35.709794+00:00",
+    "commemorates": "Bicentenario de Lincoln"
   }
 ]
