@@ -8114,7 +8114,9 @@
     "mintage": 600000,
     "commemorates": "Zonas climáticas de la Tierra: Zona templada",
     "description": "Zonas climáticas de la Tierra: Zona templada. Escasa.",
-    "publishedAt": "2026-08-05T22:52:23.735711+00:00"
+    "publishedAt": "2026-08-05T22:52:23.735711+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": 1029,
@@ -22304,7 +22306,9 @@
     "description": "",
     "publishedAt": "2026-11-17T19:53:40.147287+00:00",
     "group_id": "pa-4-centesimos-1870",
-    "group_label": "4 Centésimos 1870"
+    "group_label": "4 Centésimos 1870",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": 1919,
@@ -22343,7 +22347,9 @@
     "peso": "10",
     "diametro": "30",
     "description": "",
-    "publishedAt": "2026-11-17T19:53:40.147287+00:00"
+    "publishedAt": "2026-11-17T19:53:40.147287+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": 1921,
@@ -23701,7 +23707,9 @@
     "peso": "5.5",
     "diametro": "22.5",
     "description": "",
-    "publishedAt": "2026-12-07T13:19:48.531175+00:00"
+    "publishedAt": "2026-12-07T13:19:48.531175+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": "AR77",
@@ -23817,7 +23825,9 @@
     "peso": "6.07",
     "diametro": "30",
     "description": "Abdulaziz",
-    "publishedAt": "2026-12-07T15:54:03.573164+00:00"
+    "publishedAt": "2026-12-07T15:54:03.573164+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": "C36",
@@ -23837,7 +23847,7 @@
     "diametro": "20",
     "description": "canto ondulado",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 3
+    "cantidad": 1
   },
   {
     "id": "S4",
@@ -23857,7 +23867,7 @@
     "diametro": "20",
     "description": "General San Martín - borde irregular/ondulado (posible error de acuñación)",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 2,
+    "cantidad": 1,
     "commemorates": "General San Martín"
   },
   {
@@ -23878,7 +23888,7 @@
     "diametro": "17.91",
     "description": "250 años - Ceca Filadelfia (P)",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 6,
+    "cantidad": 3,
     "commemorates": "250 años"
   },
   {
@@ -23898,7 +23908,9 @@
     "peso": "2",
     "diametro": "17.5",
     "description": "",
-    "publishedAt": "2026-12-07T22:56:09.784254+00:00"
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": "Y2",
@@ -23958,7 +23970,9 @@
     "diametro": "23",
     "description": "Universidad de Mysore - Ceca Mumbai (rombo)",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "commemorates": "Universidad de Mysore"
+    "commemorates": "Universidad de Mysore",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": "B18",
@@ -23977,7 +23991,9 @@
     "peso": "8.25",
     "diametro": "27.74",
     "description": "",
-    "publishedAt": "2026-12-07T22:56:09.784254+00:00"
+    "publishedAt": "2026-12-07T22:56:09.784254+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
     "id": "A32",
@@ -23997,7 +24013,7 @@
     "diametro": "16",
     "description": "",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 3
+    "cantidad": 1
   },
   {
     "id": "P6",
@@ -24017,7 +24033,7 @@
     "diametro": "20",
     "description": "",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 4
+    "cantidad": 2
   },
   {
     "id": "E65",
@@ -24037,6 +24053,8 @@
     "diametro": 19.05,
     "description": "Bicentenario del nacimiento de Lincoln: las 4 escenas del reverso (cabaña natal de 1809, juventud en Indiana, vida profesional en Illinois y Capitolio)",
     "publishedAt": "2026-12-07T22:59:01.704974+00:00",
-    "cantidad": 4
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-08T00:13:39.720823+00:00"
   }
 ]
