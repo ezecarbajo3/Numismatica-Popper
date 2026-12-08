@@ -1288,15 +1288,15 @@
     "soldAt": "2026-10-18T01:14:57.404923+00:00"
   },
   {
-    "id": 249,
+    "id": "E67",
     "title": "5 Fils 1974",
     "country": "Emiratos Árabes Unidos",
     "metal": "Bronce",
     "year": 1974,
     "price": "3 USD",
     "images": [
-      "images/249A.jpeg",
-      "images/249B.jpeg"
+      "images/E67A.jpeg",
+      "images/E67B.jpeg"
     ],
     "reference": "KM# 2.1",
     "grade": "Sin Circular",
@@ -10031,15 +10031,15 @@
     "cantidad": 1
   },
   {
-    "id": 1271,
+    "id": "M19",
     "title": "10 Laari 2012",
     "country": "Maldivas",
     "metal": "Aluminio",
     "year": 2012,
     "price": "2.5 USD",
     "images": [
-      "images/1271A.jpeg",
-      "images/1271B.jpeg"
+      "images/M19A.jpeg",
+      "images/M19B.jpeg"
     ],
     "reference": "KM# 115",
     "grade": "Sin Circular",
@@ -15750,15 +15750,15 @@
     "soldAt": "2026-10-25T23:41:03.110061+00:00"
   },
   {
-    "id": 1603,
+    "id": "U8",
     "title": "2 Chelines 1987",
     "country": "Uganda",
     "metal": "Cobre",
     "year": 1987,
     "price": "2.5 USD",
     "images": [
-      "images/1603A.jpeg",
-      "images/1603B.jpeg"
+      "images/U8A.jpeg",
+      "images/U8B.jpeg"
     ],
     "reference": "KM# 28",
     "grade": "Sin Circular",
@@ -21719,15 +21719,15 @@
     "commemorates": "Francisco Franco"
   },
   {
-    "id": 1889,
+    "id": "M18",
     "title": "1 Penique 2002",
     "country": "Man, Isla de",
     "metal": "Cobre",
     "year": 2002,
     "price": "2.5 USD",
     "images": [
-      "images/1889A.jpeg",
-      "images/1889B.jpeg"
+      "images/M18A.jpeg",
+      "images/M18B.jpeg"
     ],
     "reference": "KM# 1036",
     "grade": "Sin Circular",
@@ -22068,15 +22068,15 @@
     "cantidad": 2
   },
   {
-    "id": 1906,
+    "id": "I17",
     "title": "1 Penny 1998",
     "country": "Islas Malvinas",
     "metal": "Cobre",
     "year": 1998,
     "price": "3 USD",
     "images": [
-      "images/1906A.jpeg",
-      "images/1906B.jpeg"
+      "images/I17A.jpeg",
+      "images/I17B.jpeg"
     ],
     "reference": "KM# 2a",
     "grade": "Sin Circular",
