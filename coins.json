@@ -23867,8 +23867,10 @@
     "diametro": "20",
     "description": "General San Martín - borde irregular/ondulado (posible error de acuñación)",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 1,
-    "commemorates": "General San Martín"
+    "cantidad": 0,
+    "commemorates": "General San Martín",
+    "status": "sold",
+    "soldAt": "2026-12-08T13:10:08.703213+00:00"
   },
   {
     "id": "E64",
@@ -23950,7 +23952,9 @@
     "diametro": "30",
     "description": "Mundial FIFA 2026 - Ceca Mo",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "commemorates": "Mundial FIFA 2026"
+    "commemorates": "Mundial FIFA 2026",
+    "status": "sold",
+    "soldAt": "2026-12-08T13:10:08.703213+00:00"
   },
   {
     "id": "I16",
