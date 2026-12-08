@@ -159,7 +159,9 @@
     "grade_short": "B",
     "peso": 10,
     "diametro": 30,
-    "description": ""
+    "description": "",
+    "status": "sold",
+    "soldAt": "2026-12-08T14:39:32.415128+00:00"
   },
   {
     "id": "M10",
@@ -2293,7 +2295,9 @@
       "images/E24A.jpeg",
       "images/E24B.jpeg"
     ],
-    "reference": "KM# 202b"
+    "reference": "KM# 202b",
+    "status": "sold",
+    "soldAt": "2026-12-08T14:39:32.415128+00:00"
   },
   {
     "id": "E31",
@@ -4877,7 +4881,9 @@
       "images/685A.jpeg",
       "images/685B.jpeg"
     ],
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-08T14:39:32.415128+00:00"
   },
   {
     "id": 686,
@@ -4964,7 +4970,7 @@
       "images/691A.jpeg",
       "images/691B.jpeg"
     ],
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 692,
@@ -4980,7 +4986,9 @@
     "images": [
       "images/692A.jpeg",
       "images/692B.jpeg"
-    ]
+    ],
+    "status": "sold",
+    "soldAt": "2026-12-08T14:39:32.415128+00:00"
   },
   {
     "id": 693,
@@ -21948,7 +21956,9 @@
     "peso": "2.15",
     "diametro": "23",
     "description": "",
-    "publishedAt": "2026-11-17T18:54:25.546878+00:00"
+    "publishedAt": "2026-11-17T18:54:25.546878+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T14:39:32.415128+00:00"
   },
   {
     "id": 1901,
@@ -23890,7 +23900,7 @@
     "diametro": "17.91",
     "description": "250 años - Ceca Filadelfia (P)",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
-    "cantidad": 3,
+    "cantidad": 2,
     "commemorates": "250 años"
   },
   {
