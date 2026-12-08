@@ -818,15 +818,15 @@
     "soldAt": "2026-10-02T02:09:04.482010+00:00"
   },
   {
-    "id": 157,
+    "id": "P7",
     "title": "5 Centavos 1927",
     "country": "Portugal",
     "metal": "Bronce",
     "year": 1927,
     "price": "4 USD",
     "images": [
-      "images/157A.jpeg",
-      "images/157B.jpeg"
+      "images/P7A.jpeg",
+      "images/P7B.jpeg"
     ],
     "reference": "KM# 572",
     "grade": "Muy Bueno",
@@ -4663,14 +4663,14 @@
     "metal": "Cuproníquel"
   },
   {
-    "id": 664,
+    "id": "R2",
     "title": "2 Shillings 1967",
     "country": "Reino Unido",
     "year": 1967,
     "price": "3 USD",
     "images": [
-      "images/664A.jpeg",
-      "images/664B.jpeg"
+      "images/R2A.jpeg",
+      "images/R2B.jpeg"
     ],
     "reference": "KM# 906",
     "metal": "Cuproníquel"
@@ -11403,15 +11403,15 @@
     "publishedAt": "2026-09-09T21:17:41.188046+00:00"
   },
   {
-    "id": 1382,
+    "id": "C37",
     "title": "25 Cents 1973",
     "country": "Canadá",
     "metal": "Níquel",
     "year": 1973,
     "price": "3 USD",
     "images": [
-      "images/1382A.jpeg",
-      "images/1382B.jpeg"
+      "images/C37A.jpeg",
+      "images/C37B.jpeg"
     ],
     "reference": "KM# 81",
     "grade": "",
@@ -13131,15 +13131,15 @@
     "soldAt": "2026-10-19T18:35:23.923101+00:00"
   },
   {
-    "id": 1477,
+    "id": "Z3",
     "title": "5 Ngwee 1987",
     "country": "Zambia",
     "metal": "Cobre",
     "year": 1987,
     "price": "3.5 USD",
     "images": [
-      "images/1477A.jpeg",
-      "images/1477B.jpeg"
+      "images/Z3A.jpeg",
+      "images/Z3B.jpeg"
     ],
     "reference": "KM# 11",
     "grade": "Muy Bueno -",
@@ -18715,15 +18715,15 @@
     "soldAt": "2026-11-09T03:21:46.554201+00:00"
   },
   {
-    "id": 1744,
+    "id": "H6",
     "title": "20 Fillér 1894",
     "country": "Hungría",
     "metal": "Níquel",
     "year": 1894,
     "price": "3 USD",
     "images": [
-      "images/1744A.jpeg",
-      "images/1744B.jpeg"
+      "images/H6A.jpeg",
+      "images/H6B.jpeg"
     ],
     "reference": "KM# 483",
     "grade": "Bueno +",
