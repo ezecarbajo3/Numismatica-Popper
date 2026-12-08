@@ -8179,9 +8179,11 @@
     "grade": "Muy Bueno +",
     "grade_short": "MB+",
     "mintage": 9000000,
-    "cantidad": 1,
+    "cantidad": 0,
     "description": "",
-    "publishedAt": "2026-08-05T22:52:23.735711+00:00"
+    "publishedAt": "2026-08-05T22:52:23.735711+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T15:36:36.116648+00:00"
   },
   {
     "id": 1040,
@@ -21755,7 +21757,9 @@
     "diametro": "20",
     "description": "",
     "publishedAt": "2026-11-17T18:06:31.890977+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-08T15:36:36.116648+00:00"
   },
   {
     "id": "E51",
@@ -21774,7 +21778,9 @@
     "peso": "8.5",
     "diametro": "25",
     "description": "Máscara de Tutankamón",
-    "publishedAt": "2026-11-17T18:06:31.890977+00:00"
+    "publishedAt": "2026-11-17T18:06:31.890977+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T15:36:36.116648+00:00"
   },
   {
     "id": 1892,
@@ -22991,7 +22997,9 @@
     "grade_short": "MB+",
     "mintage": 25000,
     "description": "",
-    "publishedAt": "2026-11-18T14:22:39.948590+00:00"
+    "publishedAt": "2026-11-18T14:22:39.948590+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-08T15:36:36.116648+00:00"
   },
   {
     "id": 1952,
