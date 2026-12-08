@@ -2074,7 +2074,7 @@
     "grade_short": "EX"
   },
   {
-    "id": 361,
+    "id": "M17",
     "title": "20 Centavos 1946",
     "country": "México",
     "metal": "Bronce",
@@ -2083,8 +2083,8 @@
     "reference": "KM# 439",
     "description": "patina hermosa",
     "images": [
-      "images/361A.jpeg",
-      "images/361B.jpeg"
+      "images/M17A.jpeg",
+      "images/M17B.jpeg"
     ],
     "grade": "Muy Bueno -",
     "grade_short": "MB-"
@@ -4074,14 +4074,14 @@
     "soldAt": "2026-10-06T17:06:04.280661+00:00"
   },
   {
-    "id": 597,
+    "id": "S7",
     "title": "2 Francos 1969",
     "country": "Suiza",
     "year": 1969,
     "price": "3 USD",
     "images": [
-      "images/597A.jpeg",
-      "images/597B.jpeg"
+      "images/S7A.jpeg",
+      "images/S7B.jpeg"
     ],
     "grade": "Sin Circular -",
     "grade_short": "SC-",
@@ -11284,15 +11284,15 @@
     "soldAt": "2026-09-25T11:57:05.592311+00:00"
   },
   {
-    "id": 1369,
+    "id": "S6",
     "title": "10 Rupees 2013",
     "country": "Sri Lanka",
     "metal": "Acero inoxidable",
     "year": 2013,
     "price": "3.5 USD",
     "images": [
-      "images/1369A.jpeg",
-      "images/1369B.jpeg"
+      "images/S6A.jpeg",
+      "images/S6B.jpeg"
     ],
     "reference": "KM# 181a",
     "grade": "Sin Circular -",
@@ -11344,15 +11344,15 @@
     "publishedAt": "2026-09-09T21:06:39.898812+00:00"
   },
   {
-    "id": 1372,
+    "id": "S5",
     "title": "10 Rupees 2017",
     "country": "Sri Lanka",
     "metal": "Acero chapado en cromo",
     "year": 2017,
     "price": "3.5 USD",
     "images": [
-      "images/1372A.jpeg",
-      "images/1372B.jpeg"
+      "images/S5A.jpeg",
+      "images/S5B.jpeg"
     ],
     "reference": "KM# 217",
     "grade": "Excelente +",
@@ -17028,15 +17028,15 @@
     "soldAt": "2026-10-28T23:49:04.170278+00:00"
   },
   {
-    "id": 1664,
+    "id": "A33",
     "title": "2 Chelines 1946",
     "country": "Austria",
     "metal": "Aluminio",
     "year": 1946,
     "price": "3 USD",
     "images": [
-      "images/1664A.jpeg",
-      "images/1664B.jpeg"
+      "images/A33A.jpeg",
+      "images/A33B.jpeg"
     ],
     "reference": "KM# 2872",
     "grade": "Muy Bueno +",
@@ -17647,15 +17647,15 @@
     "commemorates": "Eduardo VII"
   },
   {
-    "id": 1693,
+    "id": "H4",
     "title": "20 Céntimos 1991",
     "country": "Haití",
     "metal": "Cuproníquel",
     "year": 1991,
     "price": "3 USD",
     "images": [
-      "images/1693A.jpeg",
-      "images/1693B.jpeg"
+      "images/H4A.jpeg",
+      "images/H4B.jpeg"
     ],
     "reference": "KM# 152",
     "grade": "Sin Circular",
@@ -17666,15 +17666,15 @@
     "publishedAt": "2026-11-04T13:42:59.738673+00:00"
   },
   {
-    "id": 1694,
+    "id": "H5",
     "title": "50 Céntimos 1991",
     "country": "Haití",
     "metal": "Cuproníquel",
     "year": 1991,
     "price": "3 USD",
     "images": [
-      "images/1694A.jpeg",
-      "images/1694B.jpeg"
+      "images/H5A.jpeg",
+      "images/H5B.jpeg"
     ],
     "reference": "KM# 153",
     "grade": "Sin Circular",
@@ -19665,15 +19665,15 @@
     "publishedAt": "2026-11-08T00:24:54.899100+00:00"
   },
   {
-    "id": 1791,
+    "id": "F12",
     "title": "10 Céntimos 1862",
     "country": "Francia",
     "metal": "Bronce",
     "year": 1862,
     "price": "3 USD",
     "images": [
-      "images/1791A.jpeg",
-      "images/1791B.jpeg"
+      "images/F12A.jpeg",
+      "images/F12B.jpeg"
     ],
     "reference": "KM# 798",
     "grade": "Bueno +",
