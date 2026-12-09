@@ -24143,5 +24143,149 @@
     "description": "Bicentenario de Lincoln",
     "publishedAt": "2026-12-08T15:53:35.709794+00:00",
     "commemorates": "Bicentenario de Lincoln"
+  },
+  {
+    "id": "C38",
+    "title": "1 Dólar 2026",
+    "country": "Canadá",
+    "metal": "Latón",
+    "year": 2026,
+    "price": "4 USD",
+    "images": [
+      "images/C38A.jpeg",
+      "images/C38B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 2000000,
+    "peso": "6.27",
+    "diametro": "26.5",
+    "description": "Copa Mundial FIFA - Carlos III - hoja de arce coloreada",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00",
+    "commemorates": "Copa Mundial FIFA - Carlos III"
+  },
+  {
+    "id": "E70",
+    "title": "1 Dólar 2020",
+    "country": "Estados Unidos",
+    "metal": "Latón",
+    "year": 2020,
+    "price": "4 USD",
+    "images": [
+      "images/E70A.jpeg",
+      "images/E70B.jpeg"
+    ],
+    "reference": "KM# 733",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.1",
+    "diametro": "26.5",
+    "description": "George H. W. Bush",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00",
+    "commemorates": "George H. W. Bush"
+  },
+  {
+    "id": "E71",
+    "title": "1 Dólar 2019 Vacuna Polio",
+    "country": "Estados Unidos",
+    "metal": "Latón",
+    "year": 2019,
+    "price": "4 USD",
+    "images": [
+      "images/E71A.jpeg",
+      "images/E71B.jpeg"
+    ],
+    "reference": "KM# 707",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 490200,
+    "peso": "8.1",
+    "diametro": "26.5",
+    "description": "Vacuna Polio",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00",
+    "commemorates": "Vacuna Polio"
+  },
+  {
+    "id": "C39",
+    "title": "50 Centavos 2026",
+    "country": "Curazao",
+    "metal": "Níquel",
+    "year": 2026,
+    "price": "6 USD",
+    "images": [
+      "images/C39A.jpeg",
+      "images/C39B.jpeg"
+    ],
+    "reference": "",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 95000,
+    "peso": "4.45",
+    "diametro": "22.25",
+    "description": "Selección de fútbol",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00",
+    "commemorates": "Selección de fútbol"
+  },
+  {
+    "id": "P8",
+    "title": "1 Centavo 1919",
+    "country": "Perú",
+    "metal": "Bronce",
+    "year": 1919,
+    "price": "4 USD",
+    "images": [
+      "images/P8A.jpeg",
+      "images/P8B.jpeg"
+    ],
+    "reference": "KM# 187",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 4000000,
+    "peso": "4.85",
+    "diametro": "19.6",
+    "description": "",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00"
+  },
+  {
+    "id": "E72",
+    "title": "1/4 Dólar 1926",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1926,
+    "price": "17 USD",
+    "images": [
+      "images/E72A.jpeg",
+      "images/E72B.jpeg"
+    ],
+    "reference": "KM# 145",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00"
+  },
+  {
+    "id": "AR81",
+    "title": "20 Centavos 1882",
+    "country": "Argentina",
+    "metal": "Plata .900",
+    "year": 1882,
+    "price": "25 USD",
+    "images": [
+      "images/AR81A.jpeg",
+      "images/AR81B.jpeg"
+    ],
+    "reference": "CJ# 19",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 762027,
+    "peso": "5",
+    "diametro": "23.3",
+    "description": "",
+    "publishedAt": "2026-12-09T15:47:55.522600+00:00",
+    "group_id": "ar-20centavos-1882",
+    "group_label": "20 Centavos 1882"
   }
 ]
