@@ -24293,5 +24293,440 @@
     "publishedAt": "2026-12-09T15:47:55.522600+00:00",
     "group_id": "ar-20centavos-1882",
     "group_label": "20 Centavos 1882"
+  },
+  {
+    "id": "P9",
+    "title": "50 Soles de Oro 1980",
+    "country": "Perú",
+    "metal": "Bronce",
+    "year": 1980,
+    "price": "2 USD",
+    "images": [
+      "images/P9A.jpeg",
+      "images/P9B.jpeg"
+    ],
+    "reference": "KM# 273",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "9",
+    "diametro": "28",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "B19",
+    "title": "10 Centavos 1997",
+    "country": "Bolivia",
+    "metal": "Cobre",
+    "year": 1997,
+    "price": "2 USD",
+    "images": [
+      "images/B19A.jpeg",
+      "images/B19B.jpeg"
+    ],
+    "reference": "KM# 202a",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.23",
+    "diametro": "19",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "U9",
+    "title": "50 Pesos 2011 Bicentenario",
+    "country": "Uruguay",
+    "metal": "Bronce",
+    "year": 2011,
+    "price": "2.5 USD",
+    "images": [
+      "images/U9A.jpeg",
+      "images/U9B.jpeg"
+    ],
+    "reference": "",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 1000,
+    "peso": "10.4",
+    "diametro": "28",
+    "description": "Bicentenario",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Bicentenario"
+  },
+  {
+    "id": "P10",
+    "title": "1/2 Sol de Oro 1947",
+    "country": "Perú",
+    "metal": "Latón",
+    "year": 1947,
+    "price": "2.5 USD",
+    "images": [
+      "images/P10A.jpeg",
+      "images/P10B.jpeg"
+    ],
+    "reference": "KM# 220",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "7.4",
+    "diametro": "27",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "C40",
+    "title": "1 Peso 1987",
+    "country": "Cuba",
+    "metal": "Latón",
+    "year": 1987,
+    "price": "2.5 USD",
+    "images": [
+      "images/C40A.jpeg",
+      "images/C40B.jpeg"
+    ],
+    "reference": "KM# 105",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "6",
+    "diametro": "24.5",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "V2",
+    "title": "121/2 Céntimos 1946",
+    "country": "Venezuela",
+    "metal": "Cuproníquel",
+    "year": 1946,
+    "price": "3 USD",
+    "images": [
+      "images/V2A.jpeg",
+      "images/V2B.jpeg"
+    ],
+    "reference": "Y# 30a",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "5",
+    "diametro": "23",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "Y3",
+    "title": "1 Dinar 1963",
+    "country": "Yugoslavia",
+    "metal": "Aluminio",
+    "year": 1963,
+    "price": "2.5 USD",
+    "images": [
+      "images/Y3A.jpeg",
+      "images/Y3B.jpeg"
+    ],
+    "reference": "KM# 36",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "0.9",
+    "diametro": "19.8",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "H7",
+    "title": "1 Dólar 1978",
+    "country": "Hong Kong",
+    "metal": "Cuproníquel",
+    "year": 1978,
+    "price": "3 USD",
+    "images": [
+      "images/H7A.jpeg",
+      "images/H7B.jpeg"
+    ],
+    "reference": "KM# 43",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "7.1",
+    "diametro": "25.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "F14",
+    "title": "5 Centavos 1992",
+    "country": "Fiyi",
+    "metal": "Níquel",
+    "year": 1992,
+    "price": "2.5 USD",
+    "images": [
+      "images/F14A.jpeg",
+      "images/F14B.jpeg"
+    ],
+    "reference": "KM# 51a",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.35",
+    "diametro": "19.41",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "AR82",
+    "title": "2 Centavos 1947",
+    "country": "Argentina",
+    "metal": "Bronce",
+    "year": 1947,
+    "price": "2 USD",
+    "images": [
+      "images/AR82A.jpeg",
+      "images/AR82B.jpeg"
+    ],
+    "reference": "CJ# 181",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "mintage": 4395000,
+    "peso": "3.4",
+    "diametro": "20",
+    "description": "Ideal para mejorar estado",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "group_id": "ar-2centavos-1947",
+    "group_label": "2 Centavos 1947"
+  },
+  {
+    "id": "N2",
+    "title": "5 Øre 1961",
+    "country": "Noruega",
+    "metal": "Bronce",
+    "year": 1961,
+    "price": "3 USD",
+    "images": [
+      "images/N2A.jpeg",
+      "images/N2B.jpeg"
+    ],
+    "reference": "KM# 405",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 4554026,
+    "peso": "8",
+    "diametro": "27",
+    "description": "Olav V - Ceca Kongsberg",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "Y4",
+    "title": "5 Francos 1991",
+    "country": "Yibuti",
+    "metal": "Aluminio",
+    "year": 1991,
+    "price": "4 USD",
+    "images": [
+      "images/Y4A.jpeg",
+      "images/Y4B.jpeg"
+    ],
+    "reference": "KM# 22",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 2000000,
+    "peso": "3.75",
+    "diametro": "31",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "U10",
+    "title": "20 Centésimos 1942",
+    "country": "Uruguay",
+    "metal": "Plata .720",
+    "year": 1942,
+    "price": "4 USD",
+    "images": [
+      "images/U10A.jpeg",
+      "images/U10B.jpeg"
+    ],
+    "reference": "KM# 29",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "peso": "3",
+    "diametro": "18.5",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "U11",
+    "title": "50 Centésimos 1943",
+    "country": "Uruguay",
+    "metal": "Plata .720",
+    "year": 1943,
+    "price": "8 USD",
+    "images": [
+      "images/U11A.jpeg",
+      "images/U11B.jpeg"
+    ],
+    "reference": "KM# 31",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "7",
+    "diametro": "24",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "U12",
+    "title": "1 Peso 1942",
+    "country": "Uruguay",
+    "metal": "Plata .720",
+    "year": 1942,
+    "price": "11 USD",
+    "images": [
+      "images/U12A.jpeg",
+      "images/U12B.jpeg"
+    ],
+    "reference": "KM# 30",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "9",
+    "diametro": "27",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "G10",
+    "title": "10 Pesewas 1967",
+    "country": "Ghana",
+    "metal": "Cuproníquel",
+    "year": 1967,
+    "price": "4.5 USD",
+    "images": [
+      "images/G10A.jpeg",
+      "images/G10B.jpeg"
+    ],
+    "reference": "KM# 16",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "5.66",
+    "diametro": "23.5",
+    "description": "",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "M20",
+    "title": "1 Franco 1943",
+    "country": "Mónaco",
+    "metal": "Aluminio",
+    "year": 1943,
+    "price": "4 USD",
+    "images": [
+      "images/M20A.jpeg",
+      "images/M20B.jpeg"
+    ],
+    "reference": "KM# 120",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "1.3",
+    "diametro": "23",
+    "description": "Francisco Franco - Luis II",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Francisco Franco"
+  },
+  {
+    "id": "C41",
+    "title": "100 Mils 1955",
+    "country": "Chipre",
+    "metal": "Cuproníquel",
+    "year": 1955,
+    "price": "7.5 USD",
+    "images": [
+      "images/C41A.jpeg",
+      "images/C41B.jpeg"
+    ],
+    "reference": "KM# 37",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 2500000,
+    "peso": "11.31",
+    "diametro": "28.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "R3",
+    "title": "3 Peniques 1919",
+    "country": "Reino Unido",
+    "metal": "Plata .925",
+    "year": 1919,
+    "price": "5.5 USD",
+    "images": [
+      "images/R3A.jpeg",
+      "images/R3B.jpeg"
+    ],
+    "reference": "KM# 813",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "1.41",
+    "diametro": "16",
+    "description": "Jorge V",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Jorge V"
+  },
+  {
+    "id": "S8",
+    "title": "1 Corona 1946",
+    "country": "Suecia",
+    "metal": "Plata .400",
+    "year": 1946,
+    "price": "11 USD",
+    "images": [
+      "images/S8A.jpeg",
+      "images/S8B.jpeg"
+    ],
+    "reference": "KM# 814",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "7",
+    "diametro": "25",
+    "description": "Gustavo V",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+  },
+  {
+    "id": "R4",
+    "title": "1/2 Penique 1964",
+    "country": "Rodesia y Nyasalandia",
+    "metal": "Bronce",
+    "year": 1964,
+    "price": "10 USD",
+    "images": [
+      "images/R4A.jpeg",
+      "images/R4B.jpeg"
+    ],
+    "reference": "KM# 1",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 1440000,
+    "peso": "2.92",
+    "diametro": "21",
+    "description": "Isabel II - La Federación de Rodesia y Nyasalandia fue una unión semiindependiente de tres territorios coloniales británicos en el sur de África (Rodesia del Sur, Rodesia del Norte y Nyasalandia) que existió entre 1953 y 1963. Creada por el Reino Unido principalmente para impulsar el desarrollo económico integrado de la región y frenar la influencia de la Sudáfrica del apartheid, la federación estuvo controlada políticamente por una minoría blanca, lo que provocó una intensa resistencia de la población africana local y llevó a su rápida disolución tras apenas diez años",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "T1",
+    "title": "5 Centavos 1945",
+    "country": "Terranova",
+    "metal": "Plata .800",
+    "year": 1945,
+    "price": "21 USD",
+    "images": [
+      "images/T1A.jpeg",
+      "images/T1B.jpeg"
+    ],
+    "reference": "KM# 19a",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 203828,
+    "peso": "1.166",
+    "diametro": "15.49",
+    "description": "Jorge VI - Ceca C - En la década de 1940, Terranova era un territorio separado de Canadá conocido como el Dominio de Terranova, pero tras haber quedado en bancarrota durante la Gran Depresión, era gobernado directamente por una comisión designada desde el Reino Unido. Durante la Segunda Guerra Mundial, su ubicación estratégica en el Atlántico Norte revitalizó su economía gracias a la instalación de bases militares aliadas, principalmente de Estados Unidos y Canadá. Finalmente, tras la guerra, la población decidió su futuro en dos reñidos referéndums en 1948 y, el 31 de marzo de 1949, Terranova dejó de ser un dominio británico independiente para incorporarse formalmente como la décima provincia de Canadá",
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "commemorates": "Jorge VI"
   }
 ]
