@@ -23535,7 +23535,9 @@
     "diametro": "33",
     "description": "Mundial de Fútbol 1978 - Increíble pátina",
     "publishedAt": "2026-11-25T21:53:32.891565+00:00",
-    "commemorates": "Mundial de Fútbol 1978"
+    "commemorates": "Mundial de Fútbol 1978",
+    "status": "sold",
+    "soldAt": "2026-12-09T01:17:07.063305+00:00"
   },
   {
     "id": "F1",
