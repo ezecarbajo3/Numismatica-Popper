@@ -1306,7 +1306,9 @@
     "peso": 3.75,
     "diametro": 22,
     "description": "",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-09T14:14:55.160823+00:00"
   },
   {
     "id": 251,
