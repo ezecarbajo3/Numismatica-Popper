@@ -14370,15 +14370,15 @@
     "publishedAt": "2026-10-24T04:52:54.833015+00:00"
   },
   {
-    "id": 1537,
+    "id": "E69",
     "title": "1/2 Dollar 1964",
     "country": "Estados Unidos",
     "metal": "Plata .900",
     "year": 1964,
     "price": "20 USD",
     "images": [
-      "images/1537A.jpeg",
-      "images/1537B.jpeg"
+      "images/E69A.jpeg",
+      "images/E69B.jpeg"
     ],
     "reference": "KM# 202",
     "grade": "Bueno -",
@@ -23969,8 +23969,7 @@
     "description": "Mundial FIFA 2026 - Ceca Mo",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
     "commemorates": "Mundial FIFA 2026",
-    "status": "sold",
-    "soldAt": "2026-12-08T13:10:08.703213+00:00"
+    "cantidad": 1
   },
   {
     "id": "I16",
