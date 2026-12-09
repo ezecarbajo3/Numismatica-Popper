@@ -12457,15 +12457,15 @@
     "soldAt": "2026-11-03T13:48:21.517946-03:00"
   },
   {
-    "id": 1445,
+    "id": "F13",
     "title": "2 Francos 1869",
     "country": "Francia",
     "metal": "Plata .835",
     "year": 1869,
     "price": "25 USD",
     "images": [
-      "images/1445A.jpeg",
-      "images/1445B.jpeg"
+      "images/F13A.jpeg",
+      "images/F13B.jpeg"
     ],
     "reference": "KM# 807",
     "grade": "Muy Bueno +",
@@ -23618,15 +23618,15 @@
     "cantidad": 2
   },
   {
-    "id": "A28",
+    "id": "AR80",
     "title": "2 Centavos 1896",
     "country": "Argentina",
     "metal": "Bronce",
     "year": 1896,
     "price": "15 USD",
     "images": [
-      "images/A28A.jpeg",
-      "images/A28B.jpeg"
+      "images/AR80A.jpeg",
+      "images/AR80B.jpeg"
     ],
     "reference": "KM# 33",
     "grade": "Muy Bueno",
