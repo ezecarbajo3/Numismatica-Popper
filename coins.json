@@ -23969,7 +23969,9 @@
     "description": "Mundial FIFA 2026 - Ceca Mo",
     "publishedAt": "2026-12-07T22:56:09.784254+00:00",
     "commemorates": "Mundial FIFA 2026",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-09T12:34:28.826551+00:00"
   },
   {
     "id": "I16",
