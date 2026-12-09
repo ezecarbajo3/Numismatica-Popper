@@ -833,7 +833,9 @@
     "grade_short": "MB",
     "peso": 3.1,
     "diametro": 19.2,
-    "description": ""
+    "description": "",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 164,
@@ -1304,7 +1306,7 @@
     "peso": 3.75,
     "diametro": 22,
     "description": "",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 251,
@@ -2087,7 +2089,9 @@
       "images/M17B.jpeg"
     ],
     "grade": "Muy Bueno -",
-    "grade_short": "MB-"
+    "grade_short": "MB-",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 362,
@@ -11362,7 +11366,9 @@
     "diametro": "26.5",
     "description": "150 Aniversario del Té de Ceilán",
     "publishedAt": "2026-09-09T21:06:39.898812+00:00",
-    "commemorates": "150 Aniversario del Té de Ceilán"
+    "commemorates": "150 Aniversario del Té de Ceilán",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 1377,
@@ -11420,7 +11426,9 @@
     "diametro": "23.88",
     "description": "Centenario de la Real Policía Montada del Canadá",
     "publishedAt": "2026-09-09T21:17:41.188046+00:00",
-    "commemorates": "Centenario de la Real Policía Montada del Canadá"
+    "commemorates": "Centenario de la Real Policía Montada del Canadá",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": "D8",
@@ -13147,7 +13155,9 @@
     "peso": "2.83",
     "diametro": "19.4",
     "description": "",
-    "publishedAt": "2026-09-29T15:51:50.301485+00:00"
+    "publishedAt": "2026-09-29T15:51:50.301485+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": "E12",
@@ -15766,7 +15776,9 @@
     "peso": "8",
     "diametro": "24",
     "description": "",
-    "publishedAt": "2026-10-25T16:36:39.532094+00:00"
+    "publishedAt": "2026-10-25T16:36:39.532094+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 1604,
@@ -17044,7 +17056,9 @@
     "peso": "2.8",
     "diametro": "28",
     "description": "",
-    "publishedAt": "2026-10-28T22:41:20.547533+00:00"
+    "publishedAt": "2026-10-28T22:41:20.547533+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 1665,
@@ -19683,7 +19697,9 @@
     "diametro": "30",
     "description": "Napoleón III - Ceca A (París)",
     "publishedAt": "2026-11-08T00:24:54.899100+00:00",
-    "commemorates": "Napoleón III"
+    "commemorates": "Napoleón III",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 1792,
@@ -21736,7 +21752,7 @@
     "diametro": "20.32",
     "description": "Ancient Keeills of Mann - Isabel II",
     "publishedAt": "2026-11-17T18:06:31.890977+00:00",
-    "cantidad": 2,
+    "cantidad": 1,
     "commemorates": "Ancient Keeills of Mann - Isabel II"
   },
   {
@@ -22085,7 +22101,9 @@
     "diametro": "20.32",
     "description": "Isabel II",
     "publishedAt": "2026-11-17T18:54:25.546878+00:00",
-    "commemorates": "Isabel II"
+    "commemorates": "Isabel II",
+    "status": "sold",
+    "soldAt": "2026-12-09T00:12:11.856224+00:00"
   },
   {
     "id": 1907,
