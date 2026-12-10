@@ -21387,15 +21387,15 @@
     "soldAt": "2026-11-16T14:26:23.148837+00:00"
   },
   {
-    "id": 1873,
+    "id": "AR83",
     "title": "1 Peso 1959",
     "country": "Argentina",
     "metal": "Acero niquelado",
     "year": 1959,
     "price": "19.5 USD",
     "images": [
-      "images/1873A.jpeg",
-      "images/1873B.jpeg"
+      "images/AR83A.jpeg",
+      "images/AR83B.jpeg"
     ],
     "reference": "CJ# 254",
     "grade": "Sin Circular",
