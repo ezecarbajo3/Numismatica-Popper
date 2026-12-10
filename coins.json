@@ -1699,15 +1699,15 @@
     "diametro": 29
   },
   {
-    "id": 297,
+    "id": "R6",
     "title": "2 Shillings 1949",
     "country": "Reino Unido",
     "metal": "Cuproníquel",
     "year": 1949,
     "price": "3.5 USD",
     "images": [
-      "images/297A.jpeg",
-      "images/297B.jpeg"
+      "images/R6A.jpeg",
+      "images/R6B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -8129,15 +8129,15 @@
     "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
-    "id": 1029,
+    "id": "R5",
     "title": "1/2 Penny 1920",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1920,
     "price": "6 USD",
     "images": [
-      "images/1029A.jpeg",
-      "images/1029B.jpeg"
+      "images/R5A.jpeg",
+      "images/R5B.jpeg"
     ],
     "reference": "KM# 815",
     "grade": "Muy Bueno",
