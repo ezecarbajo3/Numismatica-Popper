@@ -21264,15 +21264,15 @@
     "publishedAt": "2026-11-15T22:30:36.855193+00:00"
   },
   {
-    "id": 1867,
+    "id": "P40",
     "title": "100 Escudos 1999 UNICEF",
     "country": "Portugal",
     "metal": "Bimetálica",
     "year": 1999,
     "price": "14 USD",
     "images": [
-      "images/1867A.jpeg",
-      "images/1867B.jpeg"
+      "images/P40A.jpeg",
+      "images/P40B.jpeg"
     ],
     "reference": "KM# 722.2",
     "grade": "Sin Circular",
@@ -22515,15 +22515,15 @@
     "soldAt": "2026-11-23T00:11:29.771575+00:00"
   },
   {
-    "id": 1928,
+    "id": "P39",
     "title": "1 Centavo 1884",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1884,
     "price": "5.5 USD",
     "images": [
-      "images/1928A.jpeg",
-      "images/1928B.jpeg"
+      "images/P39A.jpeg",
+      "images/P39B.jpeg"
     ],
     "reference": "KM# 109",
     "grade": "Muy Bueno",
