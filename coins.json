@@ -9324,7 +9324,8 @@
     "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
     "cantidad": 2,
-    "year": 2002
+    "year": 2002,
+    "group_id": "uk-1penny-2002-2004"
   },
   {
     "id": "R20",
@@ -9342,7 +9343,8 @@
     "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
     "cantidad": 2,
-    "year": 2016
+    "year": 2016,
+    "group_id": "uk-1pound-2016-2018"
   },
   {
     "id": "AR24",
@@ -11493,7 +11495,8 @@
     "diametro": "20.3",
     "description": "",
     "publishedAt": "2026-09-10T13:18:23.680759+00:00",
-    "year": 2010
+    "year": 2010,
+    "group_id": "uk-1penny-2008-2012"
   },
   {
     "id": 1394,
@@ -24658,7 +24661,8 @@
     "peso": "3.56",
     "diametro": "20.3",
     "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00",
+    "group_id": "uk-1penny-2008-2012"
   },
   {
     "id": 1390,
@@ -24677,7 +24681,8 @@
     "peso": "3.56",
     "diametro": "20.3",
     "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00",
+    "group_id": "uk-1penny-2008-2012"
   },
   {
     "id": 1392,
@@ -24696,7 +24701,8 @@
     "peso": "3.56",
     "diametro": "20.3",
     "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00",
+    "group_id": "uk-1penny-2008-2012"
   },
   {
     "id": 1393,
@@ -24715,7 +24721,8 @@
     "peso": "3.56",
     "diametro": "20.3",
     "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00",
+    "group_id": "uk-1penny-2008-2012"
   },
   {
     "id": 1214,
@@ -24733,7 +24740,8 @@
     "grade_short": "EX",
     "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 1
+    "cantidad": 1,
+    "group_id": "uk-1penny-2002-2004"
   },
   {
     "id": 1216,
@@ -24751,6 +24759,7 @@
     "grade_short": "EX",
     "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 1
+    "cantidad": 1,
+    "group_id": "uk-1pound-2016-2018"
   }
 ]
