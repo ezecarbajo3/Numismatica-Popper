@@ -2540,7 +2540,7 @@
     "soldAt": "2026-10-03T22:05:01.079312+00:00"
   },
   {
-    "id": 401,
+    "id": "P27",
     "title": "1 Sol 2024",
     "country": "Perú",
     "year": 2024,
@@ -2549,8 +2549,8 @@
     "grade": "Sin Circular",
     "grade_short": "SC",
     "images": [
-      "images/401A.jpeg",
-      "images/401B.jpeg"
+      "images/P27A.jpeg",
+      "images/P27B.jpeg"
     ],
     "group_id": "pe-sol-ceramicos-2024",
     "group_label": "Cerámicos Precolombinos 2024",
@@ -2576,7 +2576,7 @@
     "cantidad": 2
   },
   {
-    "id": 403,
+    "id": "P25",
     "title": "1 Sol 2025",
     "country": "Perú",
     "year": 2025,
@@ -2585,8 +2585,8 @@
     "grade": "Sin Circular",
     "grade_short": "SC",
     "images": [
-      "images/403A.jpeg",
-      "images/403B.jpeg"
+      "images/P25A.jpeg",
+      "images/P25B.jpeg"
     ],
     "reference": "KM# 450",
     "cantidad": 2
@@ -6301,15 +6301,15 @@
     "description": "En 1769, Overijssel era una provincia agrícola de la República de los Países Bajos. Eran tiempos de bastante tensión política en la región entre los partidarios del gobernante Guillermo V de Orange y los 'patriotas' que querían reformas democráticas. En ese contexto, este tipo de piezas de cobre eran las que usaba la gente común para sus compras cotidianas."
   },
   {
-    "id": 812,
+    "id": "P26",
     "title": "100 Réis 1900",
     "country": "Portugal",
     "metal": "Cuproníquel",
     "year": 1900,
     "price": "6 USD",
     "images": [
-      "images/812A.jpeg",
-      "images/812B.jpeg"
+      "images/P26A.jpeg",
+      "images/P26B.jpeg"
     ],
     "reference": "KM# 546",
     "grade": "Muy Bueno +",
@@ -17603,15 +17603,15 @@
     "soldAt": "2026-11-04T23:26:16.935334+00:00"
   },
   {
-    "id": 1691,
+    "id": "P29",
     "title": "10 Reis 1884",
     "country": "Portugal",
     "metal": "Bronce",
     "year": 1884,
     "price": "6 USD",
     "images": [
-      "images/1691A.jpeg",
-      "images/1691B.jpeg"
+      "images/P29A.jpeg",
+      "images/P29B.jpeg"
     ],
     "reference": "KM# 526",
     "grade": "Muy Bueno",
@@ -23002,15 +23002,15 @@
     "soldAt": "2026-12-08T15:36:36.116648+00:00"
   },
   {
-    "id": 1952,
+    "id": "P28",
     "title": "1 Pitis Teboh 1788",
     "country": "Palembang, Sultanate of",
     "metal": "Estaño",
     "year": 1788,
     "price": "4.5 USD",
     "images": [
-      "images/1952A.jpeg",
-      "images/1952B.jpeg"
+      "images/P28A.jpeg",
+      "images/P28B.jpeg"
     ],
     "reference": "HCM# 191",
     "grade": "Muy Bueno",
