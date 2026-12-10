@@ -1548,15 +1548,15 @@
     "soldAt": "2026-10-22T00:37:27.870444+00:00"
   },
   {
-    "id": 271,
+    "id": "P19",
     "title": "10 Centavos 1940",
     "country": "Perú",
     "metal": "Cuproníquel",
     "year": 1940,
     "price": "3 USD",
     "images": [
-      "images/271A.jpeg",
-      "images/271B.jpeg"
+      "images/P19A.jpeg",
+      "images/P19B.jpeg"
     ],
     "reference": "KM# 214.2",
     "grade": "Muy Bueno",
@@ -1682,15 +1682,15 @@
     "diametro": 20.8
   },
   {
-    "id": 296,
+    "id": "P18",
     "title": "1/2 Sol 1965",
     "country": "Perú",
     "metal": "Latón",
     "year": 1965,
     "price": "2.5 USD",
     "images": [
-      "images/296A.jpeg",
-      "images/296B.jpeg"
+      "images/P18A.jpeg",
+      "images/P18B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -2351,7 +2351,7 @@
     "soldAt": "2026-10-22T00:37:27.870444+00:00"
   },
   {
-    "id": 390,
+    "id": "P17",
     "title": "1 Sol 2018",
     "country": "Perú",
     "year": 2018,
@@ -2360,8 +2360,8 @@
     "grade": "Sin Circular",
     "grade_short": "SC",
     "images": [
-      "images/390A.jpeg",
-      "images/390B.jpeg"
+      "images/P17A.jpeg",
+      "images/P17B.jpeg"
     ],
     "group_id": "pe-sol-fauna-2018",
     "group_label": "Fauna 2018",
@@ -5247,15 +5247,15 @@
     "grade_short": "SC"
   },
   {
-    "id": 715,
+    "id": "P20",
     "title": "50 Centavos 1938",
     "country": "Paraguay",
     "metal": "Aluminio",
     "year": 1938,
     "price": "6 USD",
     "images": [
-      "images/715A.jpeg",
-      "images/715B.jpeg"
+      "images/P20A.jpeg",
+      "images/P20B.jpeg"
     ],
     "reference": "KM# 15",
     "grade": "Excelente",
@@ -5264,15 +5264,15 @@
     "description": "Escasa, año único"
   },
   {
-    "id": 717,
+    "id": "P16",
     "title": "2 Pesos 1938",
     "country": "Paraguay",
     "metal": "Aluminio",
     "year": 1938,
     "price": "3 USD",
     "images": [
-      "images/717A.jpeg",
-      "images/717B.jpeg"
+      "images/P16A.jpeg",
+      "images/P16B.jpeg"
     ],
     "reference": "KM# 17",
     "grade": "Excelente",
@@ -12736,15 +12736,15 @@
     "soldAt": "2026-10-07T22:35:13.330549+00:00"
   },
   {
-    "id": 1458,
+    "id": "P15",
     "title": "1 Céntimo 1957",
     "country": "Perú",
     "metal": "Zinc",
     "year": 1957,
     "price": "4 USD",
     "images": [
-      "images/1458A.jpeg",
-      "images/1458B.jpeg"
+      "images/P15A.jpeg",
+      "images/P15B.jpeg"
     ],
     "reference": "KM# 227",
     "grade": "Sin Circular",
