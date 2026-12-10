@@ -22,7 +22,7 @@ import re
 import sys
 from datetime import datetime, timezone
 
-_RE_COIN_ID = re.compile(r'^\s*#?\s*([A-Za-z]{0,3}\d{1,6})\s*$')
+_RE_COIN_ID = re.compile(r'^\s*#?\s*([A-Za-z]{0,3}\d{1,6}(?:\.\d{1,2})?)\s*$')
 
 
 def coin_key(raw):

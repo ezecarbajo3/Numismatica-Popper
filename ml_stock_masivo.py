@@ -89,7 +89,7 @@ def main():
         if sku is None:
             info += [(i["id"], sku, i["status"], "sin SKU") for i in vivas]
             continue
-        if not re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+", sku):
+        if not re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+(?:\.\d{1,2})?", sku):
             continue
         coin = coins.get(sku)
         objetivo = stock_web(coin) if coin else 0
@@ -108,7 +108,7 @@ def main():
 
     publicados = {s for s in por_sku if s}
     sin_publicar = sorted((k for k, c in coins.items()
-                           if re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+", k) and stock_web(c) > 0 and not c.get("hidden")
+                           if re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+(?:\.\d{1,2})?", k) and stock_web(c) > 0 and not c.get("hidden")
                            and c.get("ml") is not False and k not in publicados),
                           key=lambda k: (re.sub(r"\d", "", k), int(re.sub(r"\D", "", k))))
 

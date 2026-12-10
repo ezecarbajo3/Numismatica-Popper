@@ -59,7 +59,7 @@ def parse_sales_text(text):
             elif motivo.upper() in coin_map:
                 cid = coin_map[motivo.upper()]['id']
             else:
-                id_m = re.search(r'\b((?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d{1,5})\b', motivo)
+                id_m = re.search(r'\b((?:(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])\d{1,5}(?:\.\d{1,2})?|\d{1,5}))\b', motivo)
                 if id_m:
                     m_val = id_m.group(1).upper()
                     if (int(m_val) if m_val.isdigit() else m_val) in coin_map:
@@ -92,7 +92,7 @@ def parse_sales_text(text):
             continue
 
         # 3. Sub-pattern / IDs que realmente existan en coins.json
-        id_matches = re.findall(r'\b(?:id\s*)?((?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d{1,5})\b', line_clean, re.IGNORECASE)
+        id_matches = re.findall(r'\b(?:id\s*)?((?:(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])\d{1,5}(?:\.\d{1,2})?|\d{1,5}))\b', line_clean, re.IGNORECASE)
         for mid in id_matches:
             raw_id = mid.upper()
             lookup_key = int(raw_id) if raw_id.isdigit() else raw_id

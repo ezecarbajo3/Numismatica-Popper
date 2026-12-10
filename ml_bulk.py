@@ -98,7 +98,7 @@ def filtrar(coins):
         cid = str(c.get("id"))
         if c.get("status") == "sold":
             excluidas.append((cid, "vendida")); continue
-        if not re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+", cid):   # 1088 o D15 (desde 25/11 ya no hay de terceros)
+        if not re.fullmatch(r"(?:[Pp][Rr]|[Aa][Rr]|[A-Za-z])?\d+(?:\.\d{1,2})?", cid):   # 1088 o D15 (desde 25/11 ya no hay de terceros)
             excluidas.append((cid, "ID inválido")); continue
         if c.get("hidden"):
             excluidas.append((cid, "oculta en el sitio")); continue
