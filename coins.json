@@ -491,15 +491,15 @@
     "description": "Penza Oblast"
   },
   {
-    "id": 99,
+    "id": "R12",
     "title": "Penny 1862",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1862,
     "price": "8 USD",
     "images": [
-      "images/99A.jpeg",
-      "images/99B.jpeg"
+      "images/R12A.jpeg",
+      "images/R12B.jpeg"
     ],
     "reference": "KM# 749.2",
     "grade": "Bueno -",
@@ -4612,14 +4612,14 @@
     "grade_short": "EX"
   },
   {
-    "id": 660,
+    "id": "R11",
     "title": "6 Pence 1966",
     "country": "Reino Unido",
     "year": 1966,
     "price": "2 USD",
     "images": [
-      "images/660A.jpeg",
-      "images/660B.jpeg"
+      "images/R11A.jpeg",
+      "images/R11B.jpeg"
     ],
     "reference": "KM# 903",
     "metal": "Cuproníquel",
@@ -7871,15 +7871,15 @@
     "soldAt": "2026-10-12T21:41:54.480511+00:00"
   },
   {
-    "id": 987,
+    "id": "R13",
     "title": "25 New Pence 1977",
     "country": "Reino Unido",
     "metal": "Cuproníquel",
     "year": 1977,
     "price": "11 USD",
     "images": [
-      "images/987A.jpeg",
-      "images/987B.jpeg"
+      "images/R13A.jpeg",
+      "images/R13B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -8021,15 +8021,15 @@
     "soldAt": "2026-10-02T22:40:49.110363+00:00"
   },
   {
-    "id": 1013,
+    "id": "R8",
     "title": "Farthing 1946",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1946,
     "price": "3.5 USD",
     "images": [
-      "images/1013A.jpeg",
-      "images/1013B.jpeg"
+      "images/R8A.jpeg",
+      "images/R8B.jpeg"
     ],
     "reference": "KM# 843",
     "grade": "Excelente",
@@ -8037,15 +8037,15 @@
     "description": ""
   },
   {
-    "id": 1014,
+    "id": "R14",
     "title": "Farthing 1951",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1951,
     "price": "4.5 USD",
     "images": [
-      "images/1014A.jpeg",
-      "images/1014B.jpeg"
+      "images/R14A.jpeg",
+      "images/R14B.jpeg"
     ],
     "reference": "KM# 867",
     "grade": "Sin Circular",
@@ -8054,15 +8054,15 @@
     "description": ""
   },
   {
-    "id": 1022,
+    "id": "R9",
     "title": "1 Penny 1891",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1891,
     "price": "15 USD",
     "images": [
-      "images/1022A.jpeg",
-      "images/1022B.jpeg"
+      "images/R9A.jpeg",
+      "images/R9B.jpeg"
     ],
     "reference": "KM# 754",
     "grade": "Muy Bueno",
@@ -17561,15 +17561,15 @@
     "soldAt": "2026-11-03T19:15:22.794019+00:00"
   },
   {
-    "id": 1689,
+    "id": "R10",
     "title": "1 Kopek 1915",
     "country": "Ruso, Imperio",
     "metal": "Cobre",
     "year": 1915,
     "price": "5.5 USD",
     "images": [
-      "images/1689A.jpeg",
-      "images/1689B.jpeg"
+      "images/R10A.jpeg",
+      "images/R10B.jpeg"
     ],
     "reference": "Y# 9.3",
     "grade": "Bueno +",
@@ -18169,15 +18169,15 @@
     "soldAt": "2026-11-05T03:31:54.214673+00:00"
   },
   {
-    "id": 1718,
+    "id": "R7",
     "title": "2 Chelines 1951",
     "country": "Reino Unido",
     "metal": "Cuproníquel",
     "year": 1951,
     "price": "3.5 USD",
     "images": [
-      "images/1718A.jpeg",
-      "images/1718B.jpeg"
+      "images/R7A.jpeg",
+      "images/R7B.jpeg"
     ],
     "reference": "KM# 878",
     "grade": "Excelente",
