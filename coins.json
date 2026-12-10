@@ -1717,15 +1717,15 @@
     "reference": "KM# 879"
   },
   {
-    "id": 299,
+    "id": "P33",
     "title": "1 Sol 1961",
     "country": "Perú",
     "metal": "Latón",
     "year": 1961,
     "price": "2.5 USD",
     "images": [
-      "images/299A.jpeg",
-      "images/299B.jpeg"
+      "images/P33A.jpeg",
+      "images/P33B.jpeg"
     ],
     "reference": "KM 222",
     "grade": "Excelente -",
@@ -4581,14 +4581,14 @@
     "reference": "KM# 374"
   },
   {
-    "id": 657,
+    "id": "P32",
     "title": "10 Soles 1971",
     "country": "Perú",
     "year": 1971,
     "price": "4 USD",
     "images": [
-      "images/657A.jpeg",
-      "images/657B.jpeg"
+      "images/P32A.jpeg",
+      "images/P32B.jpeg"
     ],
     "reference": "KM# 255",
     "metal": "Cuproníquel",
@@ -22616,15 +22616,15 @@
     "publishedAt": "2026-11-18T02:08:37.598053+00:00"
   },
   {
-    "id": 1933,
+    "id": "P30",
     "title": "5 Reis 1906",
     "country": "Portugal",
     "metal": "Bronce",
     "year": 1906,
     "price": "12 USD",
     "images": [
-      "images/1933A.jpeg",
-      "images/1933B.jpeg"
+      "images/P30A.jpeg",
+      "images/P30B.jpeg"
     ],
     "reference": "KM# 530",
     "grade": "Sin Circular",
@@ -22721,15 +22721,15 @@
     "publishedAt": "2026-11-18T02:08:37.598053+00:00"
   },
   {
-    "id": 1938,
+    "id": "P31",
     "title": "1 Centavo 1901",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1901,
     "price": "8 USD",
     "images": [
-      "images/1938A.jpeg",
-      "images/1938B.jpeg"
+      "images/P31A.jpeg",
+      "images/P31B.jpeg"
     ],
     "reference": "KM# 109",
     "grade": "Excelente",
