@@ -9293,10 +9293,9 @@
   },
   {
     "id": "R16",
-    "title": "10 Pence 2012",
+    "title": "10 Pence Ver años",
     "country": "Reino Unido",
     "metal": "Acero",
-    "year": 2012,
     "price": "1.5 USD",
     "images": [
       "images/R16A.jpeg",
@@ -9311,10 +9310,9 @@
   },
   {
     "id": "R18",
-    "title": "1 Penny 2002",
+    "title": "1 Penny Ver años",
     "country": "Reino Unido",
     "metal": "Acero",
-    "year": 2002,
     "price": "0.5 USD",
     "images": [
       "images/R18A.jpeg",
@@ -9329,10 +9327,9 @@
   },
   {
     "id": "R20",
-    "title": "1 Pound 2016",
+    "title": "1 Pound Ver años",
     "country": "Reino Unido",
     "metal": "Bimetálica",
-    "year": 2016,
     "price": "2 USD",
     "images": [
       "images/R20A.jpeg",
@@ -11479,10 +11476,9 @@
   },
   {
     "id": "R15",
-    "title": "1 Penny 2010",
+    "title": "1 Penny Ver años",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
-    "year": 2010,
     "price": "0.7 USD",
     "images": [
       "images/R15A.jpeg",

@@ -334,7 +334,8 @@ function applyCoinTitle(el, rawTitle) {
   if (extra) {
     if (base) el.appendChild(document.createTextNode(' '));
     const span = document.createElement('span');
-    span.className = 'coin-title-extra';
+    // "Ver años" = pieza que agrupa varios años (los años van en la descripción).
+    span.className = /^ver\b/i.test(extra) ? 'coin-title-extra coin-title-ver' : 'coin-title-extra';
     span.textContent = extra;
     el.appendChild(span);
   }

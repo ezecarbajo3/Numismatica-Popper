@@ -2889,3 +2889,6 @@ img.fundido.is-cargada { opacity: 1; }
 }
 
 @keyframes sube { from { transform: translateY(100%); } to { transform: none; } }
+
+/* "Ver años" en el título: pieza que agrupa varios años (ver descripción). */
+.coin-title-ver.coin-title-ver.coin-title-extra { color: var(--gold); font-style: normal; }
