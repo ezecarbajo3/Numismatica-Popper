@@ -24642,15 +24642,15 @@
     "commemorates": "Jorge VI"
   },
   {
-    "id": 1389,
+    "id": "R15.1",
     "title": "1 Penny 2008",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "year": 2008,
     "price": "0.7 USD",
     "images": [
-      "images/1389A.jpeg",
-      "images/1389B.jpeg"
+      "images/R15.1A.jpeg",
+      "images/R15.1B.jpeg"
     ],
     "reference": "KM# 1107",
     "grade": "Excelente",
@@ -24661,15 +24661,15 @@
     "publishedAt": "2026-09-10T13:18:23.680759+00:00"
   },
   {
-    "id": 1390,
+    "id": "R15.2",
     "title": "1 Penny 2009",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "year": 2009,
     "price": "0.7 USD",
     "images": [
-      "images/1390A.jpeg",
-      "images/1390B.jpeg"
+      "images/R15.2A.jpeg",
+      "images/R15.2B.jpeg"
     ],
     "reference": "KM# 1107",
     "grade": "Excelente",
@@ -24680,15 +24680,15 @@
     "publishedAt": "2026-09-10T13:18:23.680759+00:00"
   },
   {
-    "id": 1392,
+    "id": "R15.3",
     "title": "1 Penny 2011",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "year": 2011,
     "price": "0.7 USD",
     "images": [
-      "images/1392A.jpeg",
-      "images/1392B.jpeg"
+      "images/R15.3A.jpeg",
+      "images/R15.3B.jpeg"
     ],
     "reference": "KM# 1107",
     "grade": "Excelente",
@@ -24699,15 +24699,15 @@
     "publishedAt": "2026-09-10T13:18:23.680759+00:00"
   },
   {
-    "id": 1393,
+    "id": "R15.4",
     "title": "1 Penny 2012",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "year": 2012,
     "price": "0.7 USD",
     "images": [
-      "images/1393A.jpeg",
-      "images/1393B.jpeg"
+      "images/R15.4A.jpeg",
+      "images/R15.4B.jpeg"
     ],
     "reference": "KM# 1107",
     "grade": "Excelente",
@@ -24718,15 +24718,15 @@
     "publishedAt": "2026-09-10T13:18:23.680759+00:00"
   },
   {
-    "id": 1214,
+    "id": "R18.1",
     "title": "1 Penny 2004",
     "country": "Reino Unido",
     "metal": "Acero",
     "year": 2004,
     "price": "0.5 USD",
     "images": [
-      "images/1214A.jpeg",
-      "images/1214B.jpeg"
+      "images/R18.1A.jpeg",
+      "images/R18.1B.jpeg"
     ],
     "reference": "KM# 986",
     "grade": "Excelente",
@@ -24736,15 +24736,15 @@
     "cantidad": 1
   },
   {
-    "id": 1216,
+    "id": "R20.1",
     "title": "1 Pound 2018",
     "country": "Reino Unido",
     "metal": "Bimetálica",
     "year": 2018,
     "price": "2 USD",
     "images": [
-      "images/1216A.jpeg",
-      "images/1216B.jpeg"
+      "images/R20.1A.jpeg",
+      "images/R20.1B.jpeg"
     ],
     "reference": "KM# 1378",
     "grade": "Excelente",
