@@ -9293,7 +9293,7 @@
   },
   {
     "id": "R16",
-    "title": "10 Pence Ver años",
+    "title": "10 Pence 2012",
     "country": "Reino Unido",
     "metal": "Acero",
     "price": "1.5 USD",
@@ -9304,13 +9304,13 @@
     "reference": "KM# 1110d",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "Años disponibles: 2012, 2015",
+    "description": "",
     "publishedAt": "2026-08-27T12:48:26.617250+00:00",
-    "cantidad": 1
+    "year": 2012
   },
   {
     "id": "R18",
-    "title": "1 Penny Ver años",
+    "title": "1 Penny 2002",
     "country": "Reino Unido",
     "metal": "Acero",
     "price": "0.5 USD",
@@ -9321,13 +9321,14 @@
     "reference": "KM# 986",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "Años disponibles: 2002, 2004",
+    "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 3
+    "cantidad": 2,
+    "year": 2002
   },
   {
     "id": "R20",
-    "title": "1 Pound Ver años",
+    "title": "1 Pound 2016",
     "country": "Reino Unido",
     "metal": "Bimetálica",
     "price": "2 USD",
@@ -9338,9 +9339,10 @@
     "reference": "KM# 1378",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "Años disponibles: 2016, 2018",
+    "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 3
+    "cantidad": 2,
+    "year": 2016
   },
   {
     "id": "AR24",
@@ -11476,7 +11478,7 @@
   },
   {
     "id": "R15",
-    "title": "1 Penny Ver años",
+    "title": "1 Penny 2010",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "price": "0.7 USD",
@@ -11489,9 +11491,9 @@
     "grade_short": "EX",
     "peso": "3.56",
     "diametro": "20.3",
-    "description": "Años disponibles: 2008, 2009, 2010, 2011, 2012",
+    "description": "",
     "publishedAt": "2026-09-10T13:18:23.680759+00:00",
-    "cantidad": 5
+    "year": 2010
   },
   {
     "id": 1394,
@@ -24638,5 +24640,117 @@
     "description": "Jorge VI - Ceca C - En la década de 1940, Terranova era un territorio separado de Canadá conocido como el Dominio de Terranova, pero tras haber quedado en bancarrota durante la Gran Depresión, era gobernado directamente por una comisión designada desde el Reino Unido. Durante la Segunda Guerra Mundial, su ubicación estratégica en el Atlántico Norte revitalizó su economía gracias a la instalación de bases militares aliadas, principalmente de Estados Unidos y Canadá. Finalmente, tras la guerra, la población decidió su futuro en dos reñidos referéndums en 1948 y, el 31 de marzo de 1949, Terranova dejó de ser un dominio británico independiente para incorporarse formalmente como la décima provincia de Canadá",
     "publishedAt": "2026-12-09T23:29:29.492516+00:00",
     "commemorates": "Jorge VI"
+  },
+  {
+    "id": 1389,
+    "title": "1 Penny 2008",
+    "country": "Reino Unido",
+    "metal": "Acero chapado en cobre",
+    "year": 2008,
+    "price": "0.7 USD",
+    "images": [
+      "images/1389A.jpeg",
+      "images/1389B.jpeg"
+    ],
+    "reference": "KM# 1107",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.56",
+    "diametro": "20.3",
+    "description": "",
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+  },
+  {
+    "id": 1390,
+    "title": "1 Penny 2009",
+    "country": "Reino Unido",
+    "metal": "Acero chapado en cobre",
+    "year": 2009,
+    "price": "0.7 USD",
+    "images": [
+      "images/1390A.jpeg",
+      "images/1390B.jpeg"
+    ],
+    "reference": "KM# 1107",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.56",
+    "diametro": "20.3",
+    "description": "",
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+  },
+  {
+    "id": 1392,
+    "title": "1 Penny 2011",
+    "country": "Reino Unido",
+    "metal": "Acero chapado en cobre",
+    "year": 2011,
+    "price": "0.7 USD",
+    "images": [
+      "images/1392A.jpeg",
+      "images/1392B.jpeg"
+    ],
+    "reference": "KM# 1107",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.56",
+    "diametro": "20.3",
+    "description": "",
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+  },
+  {
+    "id": 1393,
+    "title": "1 Penny 2012",
+    "country": "Reino Unido",
+    "metal": "Acero chapado en cobre",
+    "year": 2012,
+    "price": "0.7 USD",
+    "images": [
+      "images/1393A.jpeg",
+      "images/1393B.jpeg"
+    ],
+    "reference": "KM# 1107",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.56",
+    "diametro": "20.3",
+    "description": "",
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+  },
+  {
+    "id": 1214,
+    "title": "1 Penny 2004",
+    "country": "Reino Unido",
+    "metal": "Acero",
+    "year": 2004,
+    "price": "0.5 USD",
+    "images": [
+      "images/1214A.jpeg",
+      "images/1214B.jpeg"
+    ],
+    "reference": "KM# 986",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "description": "",
+    "publishedAt": "2026-08-27T14:13:28.180164+00:00",
+    "cantidad": 1
+  },
+  {
+    "id": 1216,
+    "title": "1 Pound 2018",
+    "country": "Reino Unido",
+    "metal": "Bimetálica",
+    "year": 2018,
+    "price": "2 USD",
+    "images": [
+      "images/1216A.jpeg",
+      "images/1216B.jpeg"
+    ],
+    "reference": "KM# 1378",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "description": "",
+    "publishedAt": "2026-08-27T14:13:28.180164+00:00",
+    "cantidad": 1
   }
 ]
