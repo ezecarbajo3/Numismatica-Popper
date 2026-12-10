@@ -1925,15 +1925,15 @@
     "diametro": 19
   },
   {
-    "id": 329,
+    "id": "P42",
     "title": "50 Centavos 1929",
     "country": "Portugal",
     "metal": "Cuproníquel",
     "year": 1929,
     "price": "5 USD",
     "images": [
-      "images/329A.jpeg",
-      "images/329B.jpeg"
+      "images/P42A.jpeg",
+      "images/P42B.jpeg"
     ],
     "reference": "KM# 577",
     "grade": "Sin Circular",
@@ -4550,14 +4550,14 @@
     "reference": "CJ# 183"
   },
   {
-    "id": 655,
+    "id": "P47",
     "title": "5 Centavos 1934",
     "country": "Perú",
     "year": 1934,
     "price": "4.5 USD",
     "images": [
-      "images/655A.jpeg",
-      "images/655B.jpeg"
+      "images/P47A.jpeg",
+      "images/P47B.jpeg"
     ],
     "reference": "KM# 213.2",
     "metal": "Cuproníquel",
@@ -6285,15 +6285,15 @@
     "soldAt": "2026-10-19T18:25:18.058221+00:00"
   },
   {
-    "id": 809,
+    "id": "P41",
     "title": "Duit 1769",
     "country": "Países Bajos - Overijssel",
     "metal": "Cobre",
     "year": 1769,
     "price": "20 USD",
     "images": [
-      "images/809A.jpeg",
-      "images/809B.jpeg"
+      "images/P41A.jpeg",
+      "images/P41B.jpeg"
     ],
     "reference": "KM# 90",
     "grade": "Muy Bueno",
@@ -10436,15 +10436,15 @@
     "soldAt": "2026-11-13T15:21:23.532376+00:00"
   },
   {
-    "id": 1302,
+    "id": "P44",
     "title": "1 Centavo 1918",
     "country": "Portugal",
     "metal": "Bronce",
     "year": 1918,
     "price": "8 USD",
     "images": [
-      "images/1302A.jpeg",
-      "images/1302B.jpeg"
+      "images/P44A.jpeg",
+      "images/P44B.jpeg"
     ],
     "reference": "KM# 565",
     "grade": "Excelente -",
@@ -19232,15 +19232,15 @@
     "publishedAt": "2026-11-07T23:58:20.722520+00:00"
   },
   {
-    "id": 1769,
+    "id": "P45",
     "title": "1 Centavo 1906",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1906,
     "price": "5 USD",
     "images": [
-      "images/1769A.jpeg",
-      "images/1769B.jpeg"
+      "images/P45A.jpeg",
+      "images/P45B.jpeg"
     ],
     "reference": "KM# 133",
     "grade": "Excelente",
@@ -22370,15 +22370,15 @@
     "soldAt": "2026-12-08T00:13:39.720823+00:00"
   },
   {
-    "id": 1921,
+    "id": "P43",
     "title": "4 Centésimos 1870",
     "country": "Paraguay",
     "metal": "Cobre",
     "year": 1870,
     "price": "18 USD",
     "images": [
-      "images/1921A.jpeg",
-      "images/1921B.jpeg"
+      "images/P43A.jpeg",
+      "images/P43B.jpeg"
     ],
     "reference": "KM# 4",
     "grade": "Sin Circular",
@@ -22391,15 +22391,15 @@
     "group_label": "4 Centésimos 1870"
   },
   {
-    "id": 1922,
+    "id": "P46",
     "title": "1 Centavo 1905",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1905,
     "price": "4 USD",
     "images": [
-      "images/1922A.jpeg",
-      "images/1922B.jpeg"
+      "images/P46A.jpeg",
+      "images/P46B.jpeg"
     ],
     "reference": "KM# 132",
     "grade": "Sin Circular",
