@@ -908,15 +908,15 @@
     "soldAt": "2026-11-02T19:43:36.152210+00:00"
   },
   {
-    "id": 177,
+    "id": "N3",
     "title": "1/2 Skilling 1867",
     "country": "Noruega",
     "metal": "Cobre",
     "year": 1867,
     "price": "25 USD",
     "images": [
-      "images/177A.jpeg",
-      "images/177B.jpeg"
+      "images/N3A.jpeg",
+      "images/N3B.jpeg"
     ],
     "reference": "KM# 329",
     "grade": "Excelente -",
@@ -1908,15 +1908,15 @@
     "diametro": 25.5
   },
   {
-    "id": 325,
+    "id": "P14",
     "title": "Cent 1878",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1878,
     "price": "4.5 USD",
     "images": [
-      "images/325A.jpeg",
-      "images/325B.jpeg"
+      "images/P14A.jpeg",
+      "images/P14B.jpeg"
     ],
     "reference": "KM# 107.1",
     "grade": "Bueno +",
@@ -2062,7 +2062,7 @@
     "grade_short": "EX+"
   },
   {
-    "id": 350,
+    "id": "P11",
     "title": "Cent 1928",
     "country": "Países Bajos",
     "metal": "Bronce",
@@ -2071,8 +2071,8 @@
     "reference": "KM# 152",
     "mintage": "10 millones",
     "images": [
-      "images/350A.jpeg",
-      "images/350B.jpeg"
+      "images/P11A.jpeg",
+      "images/P11B.jpeg"
     ],
     "grade": "Excelente",
     "grade_short": "EX"
@@ -3468,15 +3468,15 @@
     "reference": "CJ# 6.5"
   },
   {
-    "id": 511,
+    "id": "P12",
     "title": "1 Cent 1927",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1927,
     "price": "4.5 USD",
     "images": [
-      "images/524A.jpeg",
-      "images/524B.jpeg"
+      "images/P12A.jpeg",
+      "images/P12B.jpeg"
     ],
     "reference": "KM# 152",
     "grade": "Excelente",
@@ -3500,15 +3500,15 @@
     "soldAt": "2026-11-07T00:00:12.179420+00:00"
   },
   {
-    "id": 516,
+    "id": "P13",
     "title": "2 1/2 Cents 1929",
     "country": "Países Bajos",
     "metal": "Bronce",
     "year": 1929,
     "price": "5 USD",
     "images": [
-      "images/529A.jpeg",
-      "images/529B.jpeg"
+      "images/P13A.jpeg",
+      "images/P13B.jpeg"
     ],
     "reference": "KM# 150",
     "grade": "Excelente",
@@ -4180,15 +4180,15 @@
     "soldAt": "2026-10-07T22:17:01.609161+00:00"
   },
   {
-    "id": 606,
+    "id": "N4",
     "title": "Ore 1929",
     "country": "Noruega",
     "metal": "Bronce",
     "year": 1929,
     "price": "4 USD",
     "images": [
-      "images/606A.jpeg",
-      "images/606B.jpeg"
+      "images/N4A.jpeg",
+      "images/N4B.jpeg"
     ],
     "reference": "KM# 367",
     "grade": "Excelente -",
@@ -15286,15 +15286,15 @@
     "cantidad": 2
   },
   {
-    "id": 1581,
+    "id": "N5",
     "title": "2 Ore 1966",
     "country": "Noruega",
     "metal": "Bronce",
     "year": 1966,
     "price": "4 USD",
     "images": [
-      "images/1581A.jpeg",
-      "images/1581B.jpeg"
+      "images/N5A.jpeg",
+      "images/N5B.jpeg"
     ],
     "reference": "KM# 410",
     "grade": "Excelente",
