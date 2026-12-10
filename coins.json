@@ -1857,15 +1857,15 @@
     "diametro": 20
   },
   {
-    "id": 318,
+    "id": "P34",
     "title": "10 Groszy 1923",
     "country": "Polonia",
     "metal": "Níquel",
     "year": 1923,
     "price": "3.5 USD",
     "images": [
-      "images/318A.jpeg",
-      "images/318B.jpeg"
+      "images/P34A.jpeg",
+      "images/P34B.jpeg"
     ],
     "grade": "Muy Bueno +",
     "grade_short": "MB+",
@@ -2558,7 +2558,7 @@
     "cantidad": 1
   },
   {
-    "id": 402,
+    "id": "P36",
     "title": "1 Sol 2024",
     "country": "Perú",
     "year": 2024,
@@ -2567,8 +2567,8 @@
     "grade": "Sin Circular",
     "grade_short": "SC",
     "images": [
-      "images/402A.jpeg",
-      "images/402B.jpeg"
+      "images/P36A.jpeg",
+      "images/P36B.jpeg"
     ],
     "group_id": "pe-sol-ceramicos-2024",
     "group_label": "Cerámicos Precolombinos 2024",
@@ -4566,14 +4566,14 @@
     "mintage": "4.000.000"
   },
   {
-    "id": 656,
+    "id": "P35",
     "title": "1 Sol 2016",
     "country": "Perú",
     "year": 2016,
     "price": "2.5 USD",
     "images": [
-      "images/656A.jpeg",
-      "images/656B.jpeg"
+      "images/P35A.jpeg",
+      "images/P35B.jpeg"
     ],
     "description": "Cabeza de vaca",
     "grade": "Sin Circular",
