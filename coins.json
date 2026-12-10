@@ -1665,15 +1665,15 @@
     "soldAt": "2026-10-03T23:17:30.150240+00:00"
   },
   {
-    "id": 295,
+    "id": "P21",
     "title": "1 Inti 1988",
     "country": "Perú",
     "metal": "Cuproníquel",
     "year": 1988,
     "price": "3 USD",
     "images": [
-      "images/295A.jpeg",
-      "images/295B.jpeg"
+      "images/P21A.jpeg",
+      "images/P21B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -2387,15 +2387,15 @@
     "soldAt": "2026-11-30T22:59:27.233230+00:00"
   },
   {
-    "id": 392,
+    "id": "P23",
     "title": "1 Sol 2019",
     "country": "Perú",
     "year": 2019,
     "price": "2.5 USD",
     "description": "Mono",
     "images": [
-      "images/392A.jpeg",
-      "images/392B.jpeg"
+      "images/P23A.jpeg",
+      "images/P23B.jpeg"
     ],
     "group_id": "pe-sol-fauna-2019",
     "group_label": "Fauna 2019",
@@ -3717,14 +3717,14 @@
     "soldAt": "2026-10-07T19:30:32.459194+00:00"
   },
   {
-    "id": 557,
+    "id": "P24",
     "title": "1 Sol 2010",
     "country": "Perú",
     "year": 2010,
     "price": "2.5 USD",
     "images": [
-      "images/557A.jpeg",
-      "images/557B.jpeg"
+      "images/P24A.jpeg",
+      "images/P24B.jpeg"
     ],
     "description": "Estela de Raimondi.",
     "reference": "KM# 342"
@@ -10608,15 +10608,15 @@
     "soldAt": "2026-11-02T19:40:52.687150+00:00"
   },
   {
-    "id": 1310,
+    "id": "P22",
     "title": "2 Centavos 1863",
     "country": "Perú",
     "metal": "Cuproníquel",
     "year": 1863,
     "price": "12 USD",
     "images": [
-      "images/1310A.jpeg",
-      "images/1310B.jpeg"
+      "images/P22A.jpeg",
+      "images/P22B.jpeg"
     ],
     "reference": "KM# 188.1",
     "grade": "Muy Bueno -",
