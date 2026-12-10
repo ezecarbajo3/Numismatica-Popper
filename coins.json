@@ -17659,7 +17659,9 @@
     "peso": "7.54",
     "diametro": "26.2",
     "description": "",
-    "publishedAt": "2026-11-04T13:42:59.738673+00:00"
+    "publishedAt": "2026-11-04T13:42:59.738673+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "H5",
@@ -24101,7 +24103,9 @@
     "description": "Ejemplares acuñados con cuños originales robados de Casa de Moneda. Esto lo hace un ejemplar único por la naturaleza de su existencia. En catálogo Janson los cataloga como Ensayos Nacionales.",
     "publishedAt": "2026-12-08T15:00:49.008313+00:00",
     "group_id": "ar-2-1-2-pesos-1880",
-    "group_label": "2 1/2 Pesos 1880"
+    "group_label": "2 1/2 Pesos 1880",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "PR8",
@@ -24185,7 +24189,9 @@
     "diametro": "26.5",
     "description": "George H. W. Bush",
     "publishedAt": "2026-12-09T15:47:55.522600+00:00",
-    "commemorates": "George H. W. Bush"
+    "commemorates": "George H. W. Bush",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "E71",
@@ -24206,7 +24212,9 @@
     "diametro": "26.5",
     "description": "Vacuna Polio",
     "publishedAt": "2026-12-09T15:47:55.522600+00:00",
-    "commemorates": "Vacuna Polio"
+    "commemorates": "Vacuna Polio",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "C39",
@@ -24330,7 +24338,9 @@
     "peso": "2.23",
     "diametro": "19",
     "description": "",
-    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "U9",
@@ -24467,7 +24477,9 @@
     "diametro": "19.41",
     "description": "Isabel II",
     "publishedAt": "2026-12-09T23:29:29.492516+00:00",
-    "commemorates": "Isabel II"
+    "commemorates": "Isabel II",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "AR82",
@@ -24489,7 +24501,9 @@
     "description": "Ideal para mejorar estado",
     "publishedAt": "2026-12-09T23:29:29.492516+00:00",
     "group_id": "ar-2centavos-1947",
-    "group_label": "2 Centavos 1947"
+    "group_label": "2 Centavos 1947",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "N2",
@@ -24529,7 +24543,9 @@
     "peso": "3.75",
     "diametro": "31",
     "description": "",
-    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "U10",
@@ -24548,7 +24564,9 @@
     "peso": "3",
     "diametro": "18.5",
     "description": "",
-    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "U11",
@@ -24567,7 +24585,9 @@
     "peso": "7",
     "diametro": "24",
     "description": "",
-    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "U12",
@@ -24586,7 +24606,9 @@
     "peso": "9",
     "diametro": "27",
     "description": "",
-    "publishedAt": "2026-12-09T23:29:29.492516+00:00"
+    "publishedAt": "2026-12-09T23:29:29.492516+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "G10",
@@ -24666,7 +24688,9 @@
     "diametro": "16",
     "description": "Jorge V",
     "publishedAt": "2026-12-09T23:29:29.492516+00:00",
-    "commemorates": "Jorge V"
+    "commemorates": "Jorge V",
+    "status": "sold",
+    "soldAt": "2026-12-10T13:17:43.401331+00:00"
   },
   {
     "id": "S8",
