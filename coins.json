@@ -2011,7 +2011,9 @@
     ],
     "grade": "Excelente",
     "grade_short": "EX",
-    "reference": "KM# 64"
+    "reference": "KM# 64",
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": 344,
@@ -3744,7 +3746,9 @@
     "grade": "Excelente",
     "grade_short": "EX",
     "mintage": "6.000.000",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": 559,
@@ -7462,7 +7466,7 @@
     ],
     "grade": "Excelente",
     "grade_short": "EX",
-    "cantidad": 5,
+    "cantidad": 4,
     "reference": "KM# 1211",
     "description": "Pertenece a la serie floral de la quinta serie del Yuan RMB, mostrando la flor de Orquídea."
   },
@@ -10775,7 +10779,9 @@
     "peso": "13.61",
     "diametro": "31.75",
     "description": "",
-    "publishedAt": "2026-09-04T22:41:19.721383+00:00"
+    "publishedAt": "2026-09-04T22:41:19.721383+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": "M2",
@@ -11800,7 +11806,7 @@
     "mintage": 3500000,
     "description": "",
     "publishedAt": "2026-09-16T22:27:24.503373+00:00",
-    "cantidad": 6
+    "cantidad": 4
   },
   {
     "id": 1416,
@@ -14966,7 +14972,7 @@
     "diametro": "15",
     "description": "",
     "publishedAt": "2026-10-24T22:55:20.024196+00:00",
-    "cantidad": 3
+    "cantidad": 2
   },
   {
     "id": 1571,
@@ -15151,7 +15157,9 @@
     "diametro": "25.1",
     "description": "borde festoneado (12 ondas)",
     "publishedAt": "2026-10-24T23:17:28.013330+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": "E20",
@@ -19197,7 +19205,9 @@
     "diametro": "27.8",
     "description": "FAO",
     "publishedAt": "2026-11-08T00:06:45.117776+00:00",
-    "commemorates": "FAO"
+    "commemorates": "FAO",
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": 1773,
@@ -20056,7 +20066,9 @@
     "peso": "1.5",
     "diametro": "16",
     "description": "Ceca B",
-    "publishedAt": "2026-11-11T23:05:25.212186+00:00"
+    "publishedAt": "2026-11-11T23:05:25.212186+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-10T23:19:13.518992+00:00"
   },
   {
     "id": 1815,
@@ -22032,7 +22044,7 @@
     "diametro": "15",
     "description": "",
     "publishedAt": "2026-11-17T19:03:18.890194+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 1910,
