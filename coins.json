@@ -4597,14 +4597,14 @@
     "grade_short": "SC"
   },
   {
-    "id": 658,
+    "id": "R19",
     "title": "6 Pence 1962",
     "country": "Reino Unido",
     "year": 1962,
     "price": "2 USD",
     "images": [
-      "images/658A.jpeg",
-      "images/658B.jpeg"
+      "images/R19A.jpeg",
+      "images/R19B.jpeg"
     ],
     "reference": "KM# 903",
     "metal": "Cuproníquel",
@@ -9292,93 +9292,58 @@
     "group_label": "5 Pence 2012"
   },
   {
-    "id": 1208,
+    "id": "R16",
     "title": "10 Pence 2012",
     "country": "Reino Unido",
     "metal": "Acero",
     "year": 2012,
     "price": "1.5 USD",
     "images": [
-      "images/1208A.jpeg",
-      "images/1208B.jpeg"
+      "images/R16A.jpeg",
+      "images/R16B.jpeg"
     ],
     "reference": "KM# 1110d",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "",
-    "publishedAt": "2026-08-27T12:48:26.617250+00:00"
+    "description": "Años disponibles: 2012, 2015",
+    "publishedAt": "2026-08-27T12:48:26.617250+00:00",
+    "cantidad": 1
   },
   {
-    "id": 1213,
+    "id": "R18",
     "title": "1 Penny 2002",
     "country": "Reino Unido",
     "metal": "Acero",
     "year": 2002,
     "price": "0.5 USD",
     "images": [
-      "images/1213A.jpeg",
-      "images/1213B.jpeg"
+      "images/R18A.jpeg",
+      "images/R18B.jpeg"
     ],
     "reference": "KM# 986",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "",
+    "description": "Años disponibles: 2002, 2004",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 2
+    "cantidad": 3
   },
   {
-    "id": 1214,
-    "title": "1 Penny 2004",
-    "country": "Reino Unido",
-    "metal": "Acero",
-    "year": 2004,
-    "price": "0.5 USD",
-    "images": [
-      "images/1214A.jpeg",
-      "images/1214B.jpeg"
-    ],
-    "reference": "KM# 986",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "description": "",
-    "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 1
-  },
-  {
-    "id": 1215,
+    "id": "R20",
     "title": "1 Pound 2016",
     "country": "Reino Unido",
     "metal": "Bimetálica",
     "year": 2016,
     "price": "2 USD",
     "images": [
-      "images/1215A.jpeg",
-      "images/1215B.jpeg"
+      "images/R20A.jpeg",
+      "images/R20B.jpeg"
     ],
     "reference": "KM# 1378",
     "grade": "Excelente",
     "grade_short": "EX",
-    "description": "",
+    "description": "Años disponibles: 2016, 2018",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 2
-  },
-  {
-    "id": 1216,
-    "title": "1 Pound 2018",
-    "country": "Reino Unido",
-    "metal": "Bimetálica",
-    "year": 2018,
-    "price": "2 USD",
-    "images": [
-      "images/1216A.jpeg",
-      "images/1216B.jpeg"
-    ],
-    "reference": "KM# 1378",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "description": "",
-    "publishedAt": "2026-08-27T14:13:28.180164+00:00",
-    "cantidad": 1
+    "cantidad": 3
   },
   {
     "id": "AR24",
@@ -11513,99 +11478,24 @@
     "soldAt": "2026-11-19T14:58:25.551008-03:00"
   },
   {
-    "id": 1389,
-    "title": "1 Penny 2008",
-    "country": "Reino Unido",
-    "metal": "Acero chapado en cobre",
-    "year": 2008,
-    "price": "0.7 USD",
-    "images": [
-      "images/1389A.jpeg",
-      "images/1389B.jpeg"
-    ],
-    "reference": "KM# 1107",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "peso": "3.56",
-    "diametro": "20.3",
-    "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
-  },
-  {
-    "id": 1390,
-    "title": "1 Penny 2009",
-    "country": "Reino Unido",
-    "metal": "Acero chapado en cobre",
-    "year": 2009,
-    "price": "0.7 USD",
-    "images": [
-      "images/1390A.jpeg",
-      "images/1390B.jpeg"
-    ],
-    "reference": "KM# 1107",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "peso": "3.56",
-    "diametro": "20.3",
-    "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
-  },
-  {
-    "id": 1391,
+    "id": "R15",
     "title": "1 Penny 2010",
     "country": "Reino Unido",
     "metal": "Acero chapado en cobre",
     "year": 2010,
     "price": "0.7 USD",
     "images": [
-      "images/1391A.jpeg",
-      "images/1391B.jpeg"
+      "images/R15A.jpeg",
+      "images/R15B.jpeg"
     ],
     "reference": "KM# 1107",
     "grade": "Excelente",
     "grade_short": "EX",
     "peso": "3.56",
     "diametro": "20.3",
-    "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
-  },
-  {
-    "id": 1392,
-    "title": "1 Penny 2011",
-    "country": "Reino Unido",
-    "metal": "Acero chapado en cobre",
-    "year": 2011,
-    "price": "0.7 USD",
-    "images": [
-      "images/1392A.jpeg",
-      "images/1392B.jpeg"
-    ],
-    "reference": "KM# 1107",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "peso": "3.56",
-    "diametro": "20.3",
-    "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
-  },
-  {
-    "id": 1393,
-    "title": "1 Penny 2012",
-    "country": "Reino Unido",
-    "metal": "Acero chapado en cobre",
-    "year": 2012,
-    "price": "0.7 USD",
-    "images": [
-      "images/1393A.jpeg",
-      "images/1393B.jpeg"
-    ],
-    "reference": "KM# 1107",
-    "grade": "Excelente",
-    "grade_short": "EX",
-    "peso": "3.56",
-    "diametro": "20.3",
-    "description": "",
-    "publishedAt": "2026-09-10T13:18:23.680759+00:00"
+    "description": "Años disponibles: 2008, 2009, 2010, 2011, 2012",
+    "publishedAt": "2026-09-10T13:18:23.680759+00:00",
+    "cantidad": 5
   },
   {
     "id": 1394,
@@ -18230,15 +18120,15 @@
     "publishedAt": "2026-11-07T12:32:59.594274+00:00"
   },
   {
-    "id": 1721,
+    "id": "R17",
     "title": "2 Libras 1998",
     "country": "Reino Unido",
     "metal": "Bimetálica",
     "year": 1998,
     "price": "3.5 USD",
     "images": [
-      "images/1721A.jpeg",
-      "images/1721B.jpeg"
+      "images/R17A.jpeg",
+      "images/R17B.jpeg"
     ],
     "reference": "KM# 994",
     "grade": "Excelente -",
