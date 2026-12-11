@@ -24028,7 +24028,9 @@
     "description": "Ejemplares acuñados con cuños originales robados de Casa de Moneda. Esto lo hace un ejemplar único por la naturaleza de su existencia. En catálogo Janson los cataloga como Ensayos Nacionales.",
     "publishedAt": "2026-12-08T15:00:49.008313+00:00",
     "group_id": "ar-2-1-2-pesos-1880",
-    "group_label": "2 1/2 Pesos 1880"
+    "group_label": "2 1/2 Pesos 1880",
+    "status": "sold",
+    "soldAt": "2026-12-11T15:10:20.205235+00:00"
   },
   {
     "id": "E66",
