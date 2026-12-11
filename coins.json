@@ -5097,7 +5097,9 @@
     "reference": "KM# 24",
     "grade": "Bueno",
     "grade_short": "B",
-    "mintage": "2.485.000"
+    "mintage": "2.485.000",
+    "status": "sold",
+    "soldAt": "2026-12-11T14:22:38.203086+00:00"
   },
   {
     "id": 701,
@@ -6822,7 +6824,7 @@
     "reference": "KM# 848",
     "grade": "Excelente +",
     "grade_short": "EX+",
-    "cantidad": 4
+    "cantidad": 3
   },
   {
     "id": "D4",
@@ -12074,7 +12076,7 @@
     "diametro": "18",
     "description": "Año Aleatorio",
     "publishedAt": "2026-09-18T18:46:07.758513+00:00",
-    "cantidad": 3
+    "cantidad": 2
   },
   {
     "id": 1433,
