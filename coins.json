@@ -5189,7 +5189,7 @@
     "reference": "KM# 188.3",
     "grade": "Sin Circular",
     "grade_short": "SC",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": "C16",
@@ -5205,7 +5205,7 @@
     "grade": "Excelente +",
     "grade_short": "EX+",
     "description": "Año único",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 711,
@@ -23019,7 +23019,9 @@
     "diametro": "28",
     "description": "Bicentenario de la Independencia",
     "publishedAt": "2026-11-18T14:22:39.948590+00:00",
-    "commemorates": "Bicentenario de la Independencia"
+    "commemorates": "Bicentenario de la Independencia",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:57:35.802749+00:00"
   },
   {
     "id": 1956,
