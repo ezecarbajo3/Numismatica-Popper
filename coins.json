@@ -24768,5 +24768,285 @@
     "description": "",
     "publishedAt": "2026-08-27T14:13:28.180164+00:00",
     "cantidad": 1
+  },
+  {
+    "id": "P49",
+    "title": "1/2 Dinero 1912",
+    "country": "Perú",
+    "metal": "Plata .900",
+    "year": 1912,
+    "price": "14 USD",
+    "images": [
+      "images/P49A.jpeg",
+      "images/P49B.jpeg"
+    ],
+    "reference": "KM# 206",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 120000,
+    "peso": "1.25",
+    "diametro": "15",
+    "description": "Ceca Lima - MUY ESCASA",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "P50",
+    "title": "1/2 Dinero 1863",
+    "country": "Perú",
+    "metal": "Plata .900",
+    "year": 1863,
+    "price": "10 USD",
+    "images": [
+      "images/P50A.jpeg",
+      "images/P50B.jpeg"
+    ],
+    "reference": "KM# 189",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "1.25",
+    "diametro": "15",
+    "description": "Ceca Lima",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "P51",
+    "title": "1/2 Dinero 1910",
+    "country": "Perú",
+    "metal": "Plata .900",
+    "year": 1910,
+    "price": "8.5 USD",
+    "images": [
+      "images/P51A.jpeg",
+      "images/P51B.jpeg"
+    ],
+    "reference": "KM# 206",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "mintage": 640000,
+    "peso": "1.25",
+    "diametro": "15",
+    "description": "Ceca Lima",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "C42",
+    "title": "1 Décimo 1892",
+    "country": "Chile",
+    "metal": "Plata .500",
+    "year": 1892,
+    "price": "17 USD",
+    "images": [
+      "images/C42A.jpeg",
+      "images/C42B.jpeg"
+    ],
+    "reference": "KM# 136.3",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 994000,
+    "peso": "2.5",
+    "diametro": "18",
+    "description": "Escasa",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "P52",
+    "title": "300 Guaraníes 1968 Stroessner 1968-1973",
+    "country": "Paraguay",
+    "metal": "Plata .720",
+    "year": 1968,
+    "price": "40 USD",
+    "images": [
+      "images/P52A.jpeg",
+      "images/P52B.jpeg"
+    ],
+    "reference": "KM# 29",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 250000,
+    "peso": "26.73",
+    "diametro": "38.1",
+    "description": "Stroessner 1968-1973",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00",
+    "commemorates": "Stroessner 1968-1973"
+  },
+  {
+    "id": "R21",
+    "title": "1 Chelín 1875",
+    "country": "Reino Unido",
+    "metal": "Plata .925",
+    "year": 1875,
+    "price": "27 USD",
+    "images": [
+      "images/R21A.jpeg",
+      "images/R21B.jpeg"
+    ],
+    "reference": "KM# 734",
+    "grade": "Bueno +",
+    "grade_short": "B+",
+    "mintage": 4353900,
+    "peso": "5.66",
+    "diametro": "23.5",
+    "description": "Reina Victoria",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00",
+    "commemorates": "Reina Victoria"
+  },
+  {
+    "id": "U13",
+    "title": "50 Centésimos 1917",
+    "country": "Uruguay",
+    "metal": "Plata .900",
+    "year": 1917,
+    "price": "35 USD",
+    "images": [
+      "images/U13A.jpeg",
+      "images/U13B.jpeg"
+    ],
+    "reference": "KM# 22",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 5600000,
+    "peso": "12.5",
+    "diametro": "30.4",
+    "description": "",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "G11",
+    "title": "5 Centavos 1945",
+    "country": "Guatemala",
+    "metal": "Plata .720",
+    "year": 1945,
+    "price": "8 USD",
+    "images": [
+      "images/G11A.jpeg",
+      "images/G11B.jpeg"
+    ],
+    "reference": "KM# 238",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "mintage": 4020000,
+    "peso": "1.66",
+    "diametro": "15.5",
+    "description": "",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "R22",
+    "title": "6 Peniques 1910",
+    "country": "Reino Unido",
+    "metal": "Plata .925",
+    "year": 1910,
+    "price": "22 USD",
+    "images": [
+      "images/R22A.jpeg",
+      "images/R22B.jpeg"
+    ],
+    "reference": "KM# 799",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "2.83",
+    "diametro": "19.3",
+    "description": "Eduardo VII",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00",
+    "commemorates": "Eduardo VII"
+  },
+  {
+    "id": "C43",
+    "title": "1 Peso 1921",
+    "country": "Chile",
+    "metal": "Plata .500",
+    "year": 1921,
+    "price": "10 USD",
+    "images": [
+      "images/C43A.jpeg",
+      "images/C43B.jpeg"
+    ],
+    "reference": "KM# 152.5",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 2287000,
+    "peso": "9",
+    "diametro": "29",
+    "description": "Ceca So (Santiago)",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "R23",
+    "title": "1 Chelín 1894",
+    "country": "Reino Unido",
+    "metal": "Plata .925",
+    "year": 1894,
+    "price": "20 USD",
+    "images": [
+      "images/R23A.jpeg",
+      "images/R23B.jpeg"
+    ],
+    "reference": "KM# 780",
+    "grade": "Bueno -",
+    "grade_short": "B-",
+    "mintage": 5953100,
+    "peso": "5.66",
+    "diametro": "23.5",
+    "description": "Reina Victoria",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00",
+    "commemorates": "Reina Victoria"
+  },
+  {
+    "id": "E73",
+    "title": "1 Gersh 1903",
+    "country": "Etiopía",
+    "metal": "Plata .835",
+    "year": 1903,
+    "price": "20 USD",
+    "images": [
+      "images/E73A.jpeg",
+      "images/E73B.jpeg"
+    ],
+    "reference": "KM# 12",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "1.4",
+    "diametro": "16.5",
+    "description": "Menelik II - Ceca A (París)",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "S9",
+    "title": "5 Centésimos 1869",
+    "country": "San Marino",
+    "metal": "Cobre",
+    "year": 1869,
+    "price": "35 USD",
+    "images": [
+      "images/S9A.jpeg",
+      "images/S9B.jpeg"
+    ],
+    "reference": "KM# 1",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 660000,
+    "peso": "5",
+    "diametro": "25",
+    "description": "Ceca M",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
+  },
+  {
+    "id": "A34",
+    "title": "1 Escudo 1972",
+    "country": "Angola",
+    "metal": "Bronce",
+    "year": 1972,
+    "price": "7.5 USD",
+    "images": [
+      "images/A34A.jpeg",
+      "images/A34B.jpeg"
+    ],
+    "reference": "KM# 76",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8",
+    "diametro": "26",
+    "description": "",
+    "publishedAt": "2026-12-12T22:08:00.658692+00:00"
   }
 ]
