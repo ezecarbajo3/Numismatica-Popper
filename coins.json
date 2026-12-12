@@ -1585,7 +1585,9 @@
     "peso": 4,
     "diametro": 21,
     "description": "Año único.",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 281,
@@ -5286,7 +5288,7 @@
     "description": "Año único",
     "group_id": "py-2pesos-1938",
     "group_label": "2 Pesos 1938",
-    "cantidad": 3
+    "cantidad": 1
   },
   {
     "id": 718,
@@ -6251,8 +6253,10 @@
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
-    "cantidad": 1,
-    "reference": "KM# 43"
+    "cantidad": 0,
+    "reference": "KM# 43",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 802,
@@ -7177,7 +7181,9 @@
       "images/898B.jpeg"
     ],
     "reference": "KM# 76b",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "I8",
@@ -8056,7 +8062,7 @@
     "reference": "KM# 867",
     "grade": "Sin Circular",
     "grade_short": "SC",
-    "cantidad": 2,
+    "cantidad": 1,
     "description": ""
   },
   {
@@ -10000,7 +10006,9 @@
     "grade_short": "SC",
     "description": "",
     "publishedAt": "2026-09-02T20:37:19.124704+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "M19",
@@ -10054,7 +10062,7 @@
     "grade_short": "SC",
     "description": "",
     "publishedAt": "2026-09-02T20:37:19.124704+00:00",
-    "cantidad": 3,
+    "cantidad": 2,
     "commemorates": "Tributo a los Héroes de la Pandemia COVID-19"
   },
   {
@@ -10092,7 +10100,7 @@
     "grade_short": "SC",
     "description": "",
     "publishedAt": "2026-09-02T20:37:19.124704+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 1280,
@@ -14726,7 +14734,9 @@
     "diametro": "21.5",
     "description": "Francisco Franco - Leopoldo III",
     "publishedAt": "2026-10-24T15:14:36.168994+00:00",
-    "commemorates": "Francisco Franco"
+    "commemorates": "Francisco Franco",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 1559,
@@ -15804,7 +15814,9 @@
     "diametro": "24",
     "description": "Beatriz",
     "publishedAt": "2026-10-25T16:36:39.532094+00:00",
-    "cantidad": 2
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 1611,
@@ -16896,7 +16908,9 @@
     "peso": "0.76",
     "diametro": "19",
     "description": "",
-    "publishedAt": "2026-10-28T22:41:20.547533+00:00"
+    "publishedAt": "2026-10-28T22:41:20.547533+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 1663,
@@ -17686,7 +17700,7 @@
     "diametro": "19",
     "description": "",
     "publishedAt": "2026-11-04T14:05:58.857606+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": "C14",
@@ -18842,7 +18856,9 @@
     "publishedAt": "2026-11-07T14:46:13.855152+00:00",
     "group_id": "de-10-pfennig-1900",
     "group_label": "10 Pfennig 1900",
-    "commemorates": "Escudo chico"
+    "commemorates": "Escudo chico",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "A16",
@@ -19089,7 +19105,9 @@
     "diametro": "25",
     "description": "Bolesław Prus",
     "publishedAt": "2026-11-07T23:58:20.722520+00:00",
-    "commemorates": "Bolesław Prus"
+    "commemorates": "Bolesław Prus",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "M15",
@@ -19228,7 +19246,9 @@
     "peso": "4",
     "diametro": "21",
     "description": "",
-    "publishedAt": "2026-11-08T00:06:45.117776+00:00"
+    "publishedAt": "2026-11-08T00:06:45.117776+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "A13",
@@ -19445,7 +19465,9 @@
     "grade": "Muy Bueno",
     "grade_short": "MB",
     "description": "Reina Victoria",
-    "publishedAt": "2026-11-08T00:17:32.279664+00:00"
+    "publishedAt": "2026-11-08T00:17:32.279664+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 1785,
@@ -19916,7 +19938,9 @@
     "peso": "1.5",
     "diametro": "15",
     "description": "",
-    "publishedAt": "2026-11-11T23:05:25.212186+00:00"
+    "publishedAt": "2026-11-11T23:05:25.212186+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "AR57",
@@ -21573,7 +21597,7 @@
     "diametro": "21.5",
     "description": "",
     "publishedAt": "2026-11-17T18:06:31.890977+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": 1887,
@@ -21615,8 +21639,10 @@
     "diametro": "23",
     "description": "Francisco Franco",
     "publishedAt": "2026-11-17T18:06:31.890977+00:00",
-    "cantidad": 1,
-    "commemorates": "Francisco Franco"
+    "cantidad": 0,
+    "commemorates": "Francisco Franco",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": "M18",
@@ -21925,7 +21951,7 @@
     "diametro": "15",
     "description": "Asentamiento Campesino",
     "publishedAt": "2026-11-17T18:54:25.546878+00:00",
-    "cantidad": 3,
+    "cantidad": 2,
     "commemorates": "Asentamiento Campesino"
   },
   {
@@ -22006,7 +22032,9 @@
     "peso": "1.6",
     "diametro": "15.5",
     "description": "",
-    "publishedAt": "2026-11-17T19:03:18.890194+00:00"
+    "publishedAt": "2026-11-17T19:03:18.890194+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:35:17.669692+00:00"
   },
   {
     "id": 1908,
