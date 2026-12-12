@@ -1751,7 +1751,9 @@
     "grade": "Excelente +",
     "grade_short": "EX+",
     "peso": 4.3,
-    "diametro": 21.5
+    "diametro": 21.5,
+    "status": "sold",
+    "soldAt": "2026-12-12T22:38:47.848821+00:00"
   },
   {
     "id": 304,
@@ -8728,7 +8730,9 @@
     "grade": "Excelente +",
     "grade_short": "EX+",
     "description": "5 Fen de la República Popular China con espigas de arroz y el escudo nacional en la Puerta de Tiananmen.",
-    "publishedAt": "2026-08-22T01:12:55.339717+00:00"
+    "publishedAt": "2026-08-22T01:12:55.339717+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:38:47.848821+00:00"
   },
   {
     "id": 1151,
@@ -22053,7 +22057,9 @@
     "peso": "4.27",
     "diametro": "22",
     "description": "Ceca Varsovia",
-    "publishedAt": "2026-11-17T19:03:18.890194+00:00"
+    "publishedAt": "2026-11-17T19:03:18.890194+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-12T22:38:47.848821+00:00"
   },
   {
     "id": 1909,
