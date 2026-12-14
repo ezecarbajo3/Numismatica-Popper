@@ -20058,8 +20058,7 @@
     "publishedAt": "2026-11-11T23:05:25.212186+00:00",
     "group_id": "ar-20centavos-1899",
     "group_label": "20 Centavos 1899",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR61",
@@ -24972,8 +24971,7 @@
     "diametro": "15.5",
     "description": "",
     "publishedAt": "2026-12-12T22:08:00.658692+00:00",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "R22",
@@ -25136,8 +25134,7 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-10-centavos-1898",
     "group_label": "10 Centavos 1898",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR86",
@@ -25160,8 +25157,7 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20-centavos-1897",
     "group_label": "20 Centavos 1897",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR87",
@@ -25244,8 +25240,7 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20centavos-1896",
     "group_label": "20 Centavos 1896",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR91",
@@ -25268,8 +25263,7 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-5-centavos-1906",
     "group_label": "5 Centavos 1906",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR92",
@@ -25334,8 +25328,7 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20centavos-1905",
     "group_label": "20 Centavos 1905",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR95",
@@ -25378,8 +25371,7 @@
     "diametro": "17",
     "description": "15 usd de catalogo",
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
-    "status": "sold",
-    "soldAt": "2026-12-14T00:21:15.840046+00:00"
+    "cantidad": 1
   },
   {
     "id": "AR97",
