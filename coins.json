@@ -25462,5 +25462,239 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20centavos-1896",
     "group_label": "20 Centavos 1896"
+  },
+  {
+    "id": "C44",
+    "title": "100 Won 1995",
+    "country": "Corea del Sur",
+    "metal": "Cuproníquel",
+    "year": 1995,
+    "price": "2.5 USD",
+    "images": [
+      "images/C44A.jpeg",
+      "images/C44B.jpeg"
+    ],
+    "reference": "KM# 35",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "5.42",
+    "diametro": "24",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "Y5",
+    "title": "5 Para 1976",
+    "country": "Yugoslavia",
+    "metal": "Latón",
+    "year": 1976,
+    "price": "2.5 USD",
+    "images": [
+      "images/Y5A.jpeg",
+      "images/Y5B.jpeg"
+    ],
+    "reference": "KM# 43",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "1.5",
+    "diametro": "16",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "T2",
+    "title": "25 Satang 1987",
+    "country": "Tailandia",
+    "metal": "Bronce",
+    "year": 1987,
+    "price": "2.5 USD",
+    "images": [
+      "images/T2A.jpeg",
+      "images/T2B.jpeg"
+    ],
+    "reference": "Y# 187",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 5108000,
+    "peso": "1.9",
+    "diametro": "16",
+    "description": "Rama IX (Bhumibol Adulyadej)",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "H8",
+    "title": "50 Centavos 1977",
+    "country": "Hong Kong",
+    "metal": "Níquel",
+    "year": 1977,
+    "price": "3 USD",
+    "images": [
+      "images/H8A.jpeg",
+      "images/H8B.jpeg"
+    ],
+    "reference": "KM# 41",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "4.9",
+    "diametro": "22.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "H9",
+    "title": "10 Centavos 1948",
+    "country": "Hong Kong",
+    "metal": "Níquel",
+    "year": 1948,
+    "price": "3.5 USD",
+    "images": [
+      "images/H9A.jpeg",
+      "images/H9B.jpeg"
+    ],
+    "reference": "KM# 25",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "4.5359",
+    "diametro": "20.6",
+    "description": "Jorge VI",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00",
+    "commemorates": "Jorge VI"
+  },
+  {
+    "id": "H10",
+    "title": "10 Centavos 1957",
+    "country": "Hong Kong",
+    "metal": "Níquel",
+    "year": 1957,
+    "price": "4 USD",
+    "images": [
+      "images/H10A.jpeg",
+      "images/H10B.jpeg"
+    ],
+    "reference": "KM# 28.1",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "mintage": 5250000,
+    "peso": "4.536",
+    "diametro": "20.6",
+    "description": "Isabel II - Ceca KN",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "M21",
+    "title": "5 Francos 1951",
+    "country": "Marruecos",
+    "metal": "Aluminio",
+    "year": 1951,
+    "price": "4 USD",
+    "images": [
+      "images/M21A.jpeg",
+      "images/M21B.jpeg"
+    ],
+    "reference": "Y# 48",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "1.9",
+    "diametro": "25",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "U14",
+    "title": "20 Centésimos 1942",
+    "country": "Uruguay",
+    "metal": "Plata .720",
+    "year": 1942,
+    "price": "3.5 USD",
+    "images": [
+      "images/U14A.jpeg",
+      "images/U14B.jpeg"
+    ],
+    "reference": "KM# 29",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "3",
+    "diametro": "18.5",
+    "description": "Ceca So",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "C45",
+    "title": "1 Fen 1964",
+    "country": "China",
+    "metal": "Aluminio",
+    "year": 1964,
+    "price": "2 USD",
+    "images": [
+      "images/C45A.jpeg",
+      "images/C45B.jpeg"
+    ],
+    "reference": "KM# 1",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "0.67",
+    "diametro": "18",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "U15",
+    "title": "5 Centésimos 1901",
+    "country": "Uruguay",
+    "metal": "Cuproníquel",
+    "year": 1901,
+    "price": "2.5 USD",
+    "images": [
+      "images/U15A.jpeg",
+      "images/U15B.jpeg"
+    ],
+    "reference": "KM# 21",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "mintage": 5001350,
+    "peso": "5",
+    "diametro": "23.3",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "I18",
+    "title": "2 Paise 1964",
+    "country": "India",
+    "metal": "Cuproníquel",
+    "year": 1964,
+    "price": "2.5 USD",
+    "images": [
+      "images/I18A.jpeg",
+      "images/I18B.jpeg"
+    ],
+    "reference": "KM# 12",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.95",
+    "diametro": "18",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+  },
+  {
+    "id": "C46",
+    "title": "2 Fen 1963",
+    "country": "China",
+    "metal": "Aluminio",
+    "year": 1963,
+    "price": "2 USD",
+    "images": [
+      "images/C46A.jpeg",
+      "images/C46B.jpeg"
+    ],
+    "reference": "KM# 2",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "1.08",
+    "diametro": "21",
+    "description": "",
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
   }
 ]
