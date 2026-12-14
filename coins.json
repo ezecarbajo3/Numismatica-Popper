@@ -23723,7 +23723,9 @@
     "description": "Excelente Pátina.",
     "publishedAt": "2026-12-07T13:38:03.988232+00:00",
     "peso": "26.73",
-    "diametro": "38.1"
+    "diametro": "38.1",
+    "status": "sold",
+    "soldAt": "2026-12-14T13:56:16.441923+00:00"
   },
   {
     "id": "M12",
