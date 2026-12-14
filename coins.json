@@ -20045,7 +20045,9 @@
     "description": "RARA",
     "publishedAt": "2026-11-11T23:05:25.212186+00:00",
     "group_id": "ar-20-centavos-1908",
-    "group_label": "20 Centavos 1908"
+    "group_label": "20 Centavos 1908",
+    "status": "sold",
+    "soldAt": "2026-12-14T13:37:51.771345+00:00"
   },
   {
     "id": "AR62",
@@ -25327,7 +25329,9 @@
     "peso": "2",
     "diametro": "17",
     "description": "5 usd de catalogo",
-    "publishedAt": "2026-12-13T22:57:33.570735+00:00"
+    "publishedAt": "2026-12-13T22:57:33.570735+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-14T13:37:51.771345+00:00"
   },
   {
     "id": "AR94",
