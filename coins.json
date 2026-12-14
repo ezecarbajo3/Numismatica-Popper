@@ -278,7 +278,9 @@
     "mintage": "341.873",
     "peso": 4,
     "diametro": 21,
-    "description": ""
+    "description": "",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR45",
@@ -5743,7 +5745,9 @@
       "images/AR25A.jpeg",
       "images/AR25B.jpeg"
     ],
-    "reference": "CJ# 97"
+    "reference": "CJ# 97",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": 755,
@@ -5820,7 +5824,9 @@
     ],
     "reference": "CJ# 103",
     "mintage": "750.733",
-    "description": "ESCASA"
+    "description": "ESCASA",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": 760,
@@ -5915,7 +5921,9 @@
     ],
     "reference": "CJ# 65",
     "mintage": "526.770",
-    "description": "ESCASA"
+    "description": "ESCASA",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": 766,
@@ -15155,7 +15163,9 @@
     "peso": "2",
     "diametro": "17",
     "description": "",
-    "publishedAt": "2026-10-24T23:17:28.013330+00:00"
+    "publishedAt": "2026-10-24T23:17:28.013330+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": 1579,
@@ -20058,7 +20068,9 @@
     "publishedAt": "2026-11-11T23:05:25.212186+00:00",
     "group_id": "ar-20centavos-1899",
     "group_label": "20 Centavos 1899",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR61",
@@ -24971,7 +24983,9 @@
     "diametro": "15.5",
     "description": "",
     "publishedAt": "2026-12-12T22:08:00.658692+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "R22",
@@ -25134,7 +25148,9 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-10-centavos-1898",
     "group_label": "10 Centavos 1898",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR86",
@@ -25157,7 +25173,9 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20-centavos-1897",
     "group_label": "20 Centavos 1897",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR87",
@@ -25240,7 +25258,9 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20centavos-1896",
     "group_label": "20 Centavos 1896",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR91",
@@ -25263,7 +25283,9 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-5-centavos-1906",
     "group_label": "5 Centavos 1906",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR92",
@@ -25328,7 +25350,9 @@
     "publishedAt": "2026-12-13T22:57:33.570735+00:00",
     "group_id": "ar-20centavos-1905",
     "group_label": "20 Centavos 1905",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR95",
@@ -25413,7 +25437,9 @@
     "peso": "2",
     "diametro": "17",
     "description": "20 usd de catalogo",
-    "publishedAt": "2026-12-13T22:57:33.570735+00:00"
+    "publishedAt": "2026-12-13T22:57:33.570735+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-14T01:18:07.646430+00:00"
   },
   {
     "id": "AR99",
