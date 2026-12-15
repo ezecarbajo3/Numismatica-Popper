@@ -660,7 +660,9 @@
     "diametro": 20,
     "description": "Casa",
     "group_id": "ar-2centavos-1944",
-    "group_label": "2 Centavos 1944"
+    "group_label": "2 Centavos 1944",
+    "status": "sold",
+    "soldAt": "2026-12-15T13:53:37.671432+00:00"
   },
   {
     "id": 114,
@@ -25465,7 +25467,9 @@
     "peso": "2",
     "diametro": "16",
     "description": "Muy escasa",
-    "publishedAt": "2026-12-13T22:57:33.570735+00:00"
+    "publishedAt": "2026-12-13T22:57:33.570735+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-15T13:53:37.671432+00:00"
   },
   {
     "id": "AR100",
