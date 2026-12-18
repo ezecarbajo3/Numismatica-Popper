@@ -22636,7 +22636,9 @@
     "diametro": "15",
     "description": "Alfonso XIII - Ceca SL-V",
     "publishedAt": "2026-11-18T02:08:37.598053+00:00",
-    "commemorates": "Alfonso XIII"
+    "commemorates": "Alfonso XIII",
+    "status": "sold",
+    "soldAt": "2026-12-18T13:53:43.091205+00:00"
   },
   {
     "id": 1936,
