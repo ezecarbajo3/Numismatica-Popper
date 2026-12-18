@@ -1990,7 +1990,7 @@
     "description": "Nacimiento e infancia de Lincoln"
   },
   {
-    "id": 339,
+    "id": "R33",
     "title": "5 Pence 2016",
     "country": "Reino Unido",
     "metal": "Acero niquelado",
@@ -1998,8 +1998,8 @@
     "price": "1 USD",
     "reference": "KM# 1334",
     "images": [
-      "images/339A.jpeg",
-      "images/339B.jpeg"
+      "images/R33A.jpeg",
+      "images/R33B.jpeg"
     ],
     "grade": "Excelente",
     "grade_short": "EX",
@@ -7941,15 +7941,15 @@
     "soldAt": "2026-11-02T19:40:52.687150+00:00"
   },
   {
-    "id": 991,
+    "id": "R30",
     "title": "1 Crown 1965",
     "country": "Reino Unido",
     "metal": "Cuproníquel",
     "year": 1965,
     "price": "6.5 USD",
     "images": [
-      "images/991A.jpeg",
-      "images/991B.jpeg"
+      "images/R30A.jpeg",
+      "images/R30B.jpeg"
     ],
     "grade": "Sin Circular",
     "grade_short": "SC",
@@ -14196,15 +14196,15 @@
     "publishedAt": "2026-10-21T14:52:52.981251+00:00"
   },
   {
-    "id": 1532,
+    "id": "R32",
     "title": "10 Rublos 2014 Sebastopol",
     "country": "Rusia",
     "metal": "Acero chapado en latón",
     "year": 2014,
     "price": "3 USD",
     "images": [
-      "images/1532A.jpeg",
-      "images/1532B.jpeg"
+      "images/R32A.jpeg",
+      "images/R32B.jpeg"
     ],
     "reference": "Y# 1524",
     "grade": "Excelente+",
@@ -16563,15 +16563,15 @@
     "soldAt": "2026-11-03T19:00:11.665542+00:00"
   },
   {
-    "id": 1645,
+    "id": "R31",
     "title": "1 Kopek 1853",
     "country": "Ruso, Imperio",
     "metal": "Cobre",
     "year": 1853,
     "price": "15 USD",
     "images": [
-      "images/1645A.jpeg",
-      "images/1645B.jpeg"
+      "images/R31A.jpeg",
+      "images/R31B.jpeg"
     ],
     "reference": "C# 149.1",
     "grade": "Muy Bueno -",
