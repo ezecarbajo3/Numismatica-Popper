@@ -476,15 +476,15 @@
     "description": ""
   },
   {
-    "id": 90,
+    "id": "R29",
     "title": "10 Rublos 2014",
     "country": "Rusia",
     "metal": "Bimetálica",
     "year": 2014,
     "price": "4 USD",
     "images": [
-      "images/90A.jpeg",
-      "images/90B.jpeg"
+      "images/R29A.jpeg",
+      "images/R29B.jpeg"
     ],
     "reference": "KM# 156.6",
     "grade": "Sin Circular",
@@ -1025,15 +1025,15 @@
     "soldAt": "2026-10-12T20:42:05.020564+00:00"
   },
   {
-    "id": 189,
+    "id": "R28",
     "title": "1/2 Penny 1900",
     "country": "Reino Unido",
     "metal": "Bronce",
     "year": 1900,
     "price": "5 USD",
     "images": [
-      "images/189A.jpeg",
-      "images/189B.jpeg"
+      "images/R28A.jpeg",
+      "images/R28B.jpeg"
     ],
     "reference": "KM# 789",
     "grade": "Bueno",
@@ -4642,14 +4642,14 @@
     "grade_short": "EX"
   },
   {
-    "id": 661,
+    "id": "R26",
     "title": "6 Pence 1958",
     "country": "Reino Unido",
     "year": 1958,
     "price": "2 USD",
     "images": [
-      "images/661A.jpeg",
-      "images/661B.jpeg"
+      "images/R26A.jpeg",
+      "images/R26B.jpeg"
     ],
     "reference": "KM# 903",
     "metal": "Cuproníquel",
@@ -13585,15 +13585,15 @@
     "group_label": "10 Rublos 2014"
   },
   {
-    "id": 1502,
+    "id": "R27",
     "title": "10 Rublos 2014 Tver",
     "country": "Rusia",
     "metal": "Acero chapado en latón",
     "year": 2014,
     "price": "3.5 USD",
     "images": [
-      "images/1502A.jpeg",
-      "images/1502B.jpeg"
+      "images/R27A.jpeg",
+      "images/R27B.jpeg"
     ],
     "reference": "Y# 1576",
     "grade": "Sin Circular",
@@ -19748,15 +19748,15 @@
     "sala_nota": "Argentina organizó el Mundial de 1978, el que la Selección ganó por primera vez, y el Banco Central lo acompañó con seis monedas conmemorativas. Tres son de plata 900, con una emisión de 175.000 series, y tres de cobre-aluminio-níquel, de 2.000.000 de series. Juntas en su acrílico original, como se vendían en la época."
   },
   {
-    "id": 1797,
+    "id": "R25",
     "title": "6 Peniques 1930",
     "country": "Reino Unido",
     "metal": "Plata .500",
     "year": 1930,
     "price": "5 USD",
     "images": [
-      "images/1797A.jpeg",
-      "images/1797B.jpeg"
+      "images/R25A.jpeg",
+      "images/R25B.jpeg"
     ],
     "reference": "KM# 832",
     "grade": "Muy Bueno",
@@ -22772,15 +22772,15 @@
     "commemorates": "Jorge V"
   },
   {
-    "id": 1942,
+    "id": "R24",
     "title": "20 Coronas 1998",
     "country": "República Checa",
     "metal": "Latón",
     "year": 1998,
     "price": "3 USD",
     "images": [
-      "images/1942A.jpeg",
-      "images/1942B.jpeg"
+      "images/R24A.jpeg",
+      "images/R24B.jpeg"
     ],
     "reference": "KM# 5",
     "grade": "Sin Circular",
