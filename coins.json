@@ -25955,5 +25955,24 @@
     "description": "Kelsey - Isabel II",
     "publishedAt": "2026-12-18T23:12:10.369478+00:00",
     "commemorates": "Kelsey - Isabel II"
+  },
+  {
+    "id": "P53",
+    "title": "1 Silbergroschen 1863",
+    "country": "Prusia, Reino de",
+    "metal": "Plata .220",
+    "year": 1863,
+    "price": "17 USD",
+    "images": [
+      "images/P53A.jpeg",
+      "images/P53B.jpeg"
+    ],
+    "reference": "KM# 485",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "2.196",
+    "diametro": "18.5",
+    "description": "Guillermo I - Ceca A",
+    "publishedAt": "2026-12-18T23:17:38.698353+00:00"
   }
 ]
