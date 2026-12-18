@@ -9579,7 +9579,7 @@
     "diametro": "14",
     "description": "Moneda de Isla de Pascua (Rapa Nui). Escultura Moai en el reverso y mapa de la isla con la leyenda 'RAPANUI CHILE 2021' en el anverso.",
     "publishedAt": "2026-08-29T20:36:29.307537+00:00",
-    "cantidad": 6,
+    "cantidad": 5,
     "group_id": "ip-1peso-2021",
     "group_label": "1 Peso 2021"
   },
@@ -13381,7 +13381,7 @@
     "diametro": "19.5",
     "description": "Elizabeth II",
     "publishedAt": "2026-10-02T02:00:24.441489+00:00",
-    "cantidad": 2
+    "cantidad": 1
   },
   {
     "id": "C17",
@@ -20968,7 +20968,9 @@
     "diametro": "18",
     "description": "Alfonso XII - Estrella (86), 20 usd de catalogo",
     "publishedAt": "2026-11-14T22:59:53.970281+00:00",
-    "commemorates": "Alfonso XII"
+    "commemorates": "Alfonso XII",
+    "status": "sold",
+    "soldAt": "2026-12-18T13:52:08.102331+00:00"
   },
   {
     "id": "C22",
@@ -22344,7 +22346,9 @@
     "description": "",
     "publishedAt": "2026-11-17T19:53:40.147287+00:00",
     "group_id": "pa-4-centesimos-1870",
-    "group_label": "4 Centésimos 1870"
+    "group_label": "4 Centésimos 1870",
+    "status": "sold",
+    "soldAt": "2026-12-18T13:52:08.102331+00:00"
   },
   {
     "id": "P46",
@@ -25691,7 +25695,9 @@
     "peso": "5",
     "diametro": "23.3",
     "description": "",
-    "publishedAt": "2026-12-14T00:54:19.982372+00:00"
+    "publishedAt": "2026-12-14T00:54:19.982372+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-18T13:52:08.102331+00:00"
   },
   {
     "id": "I18",
