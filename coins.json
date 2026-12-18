@@ -12526,7 +12526,10 @@
     "diametro": "37",
     "description": "Única en el mundo por su estado de conservación!",
     "publishedAt": "2026-09-28T17:36:02.984556+00:00",
-    "sala_nota": "El patacón nació con la Ley 1130 de 1881, que creó el peso nacional y ordenó un país donde circulaban monedas provinciales y extranjeras. Se acuñó solo entre 1881 y 1883, en la nueva Casa de Moneda de Buenos Aires."
+    "sala_nota": "El patacón nació con la Ley 1130 de 1881, que creó el peso nacional y ordenó un país donde circulaban monedas provinciales y extranjeras. Se acuñó solo entre 1881 y 1883, en la nueva Casa de Moneda de Buenos Aires.",
+    "status": "sold",
+    "soldAt": "2026-12-18T11:37:05.761235-03:00",
+    "cantidad": 0
   },
   {
     "id": "P5",
