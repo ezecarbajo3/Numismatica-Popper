@@ -11026,7 +11026,10 @@
     "description": "",
     "publishedAt": "2026-09-07T14:44:12.993856+00:00",
     "group_id": "ar-10centavos-1882",
-    "group_label": "10 Centavos 1882"
+    "group_label": "10 Centavos 1882",
+    "status": "sold",
+    "soldAt": "2026-12-18T11:37:20.188826-03:00",
+    "cantidad": 0
   },
   {
     "id": "AR75",
