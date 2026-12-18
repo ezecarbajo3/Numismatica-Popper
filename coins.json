@@ -3611,7 +3611,10 @@
     "mintage": "762.027",
     "description": "Escasa.",
     "group_id": "ar-20centavos-1882",
-    "group_label": "20 Centavos 1882"
+    "group_label": "20 Centavos 1882",
+    "status": "sold",
+    "soldAt": "2026-12-18T11:37:15.724888-03:00",
+    "cantidad": 0
   },
   {
     "id": "AR7",
