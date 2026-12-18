@@ -25752,5 +25752,208 @@
     "publishedAt": "2026-12-14T00:54:19.982372+00:00",
     "status": "sold",
     "soldAt": "2026-12-16T15:09:32.445208+00:00"
+  },
+  {
+    "id": "AR101",
+    "title": "50 Centavos 1883",
+    "country": "Argentina",
+    "metal": "Plata .900",
+    "year": 1883,
+    "price": "68.5 USD",
+    "images": [
+      "images/AR101A.jpeg",
+      "images/AR101B.jpeg"
+    ],
+    "reference": "CJ# 17",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 2273000,
+    "peso": "12.5",
+    "diametro": "30.1",
+    "description": "",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00"
+  },
+  {
+    "id": "E74",
+    "title": "1 Dólar 1997",
+    "country": "Estados Unidos",
+    "metal": "Plata .999",
+    "year": 1997,
+    "price": "89 USD",
+    "images": [
+      "images/E74A.jpeg",
+      "images/E74B.jpeg"
+    ],
+    "reference": "KM# 273",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 3070341,
+    "peso": "31.103",
+    "diametro": "40.6",
+    "description": "Hermosa pátina",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "sala_nota": "El Silver Eagle se emite desde 1986, a partir de la Ley de Monedas de la Libertad de 1985, que autorizó acuñarlo con plata de las reservas del gobierno estadounidense. El anverso reproduce la Libertad caminante que Adolph Weinman diseñó para el medio dólar de 1916. El reverso, con el águila heráldica, es obra de John Mercanti, grabador de la Casa de Moneda."
+  },
+  {
+    "id": "U16",
+    "title": "500 Nuevos Pesos 1986",
+    "country": "Uruguay",
+    "metal": "Plata .900",
+    "year": 1986,
+    "price": "50 USD",
+    "images": [
+      "images/U16A.jpeg",
+      "images/U16B.jpeg"
+    ],
+    "reference": "KM# 90",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 6000,
+    "peso": "12",
+    "diametro": "33",
+    "description": "Defensa de Paysandú - Ceca Mo - Proof",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Defensa de Paysandú"
+  },
+  {
+    "id": "C47",
+    "title": "20 Centavos 1953",
+    "country": "Colombia",
+    "metal": "Plata .300",
+    "year": 1953,
+    "price": "8 USD",
+    "images": [
+      "images/C47A.jpeg",
+      "images/C47B.jpeg"
+    ],
+    "reference": "KM# 213",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "5",
+    "diametro": "23.15",
+    "description": "Increible pátina",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00"
+  },
+  {
+    "id": "T3",
+    "title": "1 Rublo 2014 Kámenka",
+    "country": "Transnistria",
+    "metal": "Acero niquelado",
+    "year": 2014,
+    "price": "4.5 USD",
+    "images": [
+      "images/T3A.jpeg",
+      "images/T3B.jpeg"
+    ],
+    "reference": "KM# 200",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 50000,
+    "peso": "4.75",
+    "diametro": "22",
+    "description": "Kámenka",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Kámenka"
+  },
+  {
+    "id": "L5",
+    "title": "2 Litai 2012 Palanga",
+    "country": "Lituania",
+    "metal": "Bimetálica",
+    "year": 2012,
+    "price": "5.5 USD",
+    "images": [
+      "images/L5A.jpeg",
+      "images/L5B.jpeg"
+    ],
+    "reference": "KM# 186.1",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 100000,
+    "peso": "7.5",
+    "diametro": "25",
+    "description": "Palanga",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Palanga"
+  },
+  {
+    "id": "I19",
+    "title": "1 Anna 1942",
+    "country": "India",
+    "metal": "Níquel",
+    "year": 1942,
+    "price": "5.5 USD",
+    "images": [
+      "images/I19A.jpeg",
+      "images/I19B.jpeg"
+    ],
+    "reference": "KM# 537a",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "3.89",
+    "diametro": "20.5",
+    "description": "Jorge VI",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Jorge VI"
+  },
+  {
+    "id": "M22",
+    "title": "2 Möngö 1981",
+    "country": "Mongolia",
+    "metal": "Aluminio",
+    "year": 1981,
+    "price": "4.5 USD",
+    "images": [
+      "images/M22A.jpeg",
+      "images/M22B.jpeg"
+    ],
+    "reference": "KM# 28",
+    "grade": "",
+    "grade_short": "",
+    "peso": "1.05",
+    "diametro": "20",
+    "description": "",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00"
+  },
+  {
+    "id": "R34",
+    "title": "1/2 Penny 1807",
+    "country": "Reino Unido",
+    "metal": "Cobre",
+    "year": 1807,
+    "price": "25 USD",
+    "images": [
+      "images/R34A.jpeg",
+      "images/R34B.jpeg"
+    ],
+    "reference": "KM# 662",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "9.45",
+    "diametro": "28.7",
+    "description": "Jorge III",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Jorge III"
+  },
+  {
+    "id": "C48",
+    "title": "1 Dólar 1990 Kelsey",
+    "country": "Canadá",
+    "metal": "Plata .500",
+    "year": 1990,
+    "price": "68.5 USD",
+    "images": [
+      "images/C48A.jpeg",
+      "images/C48B.jpeg"
+    ],
+    "reference": "KM# 170",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 222983,
+    "peso": "23.3276",
+    "diametro": "36.07",
+    "description": "Kelsey - Isabel II",
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "commemorates": "Kelsey - Isabel II"
   }
 ]
