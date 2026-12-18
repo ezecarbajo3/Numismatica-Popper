@@ -10913,7 +10913,10 @@
     "publishedAt": "2026-09-07T13:57:48.788113+00:00",
     "group_id": "ar-1-esquiu-1990",
     "group_label": "1 Esquiú 1990",
-    "commemorates": "Fray Mamerto Esquiú"
+    "commemorates": "Fray Mamerto Esquiú",
+    "status": "sold",
+    "soldAt": "2026-12-18T11:37:11.625795-03:00",
+    "cantidad": 0
   },
   {
     "id": 1330,
