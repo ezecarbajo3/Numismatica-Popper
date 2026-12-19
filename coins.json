@@ -20685,7 +20685,9 @@
     "diametro": "28.5",
     "description": "Jorge V",
     "publishedAt": "2026-11-13T12:58:57.768529+00:00",
-    "commemorates": "Jorge V"
+    "commemorates": "Jorge V",
+    "status": "sold",
+    "soldAt": "2026-12-19T17:04:21.142662+00:00"
   },
   {
     "id": 1842,
