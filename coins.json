@@ -25832,7 +25832,9 @@
     "peso": "5",
     "diametro": "23.15",
     "description": "Increible pátina",
-    "publishedAt": "2026-12-18T23:12:10.369478+00:00"
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-19T15:45:28.679703+00:00"
   },
   {
     "id": "T3",
@@ -25853,7 +25855,9 @@
     "diametro": "22",
     "description": "Kámenka",
     "publishedAt": "2026-12-18T23:12:10.369478+00:00",
-    "commemorates": "Kámenka"
+    "commemorates": "Kámenka",
+    "status": "sold",
+    "soldAt": "2026-12-19T15:45:28.679703+00:00"
   },
   {
     "id": "L5",
@@ -25874,7 +25878,9 @@
     "diametro": "25",
     "description": "Palanga",
     "publishedAt": "2026-12-18T23:12:10.369478+00:00",
-    "commemorates": "Palanga"
+    "commemorates": "Palanga",
+    "status": "sold",
+    "soldAt": "2026-12-19T15:45:28.679703+00:00"
   },
   {
     "id": "I19",
@@ -25913,7 +25919,9 @@
     "peso": "1.05",
     "diametro": "20",
     "description": "",
-    "publishedAt": "2026-12-18T23:12:10.369478+00:00"
+    "publishedAt": "2026-12-18T23:12:10.369478+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-19T15:45:28.679703+00:00"
   },
   {
     "id": "R34",
