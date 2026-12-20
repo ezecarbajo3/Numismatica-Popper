@@ -26629,5 +26629,781 @@
     "diametro": "26",
     "description": "",
     "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "E78",
+    "title": "1 Dime 1964 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1964,
+    "price": "5 USD",
+    "images": [
+      "images/E78A.jpeg",
+      "images/E78B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1964-roosevelt",
+    "group_label": "1 Dime 1964 Roosevelt"
+  },
+  {
+    "id": "E79",
+    "title": "1 Dime 1947 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1947,
+    "price": "5 USD",
+    "images": [
+      "images/E79A.jpeg",
+      "images/E79B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1947-roosevelt",
+    "group_label": "1 Dime 1947 Roosevelt"
+  },
+  {
+    "id": "E80",
+    "title": "1 Dime 1964 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1964,
+    "price": "5 USD",
+    "images": [
+      "images/E80A.jpeg",
+      "images/E80B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1964-roosevelt",
+    "group_label": "1 Dime 1964 Roosevelt"
+  },
+  {
+    "id": "E81",
+    "title": "1 Dime 1953 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1953,
+    "price": "5 USD",
+    "images": [
+      "images/E81A.jpeg",
+      "images/E81B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E82",
+    "title": "1 Dime 1951 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1951,
+    "price": "5 USD",
+    "images": [
+      "images/E82A.jpeg",
+      "images/E82B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E83",
+    "title": "1 Dime 1961 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1961,
+    "price": "5 USD",
+    "images": [
+      "images/E83A.jpeg",
+      "images/E83B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E84",
+    "title": "1 Dime 1959 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1959,
+    "price": "5 USD",
+    "images": [
+      "images/E84A.jpeg",
+      "images/E84B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E85",
+    "title": "1 Dime 1946 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1946,
+    "price": "5 USD",
+    "images": [
+      "images/E85A.jpeg",
+      "images/E85B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E86",
+    "title": "1 Dime 1958 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1958,
+    "price": "5 USD",
+    "images": [
+      "images/E86A.jpeg",
+      "images/E86B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E87",
+    "title": "1 Dime 1963 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1963,
+    "price": "5 USD",
+    "images": [
+      "images/E87A.jpeg",
+      "images/E87B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1963-roosevelt",
+    "group_label": "1 Dime 1963 Roosevelt"
+  },
+  {
+    "id": "E88",
+    "title": "1 Dime 1952 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1952,
+    "price": "5 USD",
+    "images": [
+      "images/E88A.jpeg",
+      "images/E88B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E89",
+    "title": "1 Dime 1963 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1963,
+    "price": "5 USD",
+    "images": [
+      "images/E89A.jpeg",
+      "images/E89B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1963-roosevelt",
+    "group_label": "1 Dime 1963 Roosevelt"
+  },
+  {
+    "id": "E90",
+    "title": "1 Dime 1948 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1948,
+    "price": "5 USD",
+    "images": [
+      "images/E90A.jpeg",
+      "images/E90B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E91",
+    "title": "1 Dime 1947 Roosevelt",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1947,
+    "price": "5 USD",
+    "images": [
+      "images/E91A.jpeg",
+      "images/E91B.jpeg"
+    ],
+    "reference": "KM# 195",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1947-roosevelt",
+    "group_label": "1 Dime 1947 Roosevelt"
+  },
+  {
+    "id": "E92",
+    "title": "1 Dime 1927 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1927,
+    "price": "6 USD",
+    "images": [
+      "images/E92A.jpeg",
+      "images/E92B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 4770000,
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca S",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E93",
+    "title": "1 Dime 1942 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1942,
+    "price": "6 USD",
+    "images": [
+      "images/E93A.jpeg",
+      "images/E93B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E94",
+    "title": "1 Dime 1945 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1945,
+    "price": "6 USD",
+    "images": [
+      "images/E94A.jpeg",
+      "images/E94B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E95",
+    "title": "1 Dime 1937 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1937,
+    "price": "6 USD",
+    "images": [
+      "images/E95A.jpeg",
+      "images/E95B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E96",
+    "title": "1 Dime 1943 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1943,
+    "price": "6 USD",
+    "images": [
+      "images/E96A.jpeg",
+      "images/E96B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1943-mercury",
+    "group_label": "1 Dime 1943 Mercury"
+  },
+  {
+    "id": "E97",
+    "title": "1 Dime 1943 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1943,
+    "price": "6 USD",
+    "images": [
+      "images/E97A.jpeg",
+      "images/E97B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1943-mercury",
+    "group_label": "1 Dime 1943 Mercury"
+  },
+  {
+    "id": "E98",
+    "title": "1 Dime 1936 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1936,
+    "price": "6 USD",
+    "images": [
+      "images/E98A.jpeg",
+      "images/E98B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1936-mercury",
+    "group_label": "1 Dime 1936 Mercury"
+  },
+  {
+    "id": "E99",
+    "title": "1 Dime 1936 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1936,
+    "price": "6 USD",
+    "images": [
+      "images/E99A.jpeg",
+      "images/E99B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1936-mercury",
+    "group_label": "1 Dime 1936 Mercury"
+  },
+  {
+    "id": "E100",
+    "title": "1 Dime 1926 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1926,
+    "price": "6 USD",
+    "images": [
+      "images/E100A.jpeg",
+      "images/E100B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E101",
+    "title": "1 Dime 1943 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1943,
+    "price": "6 USD",
+    "images": [
+      "images/E101A.jpeg",
+      "images/E101B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-dime-1943-mercury",
+    "group_label": "1 Dime 1943 Mercury"
+  },
+  {
+    "id": "E102",
+    "title": "1 Dime 1939 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1939,
+    "price": "6 USD",
+    "images": [
+      "images/E102A.jpeg",
+      "images/E102B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E103",
+    "title": "1 Dime 1940 Mercury",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1940,
+    "price": "6 USD",
+    "images": [
+      "images/E103A.jpeg",
+      "images/E103B.jpeg"
+    ],
+    "reference": "KM# 140",
+    "grade": "",
+    "grade_short": "",
+    "peso": "2.5",
+    "diametro": "17.9",
+    "description": "Ceca S",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E104",
+    "title": "1/4 Dólar 1944 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1944,
+    "price": "12 USD",
+    "images": [
+      "images/E104A.jpeg",
+      "images/E104B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1944-washington",
+    "group_label": "1/4 Dólar 1944 Washington"
+  },
+  {
+    "id": "E105",
+    "title": "1/4 Dólar 1954 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1954,
+    "price": "12 USD",
+    "images": [
+      "images/E105A.jpeg",
+      "images/E105B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E106",
+    "title": "1/4 Dólar 1941 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1941,
+    "price": "12 USD",
+    "images": [
+      "images/E106A.jpeg",
+      "images/E106B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E107",
+    "title": "1/4 Dólar 1964 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1964,
+    "price": "12 USD",
+    "images": [
+      "images/E107A.jpeg",
+      "images/E107B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1964-washington",
+    "group_label": "1/4 Dólar 1964 Washington"
+  },
+  {
+    "id": "E108",
+    "title": "1/4 Dólar 1942 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1942,
+    "price": "12 USD",
+    "images": [
+      "images/E108A.jpeg",
+      "images/E108B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1942-washington",
+    "group_label": "1/4 Dólar 1942 Washington"
+  },
+  {
+    "id": "E109",
+    "title": "1/4 Dólar 1964 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1964,
+    "price": "12 USD",
+    "images": [
+      "images/E109A.jpeg",
+      "images/E109B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1964-washington",
+    "group_label": "1/4 Dólar 1964 Washington"
+  },
+  {
+    "id": "E110",
+    "title": "1/4 Dólar 1961 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1961,
+    "price": "12 USD",
+    "images": [
+      "images/E110A.jpeg",
+      "images/E110B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E111",
+    "title": "1/4 Dólar 1934 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1934,
+    "price": "12 USD",
+    "images": [
+      "images/E111A.jpeg",
+      "images/E111B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E112",
+    "title": "1/4 Dólar 1944 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1944,
+    "price": "12 USD",
+    "images": [
+      "images/E112A.jpeg",
+      "images/E112B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1944-washington",
+    "group_label": "1/4 Dólar 1944 Washington"
+  },
+  {
+    "id": "E113",
+    "title": "1/4 Dólar 1960 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1960,
+    "price": "12 USD",
+    "images": [
+      "images/E113A.jpeg",
+      "images/E113B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca D",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E114",
+    "title": "1/4 Dólar 1942 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1942,
+    "price": "12 USD",
+    "images": [
+      "images/E114A.jpeg",
+      "images/E114B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00",
+    "group_id": "us-1-4-dolar-1942-washington",
+    "group_label": "1/4 Dólar 1942 Washington"
+  },
+  {
+    "id": "E115",
+    "title": "1/4 Dólar 1943 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1943,
+    "price": "12 USD",
+    "images": [
+      "images/E115A.jpeg",
+      "images/E115B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "E116",
+    "title": "1/4 Dólar 1948 Washington",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1948,
+    "price": "12 USD",
+    "images": [
+      "images/E116A.jpeg",
+      "images/E116B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "",
+    "grade_short": "",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T23:25:43.834557+00:00"
   }
 ]
