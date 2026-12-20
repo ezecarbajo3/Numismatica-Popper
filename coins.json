@@ -26018,5 +26018,616 @@
     "grade_short": "",
     "description": "Colección de 5 catálogos alemanes de referencia sobre el Notgeld metálico: las monedas de emergencia emitidas por ciudades y empresas de Alemania durante la Primera Guerra Mundial y la posguerra (1915-1923). Serie \"Die Münze\".\n\nIncluye:\n- Heinz Jansen, Das Deutsche Notgeld, Offizielle Notmünzen, Heft 2: Pfalz, Hessen mit Hessen-Nassau, Lothringen und Elsaß\n- Heinz Jansen, Heft 3: Baden, Hohenzollern, Württemberg\n- Heinz Jansen, Heft 4: Bayern\n- Heinz Jansen, Heft 6: Norddeutschland (Hannover, Braunschweig, Bremen, Oldenburg, Hamburg, Schleswig-Holstein, Mecklenburg, Pommern)\n- Hans Meyer, Das Deutsche Notgeld, Private Notmünzen, Heft 8: West- und Süddeutschland\n\nIlustrados, con las piezas ordenadas por ciudad, metal y valores de referencia. En alemán.\n\nSe venden juntos, en una sola publicación: los 5 tomos salen a razón de $16.000 cada uno, un regalo.",
     "publishedAt": "2026-12-18T23:22:51.067639+00:00"
+  },
+  {
+    "id": "E75",
+    "title": "1 Dólar 2009",
+    "country": "Estados Unidos",
+    "metal": "Latón",
+    "year": 2009,
+    "price": "3 USD",
+    "images": [
+      "images/E75A.jpeg",
+      "images/E75B.jpeg"
+    ],
+    "reference": "KM# 450",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.1",
+    "diametro": "26.5",
+    "description": "Harrison, 9° Presidente",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Harrison, 9° Presidente"
+  },
+  {
+    "id": "E76",
+    "title": "1 Dólar 2011 James Garfield",
+    "country": "Estados Unidos",
+    "metal": "Latón",
+    "year": 2011,
+    "price": "3 USD",
+    "images": [
+      "images/E76A.jpeg",
+      "images/E76B.jpeg"
+    ],
+    "reference": "KM# 502",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.1",
+    "diametro": "26.5",
+    "description": "James Garfield",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "James Garfield"
+  },
+  {
+    "id": "T4",
+    "title": "10 Liras 1982",
+    "country": "Turquía",
+    "metal": "Aluminio",
+    "year": 1982,
+    "price": "2 USD",
+    "images": [
+      "images/T4A.jpeg",
+      "images/T4B.jpeg"
+    ],
+    "reference": "KM# 950.1",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "2.4",
+    "diametro": "25",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "K3",
+    "title": "1 Chelín 2010",
+    "country": "Kenia",
+    "metal": "Níquel",
+    "year": 2010,
+    "price": "2.5 USD",
+    "images": [
+      "images/K3A.jpeg",
+      "images/K3B.jpeg"
+    ],
+    "reference": "KM# 34",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "5.5",
+    "diametro": "23.9",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "P54",
+    "title": "1 Rupia 2021",
+    "country": "Pakistán",
+    "metal": "Aluminio",
+    "year": 2021,
+    "price": "2.5 USD",
+    "images": [
+      "images/P54A.jpeg",
+      "images/P54B.jpeg"
+    ],
+    "reference": "KM# 67",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1.75",
+    "diametro": "20",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "cantidad": 3
+  },
+  {
+    "id": "E77",
+    "title": "5 Centavos 1997",
+    "country": "Eritrea",
+    "metal": "Acero niquelado",
+    "year": 1997,
+    "price": "2.5 USD",
+    "images": [
+      "images/E77A.jpeg",
+      "images/E77B.jpeg"
+    ],
+    "reference": "KM# 44",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2.7",
+    "diametro": "18.9",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "AR102",
+    "title": "2 Centavos 1885",
+    "country": "Argentina",
+    "metal": "Bronce",
+    "year": 1885,
+    "price": "5 USD",
+    "images": [
+      "images/AR102A.jpeg",
+      "images/AR102B.jpeg"
+    ],
+    "reference": "KM# 33",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "mintage": 3065000,
+    "peso": "10",
+    "diametro": "30",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "group_id": "ar-2centavos-1885",
+    "group_label": "2 Centavos 1885"
+  },
+  {
+    "id": "AR103",
+    "title": "2 Centavos 1893",
+    "country": "Argentina",
+    "metal": "Bronce",
+    "year": 1893,
+    "price": "2.5 USD",
+    "images": [
+      "images/AR103A.jpeg",
+      "images/AR103B.jpeg"
+    ],
+    "reference": "KM# 33",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "mintage": 5473000,
+    "peso": "10",
+    "diametro": "30",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "cantidad": 2
+  },
+  {
+    "id": "C49",
+    "title": "2 Dólares 2026",
+    "country": "Canadá",
+    "metal": "Bimetálica",
+    "year": 2026,
+    "price": "5.5 USD",
+    "images": [
+      "images/C49A.jpeg",
+      "images/C49B.jpeg"
+    ],
+    "reference": "",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 2000000,
+    "peso": "6.99",
+    "diametro": "28",
+    "description": "50 años Torre CN - Carlos III - centro con color azul",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "50 años Torre CN - Carlos III"
+  },
+  {
+    "id": "T5",
+    "title": "5 Milimos 1983",
+    "country": "Túnez",
+    "metal": "Aluminio",
+    "year": 1983,
+    "price": "2.5 USD",
+    "images": [
+      "images/T5A.jpeg",
+      "images/T5B.jpeg"
+    ],
+    "reference": "KM# 282",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1.5",
+    "diametro": "23.97",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "B20",
+    "title": "1000 Cruceiros 1993",
+    "country": "Brasil",
+    "metal": "Acero inoxidable",
+    "year": 1993,
+    "price": "2 USD",
+    "images": [
+      "images/B20A.jpeg",
+      "images/B20B.jpeg"
+    ],
+    "reference": "KM# 626",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "2.96",
+    "diametro": "20",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "N6",
+    "title": "2 Dólares 1991",
+    "country": "Nueva Zelanda",
+    "metal": "Bronce",
+    "year": 1991,
+    "price": "2.5 USD",
+    "images": [
+      "images/N6A.jpeg",
+      "images/N6B.jpeg"
+    ],
+    "reference": "KM# 79",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "10",
+    "diametro": "26.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "F15",
+    "title": "1 Marco 1951",
+    "country": "Finlandia",
+    "metal": "Cobre",
+    "year": 1951,
+    "price": "9.5 USD",
+    "images": [
+      "images/F15A.jpeg",
+      "images/F15B.jpeg"
+    ],
+    "reference": "KM# 30a",
+    "grade": "",
+    "grade_short": "",
+    "mintage": 4630000,
+    "peso": "4",
+    "diametro": "21",
+    "description": "Segunda Guerra Mundial",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "C50",
+    "title": "2 Kunas 2007",
+    "country": "Croacia",
+    "metal": "Níquel",
+    "year": 2007,
+    "price": "2 USD",
+    "images": [
+      "images/C50A.jpeg",
+      "images/C50B.jpeg"
+    ],
+    "reference": "KM# 10",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "6.2",
+    "diametro": "24.5",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "R35",
+    "title": "10 Rublos 2014 Anapa",
+    "country": "Rusia",
+    "metal": "Latón",
+    "year": 2014,
+    "price": "3 USD",
+    "images": [
+      "images/R35A.jpeg",
+      "images/R35B.jpeg"
+    ],
+    "reference": "Y# 1577",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "5.63",
+    "diametro": "22",
+    "description": "Anapa - Ceca СПМД",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Anapa"
+  },
+  {
+    "id": "S10",
+    "title": "5 Rupias 1995 Naciones Unidas",
+    "country": "Sri Lanka",
+    "metal": "Níquel",
+    "year": 1995,
+    "price": "4.5 USD",
+    "images": [
+      "images/S10A.jpeg",
+      "images/S10B.jpeg"
+    ],
+    "reference": "KM# 156",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "9.5",
+    "diametro": "23.5",
+    "description": "Naciones Unidas",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Naciones Unidas"
+  },
+  {
+    "id": "G12",
+    "title": "20 Lepta 1969",
+    "country": "Grecia",
+    "metal": "Aluminio",
+    "year": 1969,
+    "price": "2.5 USD",
+    "images": [
+      "images/G12A.jpeg",
+      "images/G12B.jpeg"
+    ],
+    "reference": "KM# 79",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1.2",
+    "diametro": "24",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "P55",
+    "title": "1 Escudo 1945",
+    "country": "Portugal",
+    "metal": "Níquel",
+    "year": 1945,
+    "price": "2.5 USD",
+    "images": [
+      "images/P55A.jpeg",
+      "images/P55B.jpeg"
+    ],
+    "reference": "KM# 578",
+    "grade": "Bueno +",
+    "grade_short": "B+",
+    "peso": "8",
+    "diametro": "26.8",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "B21",
+    "title": "10 Réis 1869",
+    "country": "Brasil",
+    "metal": "Bronce",
+    "year": 1869,
+    "price": "1.5 USD",
+    "images": [
+      "images/B21A.jpeg",
+      "images/B21B.jpeg"
+    ],
+    "reference": "KM# 473",
+    "grade": "Bueno **",
+    "grade_short": "B**",
+    "peso": "3.5",
+    "diametro": "20",
+    "description": "Pedro II - perforada",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Pedro II"
+  },
+  {
+    "id": "J4",
+    "title": "5 Piastras 2015",
+    "country": "Jordania",
+    "metal": "Acero niquelado",
+    "year": 2015,
+    "price": "2.5 USD",
+    "images": [
+      "images/J4A.jpeg",
+      "images/J4B.jpeg"
+    ],
+    "reference": "KM# 73",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "5",
+    "diametro": "26",
+    "description": "Abdalá II",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "I20",
+    "title": "2 Nuevos Shéqalim 2010",
+    "country": "Israel",
+    "metal": "Níquel",
+    "year": 2010,
+    "price": "2.5 USD",
+    "images": [
+      "images/I20A.jpeg",
+      "images/I20B.jpeg"
+    ],
+    "reference": "KM# 433",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 5600000,
+    "peso": "5.7",
+    "diametro": "21.6",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "P56",
+    "title": "1 Centavo 1919",
+    "country": "Perú",
+    "metal": "Bronce",
+    "year": 1919,
+    "price": "1.5 USD",
+    "images": [
+      "images/P56A.jpeg",
+      "images/P56B.jpeg"
+    ],
+    "reference": "KM# 187",
+    "grade": "Bueno -",
+    "grade_short": "B-",
+    "mintage": 4000000,
+    "peso": "4.85",
+    "diametro": "19.6",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "N7",
+    "title": "10 Öre 1957",
+    "country": "Noruega",
+    "metal": "Cuproníquel",
+    "year": 1957,
+    "price": "2 USD",
+    "images": [
+      "images/N7A.jpeg",
+      "images/N7B.jpeg"
+    ],
+    "reference": "KM# 396",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "1.5",
+    "diametro": "15",
+    "description": "Haakon VII - Ceca Kongsberg",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "B22",
+    "title": "2 Stotinki 1990",
+    "country": "Bulgaria",
+    "metal": "Latón",
+    "year": 1990,
+    "price": "2.5 USD",
+    "images": [
+      "images/B22A.jpeg",
+      "images/B22B.jpeg"
+    ],
+    "reference": "KM# 85",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "2",
+    "diametro": "18.1",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "R36",
+    "title": "10 Peniques 2013",
+    "country": "Reino Unido",
+    "metal": "Níquel",
+    "year": 2013,
+    "price": "1.5 USD",
+    "images": [
+      "images/R36A.jpeg",
+      "images/R36B.jpeg"
+    ],
+    "reference": "KM# 1110d",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "6.5",
+    "diametro": "24.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "I21",
+    "title": "500 Rupias 2016",
+    "country": "Indonesia",
+    "metal": "Aluminio",
+    "year": 2016,
+    "price": "2.5 USD",
+    "images": [
+      "images/I21A.jpeg",
+      "images/I21B.jpeg"
+    ],
+    "reference": "KM# 73",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "3.1",
+    "diametro": "27.2",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "J5",
+    "title": "1 Penique 1994",
+    "country": "Jersey",
+    "metal": "Cobre",
+    "year": 1994,
+    "price": "2.5 USD",
+    "images": [
+      "images/J5A.jpeg",
+      "images/J5B.jpeg"
+    ],
+    "reference": "KM# 54b",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 2000000,
+    "peso": "3.55",
+    "diametro": "20.32",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "M23",
+    "title": "1/2 Dirham 2002",
+    "country": "Marruecos",
+    "metal": "Cuproníquel",
+    "year": 2002,
+    "price": "1.5 USD",
+    "images": [
+      "images/M23A.jpeg",
+      "images/M23B.jpeg"
+    ],
+    "reference": "Y# 116",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "4",
+    "diametro": "21",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "I22",
+    "title": "1 Centavo 1945",
+    "country": "Indias Orientales Holandesas",
+    "metal": "Bronce",
+    "year": 1945,
+    "price": "10 USD",
+    "images": [
+      "images/I22A.jpeg",
+      "images/I22B.jpeg"
+    ],
+    "reference": "KM# 317",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "4",
+    "diametro": "23.5",
+    "description": "Ceca P",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
+  },
+  {
+    "id": "AR104",
+    "title": "2 Pesos 2007 Malvinas",
+    "country": "Argentina",
+    "metal": "Cuproníquel",
+    "year": 2007,
+    "price": "2 USD",
+    "images": [
+      "images/AR104A.jpeg",
+      "images/AR104B.jpeg"
+    ],
+    "reference": "CJ# 7",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 1995000,
+    "peso": "10.4",
+    "diametro": "30.2",
+    "description": "Malvinas",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00",
+    "commemorates": "Malvinas"
+  },
+  {
+    "id": "T6",
+    "title": "10 Yuanes (dólares Nuevos de Taiwán) 2019",
+    "country": "Taiwán",
+    "metal": "Cuproníquel",
+    "year": 2019,
+    "price": "3 USD",
+    "images": [
+      "images/T6A.jpeg",
+      "images/T6B.jpeg"
+    ],
+    "reference": "Y# 574",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "7.5",
+    "diametro": "26",
+    "description": "",
+    "publishedAt": "2026-12-20T22:46:45.489386+00:00"
   }
 ]
