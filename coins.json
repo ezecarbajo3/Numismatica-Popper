@@ -26911,7 +26911,9 @@
     "publishedAt": "2026-12-20T23:25:43.834557+00:00",
     "group_id": "us-1-dime-1947-roosevelt",
     "group_label": "1 Dime 1947 Roosevelt",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-21T13:47:43.534539+00:00"
   },
   {
     "id": "E92",
@@ -27094,7 +27096,9 @@
     "diametro": "17.9",
     "description": "Ceca P",
     "publishedAt": "2026-12-20T23:25:43.834557+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-21T13:47:43.534539+00:00"
   },
   {
     "id": "E101",
@@ -27116,7 +27120,9 @@
     "publishedAt": "2026-12-20T23:25:43.834557+00:00",
     "group_id": "us-1-dime-1943-mercury",
     "group_label": "1 Dime 1943 Mercury",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-21T13:47:43.534539+00:00"
   },
   {
     "id": "E102",
@@ -27214,7 +27220,9 @@
     "diametro": "24.3",
     "description": "Ceca P",
     "publishedAt": "2026-12-20T23:25:43.834557+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-21T13:47:43.534539+00:00"
   },
   {
     "id": "E107",
