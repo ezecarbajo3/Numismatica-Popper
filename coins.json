@@ -27439,5 +27439,27 @@
     "diametro": "24.3",
     "description": "Ceca P",
     "publishedAt": "2026-12-20T23:25:43.834557+00:00"
+  },
+  {
+    "id": "AR105",
+    "title": "1 Peso 1995",
+    "country": "Argentina",
+    "metal": "Plata .900",
+    "year": 1995,
+    "price": "199.5 USD",
+    "images": [
+      "images/AR105A.jpeg",
+      "images/AR105B.jpeg"
+    ],
+    "reference": "KM# 126",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 500,
+    "peso": "25",
+    "diametro": "37",
+    "description": "50 años ONU",
+    "publishedAt": "2026-12-22T13:50:13.853109+00:00",
+    "commemorates": "50 años ONU",
+    "sala_nota": "Esta pieza conmemora los 50 años de las Naciones Unidas, organización creada en 1945, al terminar la Segunda Guerra Mundial, de la que Argentina es miembro original. Se emitió en 1995 con valor de 1 peso, en plena vigencia de la Convertibilidad, y está acuñada en plata .900. Su acuñación fue de solo 500 ejemplares."
   }
 ]
