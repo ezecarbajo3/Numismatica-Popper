@@ -15104,7 +15104,10 @@
     "peso": "3.92",
     "diametro": "21.25",
     "description": "Ceca Vilna",
-    "publishedAt": "2026-10-24T23:15:08.718680+00:00"
+    "publishedAt": "2026-10-24T23:15:08.718680+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-23T10:10:07.442767-03:00",
+    "cantidad": 0
   },
   {
     "id": 1575,
