@@ -26693,7 +26693,9 @@
     "description": "Ceca D",
     "publishedAt": "2026-12-20T23:25:43.834557+00:00",
     "group_id": "us-1-dime-1947-roosevelt",
-    "group_label": "1 Dime 1947 Roosevelt"
+    "group_label": "1 Dime 1947 Roosevelt",
+    "status": "sold",
+    "soldAt": "2026-12-23T12:54:40.871525+00:00"
   },
   {
     "id": "E80",
