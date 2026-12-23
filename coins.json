@@ -22252,8 +22252,7 @@
     "diametro": "19.1",
     "description": "",
     "publishedAt": "2026-11-17T19:53:40.147287+00:00",
-    "status": "sold",
-    "soldAt": "2026-12-23T13:18:40.592554+00:00"
+    "cantidad": 1
   },
   {
     "id": "L4",
@@ -26299,8 +26298,7 @@
     "diametro": "21",
     "description": "Segunda Guerra Mundial",
     "publishedAt": "2026-12-20T22:46:45.489386+00:00",
-    "status": "sold",
-    "soldAt": "2026-12-23T13:18:40.592554+00:00"
+    "cantidad": 1
   },
   {
     "id": "C50",
