@@ -22252,7 +22252,9 @@
     "diametro": "19.1",
     "description": "",
     "publishedAt": "2026-11-17T19:53:40.147287+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-23T13:33:14.683441+00:00"
   },
   {
     "id": "L4",
