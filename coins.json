@@ -27479,5 +27479,495 @@
     "sala_nota": "Esta pieza conmemora los 50 años de las Naciones Unidas, organización creada en 1945, al terminar la Segunda Guerra Mundial, de la que Argentina es miembro original. Se emitió en 1995 con valor de 1 peso, en plena vigencia de la Convertibilidad, y está acuñada en plata .900. Su acuñación fue de solo 500 ejemplares.",
     "status": "sold",
     "soldAt": "2026-12-22T13:51:46.977551+00:00"
+  },
+  {
+    "id": "E117",
+    "title": "1/4 Dólar (Quarter) 2023 Jovita Idar",
+    "country": "Estados Unidos",
+    "metal": "Cuproníquel",
+    "year": 2023,
+    "price": "1 USD",
+    "images": [
+      "images/E117A.jpeg",
+      "images/E117B.jpeg"
+    ],
+    "reference": "KM# 784",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "5.67",
+    "diametro": "24.26",
+    "description": "Jovita Idar - Ceca D (Denver)",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "cantidad": 5,
+    "commemorates": "Jovita Idar"
+  },
+  {
+    "id": "E118",
+    "title": "50 Piastras 2019",
+    "country": "Egipto",
+    "metal": "Latón",
+    "year": 2019,
+    "price": "3.5 USD",
+    "images": [
+      "images/E118A.jpeg",
+      "images/E118B.jpeg"
+    ],
+    "reference": "KM# 1030",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "6.5",
+    "diametro": "23",
+    "description": "Red de Emergencias",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "commemorates": "Red de Emergencias"
+  },
+  {
+    "id": "I23",
+    "title": "20 Centesimi 1894",
+    "country": "Italia",
+    "metal": "Cuproníquel",
+    "year": 1894,
+    "price": "1.5 USD",
+    "images": [
+      "images/I23A.jpeg",
+      "images/I23B.jpeg"
+    ],
+    "reference": "KM# 28",
+    "grade": "Bueno **",
+    "grade_short": "B**",
+    "peso": "4",
+    "diametro": "21",
+    "description": "Ceca Berlín (KB)",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "P57",
+    "title": "20 Centavos 1955",
+    "country": "Perú",
+    "metal": "Latón",
+    "year": 1955,
+    "price": "1.5 USD",
+    "images": [
+      "images/P57A.jpeg",
+      "images/P57B.jpeg"
+    ],
+    "reference": "KM# 221.2b",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "peso": "3.8",
+    "diametro": "23.8",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "A35",
+    "title": "50 Centavos 1948",
+    "country": "Angola",
+    "metal": "Níquel",
+    "year": 1948,
+    "price": "7.5 USD",
+    "images": [
+      "images/A35A.jpeg",
+      "images/A35B.jpeg"
+    ],
+    "reference": "KM# 72",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 4000000,
+    "peso": "4.5",
+    "diametro": "22.8",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "T7",
+    "title": "50 Satang 1950",
+    "country": "Tailandia",
+    "metal": "Bronce",
+    "year": 1950,
+    "price": "2 USD",
+    "images": [
+      "images/T7A.jpeg",
+      "images/T7B.jpeg"
+    ],
+    "reference": "Y# 77",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "4.5",
+    "diametro": "23",
+    "description": "Rama IX",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "C51",
+    "title": "5 Yuan 2019 Monte Tai",
+    "country": "China",
+    "metal": "Latón",
+    "year": 2019,
+    "price": "5.5 USD",
+    "images": [
+      "images/C51A.jpeg",
+      "images/C51B.jpeg"
+    ],
+    "reference": "KM# 2449",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "11.49",
+    "diametro": "27.19",
+    "description": "Monte Tai - forma cuadrada con esquinas redondeadas",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "commemorates": "Monte Tai"
+  },
+  {
+    "id": "E119",
+    "title": "1/4 Dólar 1898",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1898,
+    "price": "18 USD",
+    "images": [
+      "images/E119A.jpeg",
+      "images/E119B.jpeg"
+    ],
+    "reference": "KM# 114",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "peso": "6.25",
+    "diametro": "24.3",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "U17",
+    "title": "200 Chelines 2008",
+    "country": "Uganda",
+    "metal": "Níquel",
+    "year": 2008,
+    "price": "3.5 USD",
+    "images": [
+      "images/U17A.jpeg",
+      "images/U17B.jpeg"
+    ],
+    "reference": "KM# 68a",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "7.25",
+    "diametro": "24.9",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "AR106",
+    "title": "20 Centavos 1899",
+    "country": "Argentina",
+    "metal": "Cuproníquel",
+    "year": 1899,
+    "price": "8 USD",
+    "images": [
+      "images/AR106A.jpeg",
+      "images/AR106B.jpeg"
+    ],
+    "reference": "CJ# 55",
+    "grade": "Bueno -",
+    "grade_short": "B-",
+    "mintage": 840108,
+    "peso": "4",
+    "diametro": "21",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "group_id": "ar-20centavos-1899",
+    "group_label": "20 Centavos 1899"
+  },
+  {
+    "id": "E120",
+    "title": "1/4 Dólar 1964",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1964,
+    "price": "12 USD",
+    "images": [
+      "images/E120A.jpeg",
+      "images/E120B.jpeg"
+    ],
+    "reference": "KM# 164",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "6.25",
+    "diametro": "24.26",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "P58",
+    "title": "100 Soles de Oro 1980",
+    "country": "Perú",
+    "metal": "Cuproníquel",
+    "year": 1980,
+    "price": "2 USD",
+    "images": [
+      "images/P58A.jpeg",
+      "images/P58B.jpeg"
+    ],
+    "reference": "KM# 283",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "11.7",
+    "diametro": "30",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "A36",
+    "title": "5 Pfennig 1906",
+    "country": "Alemania",
+    "metal": "Cuproníquel",
+    "year": 1906,
+    "price": "2 USD",
+    "images": [
+      "images/A36A.jpeg",
+      "images/A36B.jpeg"
+    ],
+    "reference": "KM# 11",
+    "grade": "Muy Bueno **",
+    "grade_short": "MB**",
+    "peso": "2.49",
+    "diametro": "18",
+    "description": "Escudo chico - Ceca A - perforada",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "group_id": "de-5-pfennig-1906",
+    "group_label": "5 Pfennig 1906",
+    "commemorates": "Escudo chico"
+  },
+  {
+    "id": "M24",
+    "title": "1 Sen 1997",
+    "country": "Malasia",
+    "metal": "Acero recubierto de cobre",
+    "year": 1997,
+    "price": "2 USD",
+    "images": [
+      "images/M24A.jpeg",
+      "images/M24B.jpeg"
+    ],
+    "reference": "KM# 49",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1.74",
+    "diametro": "17.78",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "P59",
+    "title": "5 Escudos 1980",
+    "country": "Portugal",
+    "metal": "Cuproníquel",
+    "year": 1980,
+    "price": "2 USD",
+    "images": [
+      "images/P59A.jpeg",
+      "images/P59B.jpeg"
+    ],
+    "reference": "KM# 591",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "7",
+    "diametro": "24.5",
+    "description": "Pátina de colección antigua",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "N8",
+    "title": "5 Öre 1930",
+    "country": "Noruega",
+    "metal": "Bronce",
+    "year": 1930,
+    "price": "4 USD",
+    "images": [
+      "images/N8A.jpeg",
+      "images/N8B.jpeg"
+    ],
+    "reference": "KM# 368",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "mintage": 1292000,
+    "peso": "8",
+    "diametro": "27",
+    "description": "Haakon VII - Ceca Kongsberg (martillos cruzados)",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "M25",
+    "title": "2 Francos 1943",
+    "country": "Mónaco",
+    "metal": "Aluminio",
+    "year": 1943,
+    "price": "4.5 USD",
+    "images": [
+      "images/M25A.jpeg",
+      "images/M25B.jpeg"
+    ],
+    "reference": "KM# 121",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "2.2",
+    "diametro": "27",
+    "description": "Luis II",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "T8",
+    "title": "25 Satang 1957",
+    "country": "Tailandia",
+    "metal": "Bronce",
+    "year": 1957,
+    "price": "2.5 USD",
+    "images": [
+      "images/T8A.jpeg",
+      "images/T8B.jpeg"
+    ],
+    "reference": "Y# 80",
+    "grade": "Muy Bueno -",
+    "grade_short": "MB-",
+    "peso": "2.5",
+    "diametro": "20.5",
+    "description": "Rama IX",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "U18",
+    "title": "1 Peso Uruguayo 2011",
+    "country": "Uruguay",
+    "metal": "Latón",
+    "year": 2011,
+    "price": "1.5 USD",
+    "images": [
+      "images/U18A.jpeg",
+      "images/U18B.jpeg"
+    ],
+    "reference": "KM# 135",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "3.5",
+    "diametro": "20",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "C52",
+    "title": "20 Centavos 1925",
+    "country": "Chile",
+    "metal": "Cuproníquel",
+    "year": 1925,
+    "price": "2 USD",
+    "images": [
+      "images/C52A.jpeg",
+      "images/C52B.jpeg"
+    ],
+    "reference": "KM# 167",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "4.5",
+    "diametro": "22.6",
+    "description": "Ceca S",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "A37",
+    "title": "1 Reichspfennig 1941",
+    "country": "Alemania",
+    "metal": "Zinc",
+    "year": 1941,
+    "price": "5.5 USD",
+    "images": [
+      "images/A37A.jpeg",
+      "images/A37B.jpeg"
+    ],
+    "reference": "KM# 97",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "1.81",
+    "diametro": "17",
+    "description": "Ceca A",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "U19",
+    "title": "10 Centésimos 1877",
+    "country": "Uruguay",
+    "metal": "Plata .900",
+    "year": 1877,
+    "price": "9 USD",
+    "images": [
+      "images/U19A.jpeg",
+      "images/U19B.jpeg"
+    ],
+    "reference": "KM# 14",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "mintage": 3000000,
+    "peso": "2.5",
+    "diametro": "18",
+    "description": "Ceca A",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "B23",
+    "title": "1 Stotinka 1951",
+    "country": "Bulgaria",
+    "metal": "Latón",
+    "year": 1951,
+    "price": "2 USD",
+    "images": [
+      "images/B23A.jpeg",
+      "images/B23B.jpeg"
+    ],
+    "reference": "KM# 50",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1",
+    "diametro": "15.18",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "B24",
+    "title": "1 Stotinka 1988",
+    "country": "Bulgaria",
+    "metal": "Latón",
+    "year": 1988,
+    "price": "2 USD",
+    "images": [
+      "images/B24A.jpeg",
+      "images/B24B.jpeg"
+    ],
+    "reference": "KM# 84",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "1",
+    "diametro": "15",
+    "description": "",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00"
+  },
+  {
+    "id": "R37",
+    "title": "10 Rublos 2015 70 años",
+    "country": "Rusia",
+    "metal": "Bimetálica",
+    "year": 2015,
+    "price": "4.5 USD",
+    "images": [
+      "images/R37A.jpeg",
+      "images/R37B.jpeg"
+    ],
+    "reference": "Y# 1649",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 5000000,
+    "peso": "8.6",
+    "diametro": "27",
+    "description": "70 años",
+    "publishedAt": "2026-12-26T14:30:01.838009+00:00",
+    "commemorates": "70 años"
   }
 ]
