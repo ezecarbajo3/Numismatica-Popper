@@ -12899,7 +12899,9 @@
     "peso": "3.27",
     "diametro": "18",
     "description": "Acuñada en cuproníquel en 1929 durante la presidencia de Florencio Harmodio Arosemena. Esta denominación fraccionaria tradicional de 2½ centésimos (popularmente conocida como medio cuartillo) es una emisión escasa y muy codiciada dentro de la numismática panameña.",
-    "publishedAt": "2026-09-29T15:51:50.301485+00:00"
+    "publishedAt": "2026-09-29T15:51:50.301485+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-26T15:30:40.943978+00:00"
   },
   {
     "id": 1469,
@@ -16801,7 +16803,9 @@
     "diametro": "18.034",
     "description": "Isabel II",
     "publishedAt": "2026-10-28T22:26:52.892657+00:00",
-    "commemorates": "Isabel II"
+    "commemorates": "Isabel II",
+    "status": "sold",
+    "soldAt": "2026-12-26T15:30:40.943978+00:00"
   },
   {
     "id": 1656,
@@ -21240,7 +21244,9 @@
     "peso": "5",
     "diametro": "22.5",
     "description": "Ceca Santiago",
-    "publishedAt": "2026-11-15T22:30:36.855193+00:00"
+    "publishedAt": "2026-11-15T22:30:36.855193+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-26T15:30:40.943978+00:00"
   },
   {
     "id": "P40",
