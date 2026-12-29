@@ -18510,7 +18510,9 @@
     "diametro": "30",
     "description": "Evita - Heterogeneidad del material en la cara de Evita",
     "publishedAt": "2026-11-07T12:32:59.594274+00:00",
-    "commemorates": "Evita"
+    "commemorates": "Evita",
+    "status": "sold",
+    "soldAt": "2026-12-29T14:04:28.679955+00:00"
   },
   {
     "id": 1736,
