@@ -28330,5 +28330,320 @@
     "diametro": "24.5",
     "description": "",
     "publishedAt": "2026-12-29T16:18:40.388714+00:00"
+  },
+  {
+    "id": "J6",
+    "title": "2 Peniques 1990",
+    "country": "Jersey",
+    "metal": "Bronce",
+    "year": 1990,
+    "price": "3 USD",
+    "images": [
+      "images/J6A.jpeg",
+      "images/J6B.jpeg"
+    ],
+    "reference": "KM# 55",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 2600000,
+    "peso": "7.1",
+    "diametro": "25.91",
+    "description": "Isabel II - Sorprendente pátina",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "E122",
+    "title": "50 Centavos 2000",
+    "country": "Ecuador",
+    "metal": "Acero inoxidable",
+    "year": 2000,
+    "price": "2 USD",
+    "images": [
+      "images/E122A.jpeg",
+      "images/E122B.jpeg"
+    ],
+    "reference": "KM# 108",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "11.25",
+    "diametro": "30.6",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "C54",
+    "title": "25 Centavos 2004",
+    "country": "Caribe Oriental, Estados del",
+    "metal": "Cuproníquel",
+    "year": 2004,
+    "price": "2.5 USD",
+    "images": [
+      "images/C54A.jpeg",
+      "images/C54B.jpeg"
+    ],
+    "reference": "KM# 38",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "6.48",
+    "diametro": "23.98",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "I27",
+    "title": "500 Rupias 2003",
+    "country": "Indonesia",
+    "metal": "Aluminio",
+    "year": 2003,
+    "price": "3 USD",
+    "images": [
+      "images/I27A.jpeg",
+      "images/I27B.jpeg"
+    ],
+    "reference": "KM# 67",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "3.1",
+    "diametro": "27.2",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "AR108",
+    "title": "2 Centavos 1891",
+    "country": "Argentina",
+    "metal": "Bronce",
+    "year": 1891,
+    "price": "2.5 USD",
+    "images": [
+      "images/AR108A.jpeg",
+      "images/AR108B.jpeg"
+    ],
+    "reference": "KM# 33",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "10",
+    "diametro": "30",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "R40",
+    "title": "1 Penique 1967",
+    "country": "Reino Unido",
+    "metal": "Bronce",
+    "year": 1967,
+    "price": "2.5 USD",
+    "images": [
+      "images/R40A.jpeg",
+      "images/R40B.jpeg"
+    ],
+    "reference": "KM# 897",
+    "grade": "Muy Bueno +",
+    "grade_short": "MB+",
+    "peso": "9.45",
+    "diametro": "30.8",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "I28",
+    "title": "200 Rupias 2016",
+    "country": "Indonesia",
+    "metal": "Aluminio",
+    "year": 2016,
+    "price": "2.5 USD",
+    "images": [
+      "images/I28A.jpeg",
+      "images/I28B.jpeg"
+    ],
+    "reference": "KM# 72",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "2.38",
+    "diametro": "25",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "G14",
+    "title": "20 Dracmas 1992",
+    "country": "Grecia",
+    "metal": "Bronce",
+    "year": 1992,
+    "price": "2 USD",
+    "images": [
+      "images/G14A.jpeg",
+      "images/G14B.jpeg"
+    ],
+    "reference": "KM# 154",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "7",
+    "diametro": "24.5",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "B25",
+    "title": "5 Stotinki 1974",
+    "country": "Bulgaria",
+    "metal": "Latón",
+    "year": 1974,
+    "price": "2.5 USD",
+    "images": [
+      "images/B25A.jpeg",
+      "images/B25B.jpeg"
+    ],
+    "reference": "KM# 86",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "peso": "3.1",
+    "diametro": "22",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "D19",
+    "title": "10 Coronas 1979",
+    "country": "Dinamarca",
+    "metal": "Cuproníquel",
+    "year": 1979,
+    "price": "5 USD",
+    "images": [
+      "images/D19A.jpeg",
+      "images/D19B.jpeg"
+    ],
+    "reference": "KM# 864",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "12.5",
+    "diametro": "28",
+    "description": "Margarita II - FALSA",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "E123",
+    "title": "1 Dólar 2019",
+    "country": "Estados Unidos",
+    "metal": "Latón",
+    "year": 2019,
+    "price": "3.5 USD",
+    "images": [
+      "images/E123A.jpeg",
+      "images/E123B.jpeg"
+    ],
+    "reference": "KM# 706",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 479975,
+    "peso": "8.1",
+    "diametro": "26.5",
+    "description": "Annie Jump Cannon",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Annie Jump Cannon"
+  },
+  {
+    "id": "G15",
+    "title": "5 Peniques 1982",
+    "country": "Guernsey",
+    "metal": "Cuproníquel",
+    "year": 1982,
+    "price": "5.5 USD",
+    "images": [
+      "images/G15A.jpeg",
+      "images/G15B.jpeg"
+    ],
+    "reference": "KM# 29",
+    "grade": "Excelente +",
+    "grade_short": "EX+",
+    "mintage": 200000,
+    "peso": "5.65",
+    "diametro": "23.6",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "F17",
+    "title": "2 Euros 2020",
+    "country": "Francia",
+    "metal": "Bimetálica (centro de níquel-latón en anillo de cuproníquel)",
+    "year": 2020,
+    "price": "3.5 USD",
+    "images": [
+      "images/F17A.jpeg",
+      "images/F17B.jpeg"
+    ],
+    "reference": "KM# 1414",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.5",
+    "diametro": "25.75",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "I29",
+    "title": "1000 Rupias 2016",
+    "country": "Indonesia",
+    "metal": "Níquel",
+    "year": 2016,
+    "price": "3.5 USD",
+    "images": [
+      "images/I29A.jpeg",
+      "images/I29B.jpeg"
+    ],
+    "reference": "KM# 74",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "4.5",
+    "diametro": "24.1",
+    "description": "",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+  },
+  {
+    "id": "E124",
+    "title": "1 Dólar 1843 James Madison",
+    "country": "Estados Unidos",
+    "metal": "Plata .900",
+    "year": 1843,
+    "price": "3.5 USD",
+    "images": [
+      "images/E124A.jpeg",
+      "images/E124B.jpeg"
+    ],
+    "reference": "KM# 64.1",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "mintage": 968000,
+    "peso": "6.68",
+    "diametro": "24.3",
+    "description": "James Madison",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "James Madison"
+  },
+  {
+    "id": "R41",
+    "title": "10 Rublos 2014 Vladivostok",
+    "country": "Rusia",
+    "metal": "Latón",
+    "year": 2014,
+    "price": "3 USD",
+    "images": [
+      "images/R41A.jpeg",
+      "images/R41B.jpeg"
+    ],
+    "reference": "Y# 1574",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "5.63",
+    "diametro": "22",
+    "description": "Vladivostok - Ceca СПМД (San Petersburgo) - Hermosa pátina",
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "commemorates": "Vladivostok"
   }
 ]
