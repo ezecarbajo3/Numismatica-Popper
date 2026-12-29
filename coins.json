@@ -28147,5 +28147,182 @@
     "diametro": "26.8",
     "description": "",
     "publishedAt": "2026-12-29T14:28:22.813456+00:00"
+  },
+  {
+    "id": "I25",
+    "title": "5 Liras 1978",
+    "country": "Israel",
+    "metal": "Cuproníquel",
+    "year": 1978,
+    "price": "2.5 USD",
+    "images": [
+      "images/I25A.jpeg",
+      "images/I25B.jpeg"
+    ],
+    "reference": "KM# 90",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "11.2",
+    "diametro": "30",
+    "description": "",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00"
+  },
+  {
+    "id": "M26",
+    "title": "20 Centavos 1950",
+    "country": "Malaya",
+    "metal": "Cuproníquel",
+    "year": 1950,
+    "price": "5.5 USD",
+    "images": [
+      "images/M26A.jpeg",
+      "images/M26B.jpeg"
+    ],
+    "reference": "KM# 9",
+    "grade": "Excelente",
+    "grade_short": "EX",
+    "peso": "5.65",
+    "diametro": "23.5",
+    "description": "Jorge VI",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00",
+    "commemorates": "Jorge VI"
+  },
+  {
+    "id": "N9",
+    "title": "10 Paisa 1997",
+    "country": "Nepal",
+    "metal": "Aluminio",
+    "year": 1997,
+    "price": "2.5 USD",
+    "images": [
+      "images/N9A.jpeg",
+      "images/N9B.jpeg"
+    ],
+    "reference": "KM# 1014.3",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "0.7",
+    "diametro": "17",
+    "description": "Birendra",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00"
+  },
+  {
+    "id": "C53",
+    "title": "25 Centavos 2006",
+    "country": "Canadá",
+    "metal": "Níquel",
+    "year": 2006,
+    "price": "3.5 USD",
+    "images": [
+      "images/C53A.jpeg",
+      "images/C53B.jpeg"
+    ],
+    "reference": "KM# 635",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "4.43",
+    "diametro": "23.88",
+    "description": "Cáncer de mama - Isabel II - cinta rosa coloreada, marca P",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00",
+    "commemorates": "Cáncer de mama - Isabel II"
+  },
+  {
+    "id": "T9",
+    "title": "5 Kuruş 1975 Planificación familiar",
+    "country": "Turquía",
+    "metal": "Aluminio",
+    "year": 1975,
+    "price": "2.5 USD",
+    "images": [
+      "images/T9A.jpeg",
+      "images/T9B.jpeg"
+    ],
+    "reference": "KM# 906",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "mintage": 1019000,
+    "peso": "0.9",
+    "diametro": "17",
+    "description": "Planificación familiar",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00",
+    "commemorates": "Planificación familiar"
+  },
+  {
+    "id": "R38",
+    "title": "2 Chelines 1956",
+    "country": "Reino Unido",
+    "metal": "Cuproníquel",
+    "year": 1956,
+    "price": "3 USD",
+    "images": [
+      "images/R38A.jpeg",
+      "images/R38B.jpeg"
+    ],
+    "reference": "KM# 906",
+    "grade": "Excelente -",
+    "grade_short": "EX-",
+    "peso": "11.31",
+    "diametro": "28.5",
+    "description": "Isabel II",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00",
+    "commemorates": "Isabel II"
+  },
+  {
+    "id": "F16",
+    "title": "2 Francos 1943",
+    "country": "Francia",
+    "metal": "Aluminio",
+    "year": 1943,
+    "price": "5 USD",
+    "images": [
+      "images/F16A.jpeg",
+      "images/F16B.jpeg"
+    ],
+    "reference": "KM# 904",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "2.2",
+    "diametro": "27",
+    "description": "Régimen de Vichy",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00",
+    "commemorates": "Régimen de Vichy"
+  },
+  {
+    "id": "R39",
+    "title": "100 Lei 1991",
+    "country": "Rumania",
+    "metal": "Níquel",
+    "year": 1991,
+    "price": "2.5 USD",
+    "images": [
+      "images/R39A.jpeg",
+      "images/R39B.jpeg"
+    ],
+    "reference": "KM# 111",
+    "grade": "Sin Circular",
+    "grade_short": "SC",
+    "peso": "8.7",
+    "diametro": "29.1",
+    "description": "",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00"
+  },
+  {
+    "id": "I26",
+    "title": "10 Prutot 1952",
+    "country": "Israel",
+    "metal": "Aluminio",
+    "year": 1952,
+    "price": "2.5 USD",
+    "images": [
+      "images/I26A.jpeg",
+      "images/I26B.jpeg"
+    ],
+    "reference": "KM# 17",
+    "grade": "Muy Bueno",
+    "grade_short": "MB",
+    "peso": "1.6",
+    "diametro": "24.5",
+    "description": "",
+    "publishedAt": "2026-12-29T16:18:40.388714+00:00"
   }
 ]
