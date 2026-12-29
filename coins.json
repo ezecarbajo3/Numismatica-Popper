@@ -9049,8 +9049,10 @@
     "grade": "Sin Circular",
     "grade_short": "SC",
     "description": "",
-    "cantidad": 1,
-    "publishedAt": "2026-08-26T23:55:34.420385+00:00"
+    "cantidad": 0,
+    "publishedAt": "2026-08-26T23:55:34.420385+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-29T16:13:03.782699+00:00"
   },
   {
     "id": 1190,
