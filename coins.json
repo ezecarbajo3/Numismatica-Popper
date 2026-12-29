@@ -28044,7 +28044,9 @@
     "diametro": "38.61",
     "description": "Reina Madre - Isabel II",
     "publishedAt": "2026-12-29T14:28:22.813456+00:00",
-    "commemorates": "Reina Madre - Isabel II"
+    "commemorates": "Reina Madre - Isabel II",
+    "status": "sold",
+    "soldAt": "2026-12-29T16:50:46.062492+00:00"
   },
   {
     "id": "A38",
@@ -28085,7 +28087,9 @@
     "diametro": "26.5",
     "description": "Pennsylvania",
     "publishedAt": "2026-12-29T14:28:22.813456+00:00",
-    "commemorates": "Pennsylvania"
+    "commemorates": "Pennsylvania",
+    "status": "sold",
+    "soldAt": "2026-12-29T16:50:46.062492+00:00"
   },
   {
     "id": "A39",
@@ -28285,7 +28289,9 @@
     "diametro": "27",
     "description": "Régimen de Vichy",
     "publishedAt": "2026-12-29T16:18:40.388714+00:00",
-    "commemorates": "Régimen de Vichy"
+    "commemorates": "Régimen de Vichy",
+    "status": "sold",
+    "soldAt": "2026-12-29T16:50:46.062492+00:00"
   },
   {
     "id": "R39",
