@@ -141,7 +141,9 @@
     "diametro": 30,
     "description": "",
     "group_id": "ar-2centavos-1890",
-    "group_label": "2 Centavos 1890"
+    "group_label": "2 Centavos 1890",
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": "AR17",
@@ -948,7 +950,9 @@
     "diametro": 30,
     "description": "596k acuñadas.",
     "group_id": "ar-2centavos-1896",
-    "group_label": "2 Centavos 1896"
+    "group_label": "2 Centavos 1896",
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": 179,
@@ -3633,7 +3637,9 @@
     "mintage": "1.300.000",
     "group_id": "ar-2centavos-1883",
     "group_label": "2 Centavos 1883",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": "AR38",
@@ -9398,7 +9404,9 @@
     "description": "",
     "publishedAt": "2026-08-28T15:59:17.255874+00:00",
     "group_id": "ar-2centavos-1885",
-    "group_label": "2 Centavos 1885"
+    "group_label": "2 Centavos 1885",
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": "AR15",
@@ -9420,7 +9428,9 @@
     "description": "",
     "publishedAt": "2026-08-28T15:59:17.255874+00:00",
     "group_id": "ar-2centavos-1889",
-    "group_label": "2 Centavos 1889"
+    "group_label": "2 Centavos 1889",
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": 1227,
@@ -20011,7 +20021,9 @@
     "description": "",
     "publishedAt": "2026-11-11T23:05:25.212186+00:00",
     "group_id": "ar-2centavos-1894",
-    "group_label": "2 Centavos 1894"
+    "group_label": "2 Centavos 1894",
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": 1809,
@@ -26208,7 +26220,9 @@
     "diametro": "30",
     "description": "",
     "publishedAt": "2026-12-20T22:46:45.489386+00:00",
-    "cantidad": 1
+    "cantidad": 0,
+    "status": "sold",
+    "soldAt": "2026-12-29T13:09:01.419156+00:00"
   },
   {
     "id": "C49",
