@@ -70,6 +70,7 @@ async function cliente(browser, base, opts = {}) {
       if (modo === 'ok') return route.fulfill({ headers: cors, json: { success: 'true' } });
       if (modo === 'rechazo') return route.fulfill({ headers: cors, json: { success: 'false', message: 'no' } });
       if (modo === 'html') return route.fulfill({ status: 503, headers: cors, contentType: 'text/html', body: '<html>Just a moment</html>' });
+      if (modo === 'error500') return route.fulfill({ status: 500, headers: cors, json: { message: 'Server Error' } });
       return route.abort();
     }
     if (u.hostname === 'dolarapi.com') {
@@ -355,7 +356,7 @@ prueba('la cotización cambia mientras se envía: el mail lleva el total que se 
 });
 
 // El mail del pedido no sale
-for (const modo of ['corte', 'html', 'rechazo']) {
+for (const modo of ['corte', 'html', 'rechazo', 'error500']) {
   prueba(`falla el envío del pedido (${modo}): se termina por WhatsApp`, async m => {
     m.mail = modo;
     await aPago(m, ['T1', 'T2'], 'domicilio');
@@ -392,11 +393,13 @@ prueba('el envío tarda mucho: se manda por WhatsApp sin esperar', async m => {
   await abrir(m); await m.p.click('#cartLastOrderBtn');
   assert.match(await texto(m, '.confirmed-title'), /Recibimos/i);
 }, { pantalla: CELU });
-prueba('una falla pasajera del envío se reintenta sola', async m => {
-  m.mail = n => (n === 1 ? 'corte' : 'ok');
-  await aPago(m, ['T1'], 'acumular'); await m.p.click('#confirmAndPayBtn'); await confirmado(m);
-  assert.strictEqual(m.mails[0]['Pedido N°'], m.mails[1]['Pedido N°']);
-});
+for (const falla of ['corte', 'error500']) {
+  prueba(`una falla pasajera del envío (${falla}) se reintenta sola`, async m => {
+    m.mail = n => (n === 1 ? falla : 'ok');
+    await aPago(m, ['T1'], 'acumular'); await m.p.click('#confirmAndPayBtn'); await confirmado(m);
+    assert.strictEqual(m.mails[0]['Pedido N°'], m.mails[1]['Pedido N°']);
+  });
+}
 prueba('reintentar a mano manda el mismo número de pedido', async m => {
   m.mail = 'corte';
   await aPago(m, ['T1'], 'acumular'); await m.p.click('#confirmAndPayBtn');
