@@ -185,7 +185,7 @@ function isBook(coin) {
 }
 
 // Tope en pesos: por debajo de $10.000 los precios son fijos, así que no se mueve.
-const ECONOMICA_HASTA = 8500;
+const ECONOMICA_HASTA = 7500;
 
 function isEconomica(coin) {
   return (
@@ -226,7 +226,7 @@ const COLLECTIONS = [
   { key: 'argentina',     href: 'catalogo.html?origen=argentina', label: 'Argentinas', desc: 'República, Patria, Confederación y Buenos Aires.', match: isArgentinaCoin },
   { key: 'internacional', href: 'catalogo.html?origen=mundo',     label: 'Mundiales',  desc: 'Monedas de todo el mundo.', match: (c) => !isArgentinaCoin(c) && !isMedalOrToken(c) && !isBlister(c) && !isBook(c) && !isInsumo(c) },
   { key: 'plata',         href: 'catalogo.html?ver=inversion',    label: 'Inversión',  desc: 'Oro y plata de ley .900 o superior.', match: (c) => isInvestment(c) || isGoldCoin(c) },
-  { key: 'economicas',    href: 'catalogo.html?origen=mundo&hasta=8500&en=ars', label: 'Económicas', desc: 'Monedas del mundo hasta $8.500.', match: isEconomica },
+  { key: 'economicas',    href: 'catalogo.html?origen=mundo&hasta=7500&en=ars', label: 'Económicas', desc: 'Monedas del mundo hasta $7.500.', match: isEconomica },
   { key: 'varios',        href: 'catalogo.html?ver=varios',       label: 'Varios',     desc: 'Medallas, fichas, blísteres, lotes y libros.', match: (c) => isMedalOrToken(c) || isBook(c) || isBlister(c) },
   { key: 'insumos',       href: 'catalogo.html?ver=insumos',      label: 'Insumos',    desc: 'Carpetas, folios y accesorios para tu colección.', match: isInsumo },
 ];

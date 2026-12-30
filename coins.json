@@ -472,7 +472,7 @@
     "metal": "Aluminio",
     "year": "N/A",
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/65A.jpeg",
       "images/65B.jpeg"
@@ -528,7 +528,7 @@
     "metal": "Bimetálica",
     "year": 2014,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/R29A.jpeg",
       "images/R29B.jpeg"
@@ -566,7 +566,7 @@
     "metal": "Bronce",
     "year": 1895,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR37A.jpeg",
       "images/AR37B.jpeg"
@@ -777,7 +777,7 @@
     "metal": "Acero inoxidable",
     "year": 2008,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/I3A.jpeg",
       "images/I3B.jpeg"
@@ -903,7 +903,7 @@
     "metal": "Bronce",
     "year": 1927,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P7A.jpeg",
       "images/P7B.jpeg"
@@ -924,7 +924,7 @@
     "metal": "Cuproníquel",
     "year": 1903,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/164A.jpeg",
       "images/164B.jpeg"
@@ -982,7 +982,7 @@
     "metal": "Bimetálica",
     "year": 1998,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/175A.jpeg",
       "images/175B.jpeg"
@@ -1089,7 +1089,7 @@
     "metal": "Acero inoxidable",
     "year": 1994,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/186A.jpeg",
       "images/186B.jpeg"
@@ -1128,7 +1128,7 @@
     "metal": "Bronce",
     "year": 1900,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/R28A.jpeg",
       "images/R28B.jpeg"
@@ -1167,7 +1167,7 @@
     "metal": "Zinc",
     "year": 1942,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/B7A.jpeg",
       "images/B7B.jpeg"
@@ -1188,7 +1188,7 @@
     "metal": "Cuproníquel",
     "year": 1902,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/E2A.jpeg",
       "images/E2B.jpeg"
@@ -1312,7 +1312,7 @@
     "metal": "Monometálica",
     "year": 1995,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR51A.jpeg",
       "images/AR51B.jpeg"
@@ -1351,7 +1351,7 @@
     "metal": "Zinc",
     "year": 1943,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/227A.jpeg",
       "images/227B.jpeg"
@@ -1372,7 +1372,7 @@
     "metal": "Bronce",
     "year": 1982,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/232A.jpeg",
       "images/232B.jpeg"
@@ -1395,7 +1395,7 @@
     "metal": "Bronce",
     "year": 1861,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/242A.jpeg",
       "images/242B.jpeg"
@@ -1459,7 +1459,7 @@
     "metal": "Acero chapado en cobre",
     "year": 1976,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/252A.jpeg",
       "images/252B.jpeg"
@@ -1501,7 +1501,7 @@
     "metal": "Cuproníquel",
     "year": 1936,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR39A.jpeg",
       "images/AR39B.jpeg"
@@ -1586,7 +1586,7 @@
     "metal": "Cuproníquel",
     "year": 1884,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/263A.jpeg",
       "images/263B.jpeg"
@@ -1713,7 +1713,7 @@
     "metal": "Cuproníquel",
     "year": 1972,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/A29A.jpeg",
       "images/A29B.jpeg"
@@ -1735,7 +1735,7 @@
     "metal": "Cuproníquel",
     "year": 1980,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/281A.jpeg",
       "images/281B.jpeg"
@@ -1774,7 +1774,7 @@
     "metal": "Bimetálica",
     "year": 2016,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/A7A.jpeg",
       "images/A7B.jpeg"
@@ -2075,7 +2075,7 @@
     "metal": "Bronce",
     "year": 1878,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/P14A.jpeg",
       "images/P14B.jpeg"
@@ -2093,7 +2093,7 @@
     "metal": "Cuproníquel",
     "year": 1929,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/P42A.jpeg",
       "images/P42B.jpeg"
@@ -2240,7 +2240,7 @@
     "metal": "Bronce",
     "year": 1928,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "reference": "KM# 152",
     "mintage": "10 millones",
     "images": [
@@ -3732,7 +3732,7 @@
     "metal": "Bronce",
     "year": 1927,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/P12A.jpeg",
       "images/P12B.jpeg"
@@ -3748,7 +3748,7 @@
     "metal": "Bronce",
     "year": 1928,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/527A.jpeg",
       "images/527B.jpeg"
@@ -3766,7 +3766,7 @@
     "metal": "Bronce",
     "year": 1929,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/P13A.jpeg",
       "images/P13B.jpeg"
@@ -3799,7 +3799,7 @@
     "metal": "Cuproníquel",
     "year": 1925,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E11A.jpeg",
       "images/E11B.jpeg"
@@ -3926,7 +3926,7 @@
     "metal": "Bronce",
     "year": 1884,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/550A.jpeg",
       "images/550B.jpeg"
@@ -4021,7 +4021,7 @@
     "metal": "Cuproníquel",
     "year": 1938,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/558A.jpeg",
       "images/558B.jpeg"
@@ -4060,7 +4060,7 @@
     "metal": "Cuproníquel",
     "year": 1946,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/560A.jpeg",
       "images/560B.jpeg"
@@ -4164,7 +4164,7 @@
     "metal": "Cuproníquel",
     "year": 1927,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/E9A.jpeg",
       "images/E9B.jpeg"
@@ -4218,7 +4218,7 @@
     "country": "Israel",
     "year": 1955,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/576A.jpeg",
       "images/576B.jpeg"
@@ -4288,7 +4288,7 @@
     "country": "Egipto",
     "year": 1935,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/E6A.jpeg",
       "images/E6B.jpeg"
@@ -4321,7 +4321,7 @@
     "country": "Países Bajos",
     "year": 1884,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/588A.jpeg",
       "images/588B.jpeg"
@@ -4447,7 +4447,7 @@
     "country": "Suecia",
     "year": 1943,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/600A.jpeg",
       "images/600B.jpeg"
@@ -4463,7 +4463,7 @@
     "country": "Suecia",
     "year": 1944,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/601A.jpeg",
       "images/601B.jpeg"
@@ -4505,7 +4505,7 @@
     "metal": "Bronce",
     "year": 1929,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/N4A.jpeg",
       "images/N4B.jpeg"
@@ -4899,7 +4899,7 @@
     "country": "Perú",
     "year": 1934,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/P47A.jpeg",
       "images/P47B.jpeg"
@@ -4932,7 +4932,7 @@
     "country": "Perú",
     "year": 1971,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P32A.jpeg",
       "images/P32B.jpeg"
@@ -5361,7 +5361,7 @@
     "grade_short": "EX+",
     "mintage": "2 millones",
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/692A.jpeg",
       "images/692B.jpeg"
@@ -5394,7 +5394,7 @@
     "metal": "Bronce de aluminio",
     "year": 1944,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/695A.jpeg",
       "images/695B.jpeg"
@@ -5887,7 +5887,7 @@
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/735A.jpeg",
       "images/735B.jpeg"
@@ -5903,7 +5903,7 @@
     "metal": "Cuproníquel",
     "year": 1903,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/736A.jpeg",
       "images/736B.jpeg"
@@ -5938,7 +5938,7 @@
     "metal": "Cuproníquel",
     "year": 1904,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/738A.jpeg",
       "images/738B.jpeg"
@@ -5956,7 +5956,7 @@
     "metal": "Cuproníquel",
     "year": 1905,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/739A.jpeg",
       "images/739B.jpeg"
@@ -5972,7 +5972,7 @@
     "metal": "Cuproníquel",
     "year": 1907,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/740A.jpeg",
       "images/740B.jpeg"
@@ -5990,7 +5990,7 @@
     "metal": "Cuproníquel",
     "year": 1907,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/741A.jpeg",
       "images/741B.jpeg"
@@ -6041,7 +6041,7 @@
     "metal": "Cuproníquel",
     "year": 1912,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/744A.jpeg",
       "images/744B.jpeg"
@@ -6223,7 +6223,7 @@
     "metal": "Cuproníquel",
     "year": 1896,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/758A.jpeg",
       "images/758B.jpeg"
@@ -6258,7 +6258,7 @@
     "metal": "Cuproníquel",
     "year": 1931,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/760A.jpeg",
       "images/760B.jpeg"
@@ -6362,7 +6362,7 @@
     "metal": "Cuproníquel",
     "year": 1912,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/766A.jpeg",
       "images/766B.jpeg"
@@ -6467,7 +6467,7 @@
     "metal": "Cuproníquel",
     "year": 1905,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/772A.jpeg",
       "images/772B.jpeg"
@@ -6501,7 +6501,7 @@
     "metal": "Cuproníquel",
     "year": 1898,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/774A.jpeg",
       "images/774B.jpeg"
@@ -6517,7 +6517,7 @@
     "metal": "Cuproníquel",
     "year": 1896,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/775A.jpeg",
       "images/775B.jpeg"
@@ -6595,7 +6595,7 @@
     "country": "Canadá",
     "year": 2011,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/C6A.jpeg",
       "images/C6B.jpeg"
@@ -6613,7 +6613,7 @@
     "country": "Canadá",
     "year": 2011,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/C7A.jpeg",
       "images/C7B.jpeg"
@@ -6728,7 +6728,7 @@
     "metal": "Acero niquelado",
     "year": 1976,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/802A.jpeg",
       "images/802B.jpeg"
@@ -6802,7 +6802,7 @@
     "metal": "Plata .500",
     "year": 1924,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/C10A.jpeg",
       "images/C10B.jpeg"
@@ -6911,7 +6911,7 @@
     "metal": "Níquel",
     "year": 1994,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR66A.jpeg",
       "images/AR66B.jpeg"
@@ -6926,7 +6926,7 @@
     "metal": "Bronce de aluminio",
     "year": 1910,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/ME1A.jpeg",
       "images/ME1B.jpeg"
@@ -6943,7 +6943,7 @@
     "metal": "Acero inoxidable",
     "year": 1989,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/829A.jpeg",
       "images/829B.jpeg"
@@ -6995,7 +6995,7 @@
     "metal": "Cuproníquel",
     "year": 1931,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR53A.jpeg",
       "images/AR53B.jpeg"
@@ -7069,7 +7069,7 @@
     "country": "Indias Orientales Neerlandesas",
     "year": 1857,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/839A.jpeg",
       "images/839B.jpeg"
@@ -7473,7 +7473,7 @@
     "metal": "Bronce de aluminio",
     "year": 1991,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/D2A.jpeg",
       "images/D2B.jpeg"
@@ -7562,7 +7562,7 @@
     "metal": "Bronce",
     "year": 1950,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/884A.jpeg",
       "images/884B.jpeg"
@@ -7636,7 +7636,7 @@
     "metal": "Hierro",
     "year": 1942,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/889A.jpeg",
       "images/889B.jpeg"
@@ -7720,7 +7720,7 @@
     "metal": "Cuproníquel",
     "year": 1919,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/I8A.jpeg",
       "images/I8B.jpeg"
@@ -7757,7 +7757,7 @@
     "metal": "Bronce",
     "year": 1866,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/I10A.jpeg",
       "images/I10B.jpeg"
@@ -7790,7 +7790,7 @@
     "metal": "Bronce",
     "year": 1938,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/I1A.jpeg",
       "images/I1B.jpeg"
@@ -8052,7 +8052,7 @@
     "metal": "Cuproníquel",
     "year": 1935,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C23A.jpeg",
       "images/C23B.jpeg"
@@ -8305,7 +8305,7 @@
     "metal": "Acero niquelado",
     "year": 2011,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/B13A.jpeg",
       "images/B13B.jpeg"
@@ -8610,7 +8610,7 @@
     "metal": "Bronce",
     "year": 1938,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1011A.jpeg",
       "images/1011B.jpeg"
@@ -8646,7 +8646,7 @@
     "metal": "Bronce",
     "year": 1951,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/R14A.jpeg",
       "images/R14B.jpeg"
@@ -8683,7 +8683,7 @@
     "metal": "Bronce",
     "year": 1924,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/A6A.jpeg",
       "images/A6B.jpeg"
@@ -8702,7 +8702,7 @@
     "metal": "Bronce",
     "year": 1923,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1025A.jpeg",
       "images/1025B.jpeg"
@@ -9280,7 +9280,7 @@
     "metal": "Acero chapado en latón",
     "year": 2023,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1140A.jpeg"
     ],
@@ -9375,7 +9375,7 @@
     "metal": "Cuproníquel",
     "year": 1994,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1151A.jpeg",
       "images/1151B.jpeg"
@@ -10052,7 +10052,7 @@
     "metal": "Bronce",
     "year": 1885,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR24A.jpeg",
       "images/AR24B.jpeg"
@@ -10102,7 +10102,7 @@
     "metal": "Bimetálica",
     "year": 2018,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1227A.jpeg",
       "images/1227B.jpeg"
@@ -10124,7 +10124,7 @@
     "metal": "Acero niquelado",
     "year": 2020,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1231A.jpeg",
       "images/1231B.jpeg"
@@ -10146,7 +10146,7 @@
     "metal": "Latón",
     "year": 2023,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/C18A.jpeg",
       "images/C18B.jpeg"
@@ -10188,7 +10188,7 @@
     "metal": "Cuproníquel bañado en níquel",
     "year": 1992,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/F4A.jpeg",
       "images/F4B.jpeg"
@@ -10210,7 +10210,7 @@
     "metal": "Bimetálica",
     "year": 2025,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C15A.jpeg",
       "images/C15B.jpeg"
@@ -10278,7 +10278,7 @@
     "metal": "Bimetálica",
     "year": 2026,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1243A.jpeg",
       "images/1243B.jpeg"
@@ -10302,7 +10302,7 @@
     "metal": "Níquel",
     "year": 1970,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1245A.jpeg",
       "images/1245B.jpeg"
@@ -10325,7 +10325,7 @@
     "metal": "Níquel",
     "year": 1971,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C9A.jpeg",
       "images/C9B.jpeg"
@@ -10346,7 +10346,7 @@
     "metal": "Acero niquelado",
     "year": 2008,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1249A.jpeg",
       "images/1249B.jpeg"
@@ -10388,7 +10388,7 @@
     "metal": "Níquel",
     "year": 1995,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/F7A.jpeg",
       "images/F7B.jpeg"
@@ -10409,7 +10409,7 @@
     "metal": "Níquel",
     "year": 1993,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/F5A.jpeg",
       "images/F5B.jpeg"
@@ -10585,7 +10585,7 @@
     "metal": "Níquel",
     "year": 1992,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1262A.jpeg",
       "images/1262B.jpeg"
@@ -10608,7 +10608,7 @@
     "metal": "Bronce de aluminio",
     "year": 1955,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1263A.jpeg",
       "images/1263B.jpeg"
@@ -10632,7 +10632,7 @@
     "metal": "Latón",
     "year": 2019,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1264A.jpeg",
       "images/1264B.jpeg"
@@ -10763,7 +10763,7 @@
     "metal": "Latón de níquel",
     "year": 2025,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1274A.jpeg",
       "images/1274B.jpeg"
@@ -10802,7 +10802,7 @@
     "metal": "Níquel",
     "year": 1973,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C8A.jpeg",
       "images/C8B.jpeg"
@@ -10860,7 +10860,7 @@
     "metal": "Latón de níquel",
     "year": 2021,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/B11A.jpeg",
       "images/B11B.jpeg"
@@ -11083,7 +11083,7 @@
     "metal": "Bronce de aluminio",
     "year": 1987,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/F9A.jpeg",
       "images/F9B.jpeg"
@@ -11199,7 +11199,7 @@
     "metal": "Acmonital",
     "year": 1978,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1303A.jpeg",
       "images/1303B.jpeg"
@@ -11224,7 +11224,7 @@
     "metal": "Acero inoxidable",
     "year": 1985,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1304A.jpeg",
       "images/1304B.jpeg"
@@ -11316,7 +11316,7 @@
     "metal": "Bronce",
     "year": 1946,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/M11A.jpeg",
       "images/M11B.jpeg"
@@ -11337,7 +11337,7 @@
     "metal": "Bronce",
     "year": 1946,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1309A.jpeg",
       "images/1309B.jpeg"
@@ -11382,7 +11382,7 @@
     "metal": "Plata .835",
     "year": 1954,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1311A.jpeg",
       "images/1311B.jpeg"
@@ -11449,7 +11449,7 @@
     "metal": "Aluminio",
     "year": 1975,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR73A.jpeg",
       "images/AR73B.jpeg"
@@ -11582,7 +11582,7 @@
     "metal": "Bronce",
     "year": 1945,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/M2A.jpeg",
       "images/M2B.jpeg"
@@ -12056,7 +12056,7 @@
     "metal": "Plata .900",
     "year": 1947,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1364A.jpeg",
       "images/1364B.jpeg"
@@ -12124,7 +12124,7 @@
     "metal": "Latón de níquel",
     "year": 2004,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1370A.jpeg",
       "images/1370B.jpeg"
@@ -12146,7 +12146,7 @@
     "metal": "Latón de níquel",
     "year": 1994,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1371A.jpeg",
       "images/1371B.jpeg"
@@ -12583,7 +12583,7 @@
     "metal": "Cuproníquel",
     "year": 1916,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1407A.jpeg",
       "images/1407B.jpeg"
@@ -12603,7 +12603,7 @@
     "metal": "Bronce",
     "year": 1889,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/AR18A.jpeg",
       "images/AR18B.jpeg"
@@ -13065,7 +13065,7 @@
     "metal": "Bimetálica",
     "year": 2018,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/K1A.jpeg",
       "images/K1B.jpeg"
@@ -13086,7 +13086,7 @@
     "metal": "Bimetálica",
     "year": 2018,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1438A.jpeg",
       "images/1438B.jpeg"
@@ -13109,7 +13109,7 @@
     "metal": "Bimetálica",
     "year": 2018,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1439A.jpeg",
       "images/1439B.jpeg"
@@ -13507,7 +13507,7 @@
     "metal": "Cuproníquel",
     "year": 1941,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1455A.jpeg",
       "images/1455B.jpeg"
@@ -13530,7 +13530,7 @@
     "metal": "Cuproníquel",
     "year": 1940,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P4A.jpeg",
       "images/P4B.jpeg"
@@ -13553,7 +13553,7 @@
     "metal": "Cuproníquel",
     "year": 1941,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1457A.jpeg",
       "images/1457B.jpeg"
@@ -13574,7 +13574,7 @@
     "metal": "Zinc",
     "year": 1957,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P15A.jpeg",
       "images/P15B.jpeg"
@@ -13595,7 +13595,7 @@
     "metal": "Bimetálica",
     "year": 2011,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1459A.jpeg",
       "images/1459B.jpeg"
@@ -13617,7 +13617,7 @@
     "metal": "Níquel",
     "year": 1969,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1460A.jpeg",
       "images/1460B.jpeg"
@@ -13640,7 +13640,7 @@
     "metal": "Bimetálica",
     "year": 2004,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1461A.jpeg",
       "images/1461B.jpeg"
@@ -13705,7 +13705,7 @@
     "metal": "Cuproníquel",
     "year": 1950,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1464A.jpeg",
       "images/1464B.jpeg"
@@ -13749,7 +13749,7 @@
     "metal": "Bimetálica",
     "year": 1997,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/E8A.jpeg",
       "images/E8B.jpeg"
@@ -13771,7 +13771,7 @@
     "metal": "Cuproníquel",
     "year": 1895,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1467A.jpeg",
       "images/1467B.jpeg"
@@ -13839,7 +13839,7 @@
     "metal": "Aluminio",
     "year": 1991,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1470A.jpeg",
       "images/1470B.jpeg"
@@ -13861,7 +13861,7 @@
     "metal": "Cuproníquel",
     "year": 1982,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1471A.jpeg",
       "images/1471B.jpeg"
@@ -13951,7 +13951,7 @@
     "metal": "Acero chapado en latón",
     "year": 1994,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1475A.jpeg",
       "images/1475B.jpeg"
@@ -13973,7 +13973,7 @@
     "metal": "Aluminio",
     "year": 1941,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1476A.jpeg",
       "images/1476B.jpeg"
@@ -14086,7 +14086,7 @@
     "metal": "Bronce",
     "year": 1884,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR74A.jpeg",
       "images/AR74B.jpeg"
@@ -14230,7 +14230,7 @@
     "metal": "Cuproníquel",
     "year": 1967,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1487A.jpeg",
       "images/1487B.jpeg"
@@ -14330,7 +14330,7 @@
     "metal": "Cuproníquel",
     "year": 1961,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/M8A.jpeg",
       "images/M8B.jpeg"
@@ -14373,7 +14373,7 @@
     "metal": "Latón",
     "year": 2002,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1494A.jpeg",
       "images/1494B.jpeg"
@@ -14395,7 +14395,7 @@
     "metal": "Porcelana",
     "year": 1945,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1495A.jpeg",
       "images/1495B.jpeg"
@@ -14437,7 +14437,7 @@
     "metal": "Cuproníquel",
     "year": 1972,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1497A.jpeg",
       "images/1497B.jpeg"
@@ -14460,7 +14460,7 @@
     "metal": "Bronce",
     "year": 1971,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1498A.jpeg",
       "images/1498B.jpeg"
@@ -14483,7 +14483,7 @@
     "metal": "Bimetálica",
     "year": 1989,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1499A.jpeg",
       "images/1499B.jpeg"
@@ -14616,7 +14616,7 @@
     "metal": "Níquel",
     "year": 1928,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C1A.jpeg",
       "images/C1B.jpeg"
@@ -14636,7 +14636,7 @@
     "metal": "Cuproníquel",
     "year": 1961,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1506A.jpeg",
       "images/1506B.jpeg"
@@ -14677,7 +14677,7 @@
     "metal": "Cuproníquel",
     "year": 1968,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1508A.jpeg",
       "images/1508B.jpeg"
@@ -14758,7 +14758,7 @@
     "metal": "Cuproníquel",
     "year": 1992,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1512A.jpeg",
       "images/1512B.jpeg"
@@ -14843,7 +14843,7 @@
     "metal": "Cuproníquel",
     "year": 1986,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1516A.jpeg",
       "images/1516B.jpeg"
@@ -14885,7 +14885,7 @@
     "metal": "Latón de níquel",
     "year": 1995,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1518A.jpeg",
       "images/1518B.jpeg"
@@ -14906,7 +14906,7 @@
     "metal": "Aluminio",
     "year": 1999,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/A5A.jpeg",
       "images/A5B.jpeg"
@@ -14928,7 +14928,7 @@
     "metal": "Latón de níquel",
     "year": 2003,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1520A.jpeg",
       "images/1520B.jpeg"
@@ -15114,7 +15114,7 @@
     "metal": "Cobre",
     "year": 1860,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1528A.jpeg",
       "images/1528B.jpeg"
@@ -15182,7 +15182,7 @@
     "metal": "Bimetálica",
     "year": 2023,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1531A.jpeg",
       "images/1531B.jpeg"
@@ -15383,7 +15383,7 @@
     "metal": "Cobre",
     "year": 1894,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/I4A.jpeg",
       "images/I4B.jpeg"
@@ -15725,7 +15725,7 @@
     "metal": "Bronce",
     "year": 1884,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1555A.jpeg",
       "images/1555B.jpeg"
@@ -16289,7 +16289,7 @@
     "metal": "Plata .900",
     "year": 1947,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E20A.jpeg",
       "images/E20B.jpeg"
@@ -16310,7 +16310,7 @@
     "metal": "Bronce",
     "year": 1966,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/N5A.jpeg",
       "images/N5B.jpeg"
@@ -16508,7 +16508,7 @@
     "metal": "Plata .350",
     "year": 1945,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E30A.jpeg",
       "images/E30B.jpeg"
@@ -16553,7 +16553,7 @@
     "metal": "Plata .900",
     "year": 1958,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E18A.jpeg",
       "images/E18B.jpeg"
@@ -16573,7 +16573,7 @@
     "metal": "Plata .900",
     "year": 1942,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E68A.jpeg",
       "images/E68B.jpeg"
@@ -16593,7 +16593,7 @@
     "metal": "Plata .900",
     "year": 1962,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1594A.jpeg",
       "images/1594B.jpeg"
@@ -16615,7 +16615,7 @@
     "metal": "Plata .900",
     "year": 1954,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E23A.jpeg",
       "images/E23B.jpeg"
@@ -16635,7 +16635,7 @@
     "metal": "Plata .900",
     "year": 1960,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1596A.jpeg",
       "images/1596B.jpeg"
@@ -16657,7 +16657,7 @@
     "metal": "Plata .900",
     "year": 1957,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E16A.jpeg",
       "images/E16B.jpeg"
@@ -16727,7 +16727,7 @@
     "metal": "Níquel",
     "year": 1975,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1600A.jpeg",
       "images/1600B.jpeg"
@@ -16842,7 +16842,7 @@
     "metal": "Latón",
     "year": 1998,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1605A.jpeg",
       "images/1605B.jpeg"
@@ -16862,7 +16862,7 @@
     "metal": "Cuproníquel",
     "year": 1982,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1606A.jpeg",
       "images/1606B.jpeg"
@@ -16950,7 +16950,7 @@
     "metal": "Bronce",
     "year": 1991,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1610A.jpeg",
       "images/1610B.jpeg"
@@ -16997,7 +16997,7 @@
     "metal": "Cuproníquel",
     "year": 1981,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1612A.jpeg",
       "images/1612B.jpeg"
@@ -17042,7 +17042,7 @@
     "metal": "Acero inoxidable",
     "year": 1977,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1614A.jpeg",
       "images/1614B.jpeg"
@@ -17065,7 +17065,7 @@
     "metal": "Latón",
     "year": 1996,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1615A.jpeg",
       "images/1615B.jpeg"
@@ -17109,7 +17109,7 @@
     "metal": "Cobre",
     "year": 1994,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1617A.jpeg",
       "images/1617B.jpeg"
@@ -17378,7 +17378,7 @@
     "metal": "Bronce",
     "year": 1893,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1630A.jpeg",
       "images/1630B.jpeg"
@@ -17424,7 +17424,7 @@
     "metal": "Cobre",
     "year": 1790,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1632A.jpeg",
       "images/1632B.jpeg"
@@ -17468,7 +17468,7 @@
     "metal": "Níquel",
     "year": 2020,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1634A.jpeg",
       "images/1634B.jpeg"
@@ -17492,7 +17492,7 @@
     "metal": "Bimetálica",
     "year": 1986,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1635A.jpeg",
       "images/1635B.jpeg"
@@ -17606,7 +17606,7 @@
     "metal": "Níquel",
     "year": 1994,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1640A.jpeg",
       "images/1640B.jpeg"
@@ -17931,7 +17931,7 @@
     "metal": "Plata .800",
     "year": 1961,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1654A.jpeg",
       "images/1654B.jpeg"
@@ -17954,7 +17954,7 @@
     "metal": "Plata .800",
     "year": 1966,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/C5A.jpeg",
       "images/C5B.jpeg"
@@ -18023,7 +18023,7 @@
     "metal": "Plata .450",
     "year": 1916,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1658A.jpeg",
       "images/1658B.jpeg"
@@ -18046,7 +18046,7 @@
     "metal": "Plata .500",
     "year": 1907,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1659A.jpeg",
       "images/1659B.jpeg"
@@ -18069,7 +18069,7 @@
     "metal": "Plata .835",
     "year": 1918,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1660A.jpeg",
       "images/1660B.jpeg"
@@ -18091,7 +18091,7 @@
     "metal": "Plata .835",
     "year": 1908,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1661A.jpeg",
       "images/1661B.jpeg"
@@ -18136,7 +18136,7 @@
     "metal": "Bimetálica",
     "year": 1996,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1663A.jpeg",
       "images/1663B.jpeg"
@@ -18180,7 +18180,7 @@
     "metal": "Bronce",
     "year": 1945,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1665A.jpeg",
       "images/1665B.jpeg"
@@ -18204,7 +18204,7 @@
     "metal": "Bronce",
     "year": 1952,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1666A.jpeg",
       "images/1666B.jpeg"
@@ -18227,7 +18227,7 @@
     "metal": "Bronce",
     "year": 1957,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1667A.jpeg",
       "images/1667B.jpeg"
@@ -18250,7 +18250,7 @@
     "metal": "Bronce",
     "year": 1955,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1668A.jpeg",
       "images/1668B.jpeg"
@@ -18274,7 +18274,7 @@
     "metal": "Bronce",
     "year": 1971,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/C20A.jpeg",
       "images/C20B.jpeg"
@@ -18295,7 +18295,7 @@
     "metal": "Bronce",
     "year": 1963,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1670A.jpeg",
       "images/1670B.jpeg"
@@ -18317,7 +18317,7 @@
     "metal": "Zinc",
     "year": 1942,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1671A.jpeg",
       "images/1671B.jpeg"
@@ -18339,7 +18339,7 @@
     "metal": "Cuproníquel",
     "year": 1973,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1672A.jpeg",
       "images/1672B.jpeg"
@@ -18361,7 +18361,7 @@
     "metal": "Aluminio",
     "year": 1973,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1673A.jpeg",
       "images/1673B.jpeg"
@@ -18385,7 +18385,7 @@
     "metal": "Cuproníquel",
     "year": 1973,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1674A.jpeg",
       "images/1674B.jpeg"
@@ -18428,7 +18428,7 @@
     "metal": "Bronce",
     "year": 1966,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1676A.jpeg",
       "images/1676B.jpeg"
@@ -18471,7 +18471,7 @@
     "metal": "Cuproníquel",
     "year": 1985,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1678A.jpeg",
       "images/1678B.jpeg"
@@ -18609,7 +18609,7 @@
     "metal": "Cuproníquel",
     "year": 1955,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1684A.jpeg",
       "images/1684B.jpeg"
@@ -18631,7 +18631,7 @@
     "metal": "Cuproníquel",
     "year": 1952,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/L2A.jpeg",
       "images/L2B.jpeg"
@@ -18655,7 +18655,7 @@
     "metal": "Níquel",
     "year": 1922,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1686A.jpeg",
       "images/1686B.jpeg"
@@ -18680,7 +18680,7 @@
     "metal": "Níquel",
     "year": 1922,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1687A.jpeg",
       "images/1687B.jpeg"
@@ -18728,7 +18728,7 @@
     "metal": "Cobre",
     "year": 1915,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/R10A.jpeg",
       "images/R10B.jpeg"
@@ -18933,7 +18933,7 @@
     "metal": "Cuproníquel",
     "year": 1987,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/M5A.jpeg",
       "images/M5B.jpeg"
@@ -18975,7 +18975,7 @@
     "metal": "Cuproníquel",
     "year": 1977,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/C14A.jpeg",
       "images/C14B.jpeg"
@@ -18996,7 +18996,7 @@
     "metal": "Bimetálica",
     "year": 2000,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/J1A.jpeg",
       "images/J1B.jpeg"
@@ -19040,7 +19040,7 @@
     "metal": "Cuproníquel",
     "year": 1972,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1703A.jpeg",
       "images/1703B.jpeg"
@@ -19063,7 +19063,7 @@
     "metal": "Bimetálica",
     "year": 1995,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/B5A.jpeg",
       "images/B5B.jpeg"
@@ -19083,7 +19083,7 @@
     "metal": "Cuproníquel",
     "year": 1964,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1705A.jpeg",
       "images/1705B.jpeg"
@@ -19192,7 +19192,7 @@
     "metal": "Aluminio",
     "year": 2002,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1710A.jpeg",
       "images/1710B.jpeg"
@@ -19237,7 +19237,7 @@
     "metal": "Plata .500",
     "year": 1940,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1712A.jpeg",
       "images/1712B.jpeg"
@@ -19328,7 +19328,7 @@
     "metal": "Plata .500",
     "year": 1931,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1716A.jpeg",
       "images/1716B.jpeg"
@@ -19395,7 +19395,7 @@
     "metal": "Cuproníquel",
     "year": 1908,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1719A.jpeg",
       "images/1719B.jpeg"
@@ -19418,7 +19418,7 @@
     "metal": "Bimetálica",
     "year": 1996,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/E60A.jpeg",
       "images/E60B.jpeg"
@@ -19459,7 +19459,7 @@
     "metal": "Bimetálica",
     "year": 1998,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1722A.jpeg",
       "images/1722B.jpeg"
@@ -19483,7 +19483,7 @@
     "metal": "Bimetálica (centro de níquel-latón en anillo de cuproníquel)",
     "year": 2010,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/G4A.jpeg",
       "images/G4B.jpeg"
@@ -19617,7 +19617,7 @@
     "metal": "Cuproníquel",
     "year": 1929,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/B15A.jpeg",
       "images/B15B.jpeg"
@@ -19773,7 +19773,7 @@
     "metal": "Bimetálica (centro de níquel-latón en anillo de cuproníquel)",
     "year": 2002,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1736A.jpeg",
       "images/1736B.jpeg"
@@ -19795,7 +19795,7 @@
     "metal": "Cuproníquel",
     "year": 1925,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1737A.jpeg",
       "images/1737B.jpeg"
@@ -19907,7 +19907,7 @@
     "metal": "Bimetálica",
     "year": 2015,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1742A.jpeg",
       "images/1742B.jpeg"
@@ -19977,7 +19977,7 @@
     "metal": "Acmonital (austenitic)",
     "year": 1940,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1745A.jpeg",
       "images/1745B.jpeg"
@@ -20000,7 +20000,7 @@
     "metal": "Níquel",
     "year": 1925,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/I13A.jpeg",
       "images/I13B.jpeg"
@@ -20021,7 +20021,7 @@
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/A1A.jpeg",
       "images/A1B.jpeg"
@@ -20042,7 +20042,7 @@
     "metal": "Cuproníquel",
     "year": 1913,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/A23A.jpeg",
       "images/A23B.jpeg"
@@ -20157,7 +20157,7 @@
     "metal": "Cuproníquel",
     "year": 1902,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/A30A.jpeg",
       "images/A30B.jpeg"
@@ -20273,7 +20273,7 @@
     "metal": "Cuproníquel",
     "year": 1912,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1758A.jpeg",
       "images/1758B.jpeg"
@@ -20360,7 +20360,7 @@
     "metal": "Cuproníquel",
     "year": 1996,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1762A.jpeg",
       "images/1762B.jpeg"
@@ -20380,7 +20380,7 @@
     "metal": "Cuproníquel",
     "year": 1875,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/A15A.jpeg",
       "images/A15B.jpeg"
@@ -20487,7 +20487,7 @@
     "metal": "Níquel",
     "year": 1894,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/H3A.jpeg",
       "images/H3B.jpeg"
@@ -20507,7 +20507,7 @@
     "metal": "Bronce",
     "year": 1906,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/P45A.jpeg",
       "images/P45B.jpeg"
@@ -20635,7 +20635,7 @@
     "metal": "Bimetálica (centro de cuproníquel en anillo de níquel-latón)",
     "year": 2002,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1775A.jpeg",
       "images/1775B.jpeg"
@@ -21107,7 +21107,7 @@
     "metal": "Plata .500",
     "year": 1930,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/R25A.jpeg",
       "images/R25B.jpeg"
@@ -21128,7 +21128,7 @@
     "metal": "Plata .500",
     "year": 1945,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1798A.jpeg",
       "images/1798B.jpeg"
@@ -21173,7 +21173,7 @@
     "metal": "Plata .835",
     "year": 1962,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1800A.jpeg",
       "images/1800B.jpeg"
@@ -21194,7 +21194,7 @@
     "metal": "Plata .925",
     "year": 1919,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1801A.jpeg",
       "images/1801B.jpeg"
@@ -21217,7 +21217,7 @@
     "metal": "Acero niquelado",
     "year": 1996,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1802A.jpeg",
       "images/1802B.jpeg"
@@ -21237,7 +21237,7 @@
     "metal": "Bimetálica",
     "year": 2010,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/K2A.jpeg",
       "images/K2B.jpeg"
@@ -21257,7 +21257,7 @@
     "metal": "Cobre",
     "year": 1854,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1804A.jpeg",
       "images/1804B.jpeg"
@@ -21279,7 +21279,7 @@
     "metal": "Acmonital",
     "year": 1984,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1805A.jpeg",
       "images/1805B.jpeg"
@@ -21346,7 +21346,7 @@
     "metal": "Bronce",
     "year": 1894,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR57A.jpeg",
       "images/AR57B.jpeg"
@@ -21394,7 +21394,7 @@
     "metal": "Cuproníquel",
     "year": 1980,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1810A.jpeg",
       "images/1810B.jpeg"
@@ -21470,7 +21470,7 @@
     "metal": "Cuproníquel",
     "year": 1899,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/AR61A.jpeg",
       "images/AR61B.jpeg"
@@ -21700,7 +21700,7 @@
     "metal": "Aluminio",
     "year": 1951,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1824A.jpeg",
       "images/1824B.jpeg"
@@ -21746,7 +21746,7 @@
     "metal": "Bimetálica",
     "year": 2022,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1826A.jpeg",
       "images/1826B.jpeg"
@@ -21906,7 +21906,7 @@
     "metal": "Cuproníquel",
     "year": 2013,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1833A.jpeg",
       "images/1833B.jpeg"
@@ -21928,7 +21928,7 @@
     "metal": "Acero niquelado",
     "year": 1996,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1834A.jpeg",
       "images/1834B.jpeg"
@@ -22038,7 +22038,7 @@
     "metal": "Níquel",
     "year": 2008,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1839A.jpeg",
       "images/1839B.jpeg"
@@ -22456,7 +22456,7 @@
     "metal": "Plata .500",
     "year": 1950,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/A24A.jpeg",
       "images/A24B.jpeg"
@@ -22477,7 +22477,7 @@
     "metal": "Plata .500",
     "year": 1960,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/A25A.jpeg",
       "images/A25B.jpeg"
@@ -22741,7 +22741,7 @@
     "metal": "Bronce",
     "year": 1938,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/1869A.jpeg",
       "images/1869B.jpeg"
@@ -22922,7 +22922,7 @@
     "metal": "Latón",
     "year": 2020,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/C26A.jpeg",
       "images/C26B.jpeg"
@@ -22945,7 +22945,7 @@
     "metal": "Latón",
     "year": 2022,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/C29A.jpeg",
       "images/C29B.jpeg"
@@ -22968,7 +22968,7 @@
     "metal": "Bronce",
     "year": 1957,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/M13A.jpeg",
       "images/M13B.jpeg"
@@ -23056,7 +23056,7 @@
     "metal": "Bimetálica",
     "year": 2014,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/M7A.jpeg",
       "images/M7B.jpeg"
@@ -23076,7 +23076,7 @@
     "metal": "Cuproníquel",
     "year": 1948,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1884A.jpeg",
       "images/1884B.jpeg"
@@ -23296,7 +23296,7 @@
     "metal": "Acero inoxidable",
     "year": 1988,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1894A.jpeg",
       "images/1894B.jpeg"
@@ -23318,7 +23318,7 @@
     "metal": "Cuproníquel",
     "year": 2012,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1895A.jpeg",
       "images/1895B.jpeg"
@@ -23704,7 +23704,7 @@
     "metal": "Bronce",
     "year": 1955,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/C31A.jpeg",
       "images/C31B.jpeg"
@@ -23840,7 +23840,7 @@
     "metal": "Bronce",
     "year": 2014,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/1919A.jpeg",
       "images/1919B.jpeg"
@@ -23909,7 +23909,7 @@
     "metal": "Bronce",
     "year": 1905,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P46A.jpeg",
       "images/P46B.jpeg"
@@ -23929,7 +23929,7 @@
     "metal": "Bronce",
     "year": 1993,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR48A.jpeg",
       "images/AR48B.jpeg"
@@ -23951,7 +23951,7 @@
     "metal": "Bronce",
     "year": 1993,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR47A.jpeg",
       "images/AR47B.jpeg"
@@ -24042,7 +24042,7 @@
     "metal": "Bronce",
     "year": 1884,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/P39A.jpeg",
       "images/P39B.jpeg"
@@ -24062,7 +24062,7 @@
     "metal": "Bronce",
     "year": 1978,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/J2A.jpeg",
       "images/J2B.jpeg"
@@ -24247,7 +24247,7 @@
     "metal": "Latón",
     "year": 1962,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/1937A.jpeg",
       "images/1937B.jpeg"
@@ -24508,7 +24508,7 @@
     "metal": "Cuproníquel",
     "year": 2014,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/1949A.jpeg",
       "images/1949B.jpeg"
@@ -24554,7 +24554,7 @@
     "metal": "Cuproníquel",
     "year": 1997,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/M14A.jpeg",
       "images/M14B.jpeg"
@@ -24575,7 +24575,7 @@
     "metal": "Estaño",
     "year": 1788,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/P28A.jpeg",
       "images/P28B.jpeg"
@@ -24643,7 +24643,7 @@
     "metal": "Bimetálica",
     "year": 2021,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/C30A.jpeg",
       "images/C30B.jpeg"
@@ -25079,7 +25079,7 @@
     "metal": "Cuproníquel",
     "year": 1925,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/Y1A.jpeg",
       "images/Y1B.jpeg"
@@ -25445,7 +25445,7 @@
     "metal": "Plata .900",
     "year": 1962,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E62A.jpeg",
       "images/E62B.jpeg"
@@ -25489,7 +25489,7 @@
     "metal": "Bronce",
     "year": 1863,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/E63A.jpeg",
       "images/E63B.jpeg"
@@ -25600,7 +25600,7 @@
     "metal": "Bronce",
     "year": 1938,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/Y2A.jpeg",
       "images/Y2B.jpeg"
@@ -25733,7 +25733,7 @@
     "metal": "Zinc chapado en cobre",
     "year": 2009,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E65A.jpeg",
       "images/E65B.jpeg"
@@ -25827,7 +25827,7 @@
     "metal": "Latón",
     "year": 2026,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/C38A.jpeg",
       "images/C38B.jpeg"
@@ -25851,7 +25851,7 @@
     "metal": "Latón",
     "year": 2020,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/E70A.jpeg",
       "images/E70B.jpeg"
@@ -25874,7 +25874,7 @@
     "metal": "Latón",
     "year": 2019,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/E71A.jpeg",
       "images/E71B.jpeg"
@@ -25923,7 +25923,7 @@
     "metal": "Bronce",
     "year": 1919,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/P8A.jpeg",
       "images/P8B.jpeg"
@@ -26225,7 +26225,7 @@
     "metal": "Aluminio",
     "year": 1991,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/Y4A.jpeg",
       "images/Y4B.jpeg"
@@ -26248,7 +26248,7 @@
     "metal": "Plata .720",
     "year": 1942,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/U10A.jpeg",
       "images/U10B.jpeg"
@@ -26316,7 +26316,7 @@
     "metal": "Cuproníquel",
     "year": 1967,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/G10A.jpeg",
       "images/G10B.jpeg"
@@ -26336,7 +26336,7 @@
     "metal": "Aluminio",
     "year": 1943,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/M20A.jpeg",
       "images/M20B.jpeg"
@@ -26380,7 +26380,7 @@
     "metal": "Plata .925",
     "year": 1919,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/R3A.jpeg",
       "images/R3B.jpeg"
@@ -26924,7 +26924,7 @@
     "metal": "Cuproníquel",
     "year": 1898,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR85A.jpeg",
       "images/AR85B.jpeg"
@@ -26949,7 +26949,7 @@
     "metal": "Cuproníquel",
     "year": 1897,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR86A.jpeg",
       "images/AR86B.jpeg"
@@ -27017,7 +27017,7 @@
     "metal": "Cuproníquel",
     "year": 1905,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR89A.jpeg",
       "images/AR89B.jpeg"
@@ -27038,7 +27038,7 @@
     "metal": "Cuproníquel",
     "year": 1896,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/AR90A.jpeg",
       "images/AR90B.jpeg"
@@ -27185,7 +27185,7 @@
     "metal": "Cuproníquel",
     "year": 1912,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/AR96A.jpeg",
       "images/AR96B.jpeg"
@@ -27409,7 +27409,7 @@
     "metal": "Níquel",
     "year": 1957,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/H10A.jpeg",
       "images/H10B.jpeg"
@@ -27431,7 +27431,7 @@
     "metal": "Aluminio",
     "year": 1951,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/M21A.jpeg",
       "images/M21B.jpeg"
@@ -27649,7 +27649,7 @@
     "metal": "Acero niquelado",
     "year": 2014,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/T3A.jpeg",
       "images/T3B.jpeg"
@@ -27673,7 +27673,7 @@
     "metal": "Bimetálica",
     "year": 2012,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/L5A.jpeg",
       "images/L5B.jpeg"
@@ -27697,7 +27697,7 @@
     "metal": "Níquel",
     "year": 1942,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/I19A.jpeg",
       "images/I19B.jpeg"
@@ -27718,7 +27718,7 @@
     "metal": "Aluminio",
     "year": 1981,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/M22A.jpeg",
       "images/M22B.jpeg"
@@ -27964,7 +27964,7 @@
     "metal": "Bronce",
     "year": 1885,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/AR102A.jpeg",
       "images/AR102B.jpeg"
@@ -28011,7 +28011,7 @@
     "metal": "Bimetálica",
     "year": 2026,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/C49A.jpeg",
       "images/C49B.jpeg"
@@ -28162,7 +28162,7 @@
     "metal": "Níquel",
     "year": 1995,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/S10A.jpeg",
       "images/S10B.jpeg"
@@ -28498,7 +28498,7 @@
     "metal": "Plata .900",
     "year": 1964,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E78A.jpeg",
       "images/E78B.jpeg"
@@ -28520,7 +28520,7 @@
     "metal": "Plata .900",
     "year": 1947,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E79A.jpeg",
       "images/E79B.jpeg"
@@ -28544,7 +28544,7 @@
     "metal": "Plata .900",
     "year": 1964,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E80A.jpeg",
       "images/E80B.jpeg"
@@ -28566,7 +28566,7 @@
     "metal": "Plata .900",
     "year": 1953,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E81A.jpeg",
       "images/E81B.jpeg"
@@ -28586,7 +28586,7 @@
     "metal": "Plata .900",
     "year": 1951,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E82A.jpeg",
       "images/E82B.jpeg"
@@ -28606,7 +28606,7 @@
     "metal": "Plata .900",
     "year": 1961,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E83A.jpeg",
       "images/E83B.jpeg"
@@ -28626,7 +28626,7 @@
     "metal": "Plata .900",
     "year": 1959,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E84A.jpeg",
       "images/E84B.jpeg"
@@ -28646,7 +28646,7 @@
     "metal": "Plata .900",
     "year": 1946,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E85A.jpeg",
       "images/E85B.jpeg"
@@ -28666,7 +28666,7 @@
     "metal": "Plata .900",
     "year": 1958,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E86A.jpeg",
       "images/E86B.jpeg"
@@ -28686,7 +28686,7 @@
     "metal": "Plata .900",
     "year": 1963,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E87A.jpeg",
       "images/E87B.jpeg"
@@ -28708,7 +28708,7 @@
     "metal": "Plata .900",
     "year": 1952,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E88A.jpeg",
       "images/E88B.jpeg"
@@ -28728,7 +28728,7 @@
     "metal": "Plata .900",
     "year": 1963,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E89A.jpeg",
       "images/E89B.jpeg"
@@ -28750,7 +28750,7 @@
     "metal": "Plata .900",
     "year": 1948,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E90A.jpeg",
       "images/E90B.jpeg"
@@ -28770,7 +28770,7 @@
     "metal": "Plata .900",
     "year": 1947,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/E91A.jpeg",
       "images/E91B.jpeg"
@@ -29509,7 +29509,7 @@
     "metal": "Latón",
     "year": 2019,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/C51A.jpeg",
       "images/C51B.jpeg"
@@ -29701,7 +29701,7 @@
     "metal": "Bronce",
     "year": 1930,
     "price": "4 USD",
-    "price_ars": 7000,
+    "price_ars": 6000,
     "images": [
       "images/N8A.jpeg",
       "images/N8B.jpeg"
@@ -29722,7 +29722,7 @@
     "metal": "Aluminio",
     "year": 1943,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/M25A.jpeg",
       "images/M25B.jpeg"
@@ -29804,7 +29804,7 @@
     "metal": "Zinc",
     "year": 1941,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/A37A.jpeg",
       "images/A37B.jpeg"
@@ -29886,7 +29886,7 @@
     "metal": "Bimetálica",
     "year": 2015,
     "price": "4.5 USD",
-    "price_ars": 7500,
+    "price_ars": 6500,
     "images": [
       "images/R37A.jpeg",
       "images/R37B.jpeg"
@@ -30086,7 +30086,7 @@
     "metal": "Cuproníquel",
     "year": 1950,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/M26A.jpeg",
       "images/M26B.jpeg"
@@ -30191,7 +30191,7 @@
     "metal": "Aluminio",
     "year": 1943,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/F16A.jpeg",
       "images/F16B.jpeg"
@@ -30440,7 +30440,7 @@
     "metal": "Cuproníquel",
     "year": 1979,
     "price": "5 USD",
-    "price_ars": 8500,
+    "price_ars": 7500,
     "images": [
       "images/D19A.jpeg",
       "images/D19B.jpeg"
@@ -30484,7 +30484,7 @@
     "metal": "Cuproníquel",
     "year": 1982,
     "price": "5.5 USD",
-    "price_ars": 9500,
+    "price_ars": 8500,
     "images": [
       "images/G15A.jpeg",
       "images/G15B.jpeg"

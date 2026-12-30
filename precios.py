@@ -30,8 +30,10 @@ import sys
 DOLAR_REF = 1700
 FIJO_HASTA = 10000            # por debajo no es sensible al dólar
 ESCALONES = ((20000, 500), (50000, 1000), (100000, 5000), (None, 10000))
-# Conversión inicial dictada por Ciru; el resto va a 1700 con el mismo redondeo.
-CONVERSION_INICIAL = {1: 1500, 1.5: 2000, 2: 2500, 2.5: 3000, 3: 4000, 3.5: 5000}
+# Tabla dictada por Ciru (30/12/2026): lo que vale en pesos cada precio pensado en dólares, sin
+# importar la cotización. De 6 USD en adelante (y lo que no está acá) va por dólar y redondeo.
+CONVERSION_USD = {1: 1500, 1.5: 2000, 2: 2500, 2.5: 3000, 3: 4000, 3.5: 5000,
+                  4: 6000, 4.5: 6500, 5: 7500, 5.5: 8500}
 
 
 def _num(v):
@@ -109,8 +111,8 @@ def precio_usd(coin, blue=None):
 
 
 def desde_usd(usd, blue=None):
-    """Pesos que corresponden a un precio pensado en dólares."""
-    return redondear_ars(float(usd) * (_num(blue) or DOLAR_REF))
+    """Pesos que corresponden a un precio pensado en dólares: la tabla, o el dólar con redondeo."""
+    return CONVERSION_USD.get(float(usd)) or redondear_ars(float(usd) * (_num(blue) or DOLAR_REF))
 
 
 def campos(ars, blue=None, usd=None):
@@ -183,7 +185,7 @@ def formato_ars(n):
 
 
 def conversion_inicial(usd):
-    return CONVERSION_INICIAL.get(usd) or desde_usd(usd)
+    return desde_usd(usd)
 
 
 def migrar(coins):

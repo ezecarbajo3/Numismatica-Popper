@@ -160,14 +160,15 @@ function formatPriceUSD(amount) {
   return `${String(amount).replace('.', ',')} USD`;
 }
 
-// Conversión inicial de los precios viejos en USD, para una moneda a la que le falte price_ars.
-const CONVERSION_INICIAL = { 1: 1500, 1.5: 2000, 2: 2500, 2.5: 3000, 3: 4000, 3.5: 5000 };
+// Tabla dictada por Ciru: pesos de cada precio pensado en USD (para una moneda sin price_ars).
+const CONVERSION_USD = { 1: 1500, 1.5: 2000, 2: 2500, 2.5: 3000, 3: 4000, 3.5: 5000,
+  4: 6000, 4.5: 6500, 5: 7500, 5.5: 8500 };
 
 function pesosBase(coin) {
   const usd = parsePriceUSD(coin && coin.price);
   if (!Number.isFinite(usd) || usd <= 0) return NaN;
   const ars = Number(coin.price_ars);
-  return ars > 0 ? ars : CONVERSION_INICIAL[usd] || roundPriceARS(usd * DOLAR_REF);
+  return ars > 0 ? ars : CONVERSION_USD[usd] || roundPriceARS(usd * DOLAR_REF);
 }
 
 function precioFijo(coin) {
