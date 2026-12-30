@@ -55,6 +55,13 @@ Los links viejos (?cat=argentina, ?cat=plata, ?precio=5-20, ?tipo=…) se siguen
 entendiendo: CAT_LEGACY y TIPO_LEGACY los traducen. Un país nuevo que no esté en
 CONTINENTS (categorias.js) aparece bajo "Otros": conviene sumarlo a su lista.
 
+## Pruebas del carrito
+- `tests/carrito.test.js`  — hace compras completas en un navegador (todas las
+                             entregas, pagos, descuentos, celular y compu, fallas
+                             de red). No manda mails. Lo corre solo GitHub Actions
+                             (carrito.yml) cuando cambia el código o coins.json.
+                             Si se toca cart.js, correrlo ANTES de publicar.
+
 ## Scripts de mantenimiento
 - `armar.py`               — cabecera, pie y versión de assets en cada página.
 - `generate_coin_pages.py` — regenera moneda/<id>.html, sitemap.xml y robots.txt.

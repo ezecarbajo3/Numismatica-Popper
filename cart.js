@@ -17,6 +17,7 @@
   const STORAGE_KEY = 'popper_cart_items_v1';
   const LAST_ORDER_KEY = 'popper_last_order_v1';
   const RATE_CACHE_KEY = 'popper_blue_rate_v1';
+  const DRAFT_KEY = 'popper_checkout_draft_v1';
   const DOLAR_API_URL = 'https://dolarapi.com/v1/dolares/blue';
   const DOLAR_FALLBACK_VENTA = 1495;
   const SHIPPING_PARQUE_ARS = 1000;
@@ -28,7 +29,11 @@
   const FORMSUBMIT_NATIVE_ENDPOINT = 'https://formsubmit.co/numismaticapopper@gmail.com';
   const DISCOUNTS_URL = 'discounts.json';
   const MAX_QTY = 99;
-  const ORDER_TIMEOUT_MS = 15000;
+  // FormSubmit a veces tarda más de un minuto pero el mail sale igual (medido el
+  // 30/12/2026: 74 s). No se corta antes: a los ORDER_SLOW_MS se ofrece WhatsApp.
+  const ORDER_TIMEOUT_MS = 90000;
+  const ORDER_SLOW_MS = 10000;
+  const ORDER_RETRY_MS = 800;
   const LAST_ORDER_TTL_MS = 48 * 60 * 60 * 1000;
 
   const BANK = {
@@ -106,6 +111,33 @@
     try { localStorage.removeItem(key); } catch (_) {}
   }
 
+  // ─── Borrador de los datos de entrega ──────────────────────────────────────
+  // Se guarda en sessionStorage (muere con la pestaña): si la página se recarga o
+  // el cliente toca "atrás" a mitad de la compra, no tiene que escribir todo otra vez.
+  const DRAFT_FIELDS = ['fullName', 'phone', 'dni', 'email', 'deliveryType', 'city', 'postalCode',
+    'branchOrAddress', 'pickupPerson', 'deliveryNotes'];
+
+  function saveDraft() {
+    try {
+      const draft = {};
+      DRAFT_FIELDS.forEach(k => { draft[k] = orderData[k]; });
+      sessionStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+    } catch (_) {}
+  }
+
+  function loadDraft() {
+    try {
+      const draft = JSON.parse(sessionStorage.getItem(DRAFT_KEY) || 'null');
+      if (!draft) return;
+      DRAFT_FIELDS.forEach(k => { if (typeof draft[k] === 'string') orderData[k] = draft[k]; });
+      if (!['parque', 'sucursal', 'domicilio', 'acumular'].includes(orderData.deliveryType)) orderData.deliveryType = '';
+    } catch (_) {}
+  }
+
+  function clearDraft() {
+    try { sessionStorage.removeItem(DRAFT_KEY); } catch (_) {}
+  }
+
   // ─── Carga y persistencia ──────────────────────────────────────────────────
   function normalizeStoredItem(it) {
     if (!it || it.id == null || !Number.isFinite(it.priceUSD) || it.priceUSD <= 0) return null;
@@ -141,7 +173,7 @@
 
   function loadLastOrder() {
     const saved = lsGetJSON(LAST_ORDER_KEY);
-    if (saved && saved.orderId && saved.date && (Date.now() - new Date(saved.date).getTime()) < LAST_ORDER_TTL_MS) {
+    if (saved && saved.orderId && saved.data && Array.isArray(saved.items) && saved.date && (Date.now() - new Date(saved.date).getTime()) < LAST_ORDER_TTL_MS) {
       lastPurchasedOrder = saved;
     } else {
       lastPurchasedOrder = null;
@@ -171,6 +203,11 @@
         const sane = Number.isFinite(venta) && venta >= 100 && venta <= 100000;
         const plausible = !refRate || Math.abs(venta / refRate - 1) <= 0.3;
         if (sane && plausible) {
+          if (isSubmitting) {
+            // Pedido saliendo: el total tiene que ser el que el cliente vio.
+            lsSetJSON(RATE_CACHE_KEY, { rate: venta, at: Date.now() });
+            return;
+          }
           const oldRate = blueRate;
           blueRate = venta;
           rateSource = 'live';
@@ -208,7 +245,7 @@
 
   function isAvailable(coin) {
     if (!coin) return false;
-    if (coin.status === 'sold' || coin.hidden) return false;
+    if (coin.status === 'sold' || coin.hidden || coin.subasta) return false;
     if (typeof coin.cantidad === 'number' && coin.cantidad <= 0) return false;
     return hasFixedPrice(coin);
   }
@@ -296,6 +333,10 @@
     if (!coin) return false;
     if (coin.status === 'sold' || coin.hidden || (typeof coin.cantidad === 'number' && coin.cantidad <= 0)) {
       showToast('Esta pieza ya no está disponible.');
+      return false;
+    }
+    if (coin.subasta) {
+      showToast('Esta pieza está en subasta: por ahora no se puede comprar desde la página.');
       return false;
     }
     if (has(coin.id)) return false;
@@ -620,7 +661,9 @@
     const year = String(item.year || '').trim();
     let facial = String(item.title || '').trim();
     if (year && facial.includes(year)) {
-      facial = facial.replace(new RegExp('\\b' + year + '\\b', 'g'), '').trim();
+      // Escapado: un año como "ND (1914)" rompía la expresión y el carrito no abría.
+      const yearRe = year.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      facial = facial.replace(new RegExp('(^|[^\\w])' + yearRe + '(?!\\w)', 'g'), '$1').trim();
       facial = facial.replace(/\s+/g, ' ').replace(/^[, -]+|[, -]+$/g, '');
     }
     return facial || String(item.title || '').trim();
@@ -830,6 +873,12 @@
     const drawer = document.getElementById('cartDrawer');
     const vv = window.visualViewport;
     if (!drawer || !vv || !drawer.classList.contains('is-open')) return;
+    // Zoom con los dedos: el viewport visual se achica, pero no hay teclado.
+    if (vv.scale > 1.05) {
+      drawer.style.removeProperty('--vvh');
+      drawer.style.removeProperty('--vvtop');
+      return;
+    }
     drawer.style.setProperty('--vvh', vv.height + 'px');
     drawer.style.setProperty('--vvtop', vv.offsetTop + 'px');
   }
@@ -950,7 +999,9 @@
     const ae = document.activeElement;
     const typing = ae && drawer.contains(ae) && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName) && ae.type !== 'radio';
     if (!force && currentStep === 'checkout' && typing) return;
+    const inDiscount = typing && ae.id === 'inputDiscount';
     renderDrawerContent();
+    if (inDiscount) refocus('#inputDiscount');
   }
 
   function refocus(selector) {
@@ -1037,9 +1088,17 @@
         ? 'Esta pieza no entra en el total: te confirmamos si hay stock. El resto lo podés comprar ya.'
         : 'Estas piezas no entran en el total: te confirmamos si hay stock. El resto lo podés comprar ya.');
 
+    // Los datos para pagar el último pedido quedan a mano aunque ya haya otra pieza.
+    const lo = lastPurchasedOrder;
+    const lastOrderHtml = lo ? `
+      <div class="cart-last-order">
+        <span class="cart-last-order__label">Tu último pedido · ${escapeHTML(lo.orderId)}</span>
+        <button type="button" class="cart-btn cart-btn--secondary" id="cartLastOrderBtn">Ver instrucciones de pago</button>
+      </div>
+    ` : '';
+
     let itemsHtml = '';
     if (count === 0) {
-      const lo = lastPurchasedOrder;
       itemsHtml = `
         <div class="cart-empty-state">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" class="cart-empty-icon" aria-hidden="true">
@@ -1051,12 +1110,7 @@
           <p class="cart-empty-subtitle">Sumá piezas con el ícono del carrito de cada moneda. Quedan guardadas aunque cierres la página.</p>
           <a class="cart-btn cart-btn--primary cart-empty-cta" href="catalogo.html">Ver el catálogo</a>
         </div>
-        ${lo ? `
-          <div class="cart-last-order">
-            <span class="cart-last-order__label">Tu último pedido · ${escapeHTML(lo.orderId)}</span>
-            <button type="button" class="cart-btn cart-btn--secondary" id="cartLastOrderBtn">Ver instrucciones de pago</button>
-          </div>
-        ` : ''}
+        ${lastOrderHtml}
       `;
     } else {
       itemsHtml = `
@@ -1072,6 +1126,7 @@
               <span class="cart-stock-notice__text">${escapeHTML(consultMessage)}</span>
             </div>
         ` : ''}
+        ${lastOrderHtml}
       `;
     }
 
@@ -1298,7 +1353,7 @@
               </div>
               <div class="form-group" style="flex: 0.8;">
                 <label for="inputCp">Código postal *</label>
-                <input type="text" id="inputCp" class="form-input" maxlength="8" autocomplete="postal-code" inputmode="numeric" placeholder="Ej: 7600" value="${escapeHTML(orderData.postalCode)}" required />
+                <input type="text" id="inputCp" class="form-input" maxlength="12" autocomplete="postal-code" inputmode="numeric" placeholder="Ej: 7600" value="${escapeHTML(orderData.postalCode)}" required />
               </div>
             </div>
 
@@ -1350,12 +1405,12 @@
             <div class="form-row">
               <div class="form-group" style="flex: 1;">
                 <label for="inputWhatsApp">WhatsApp o teléfono *</label>
-                <input type="tel" id="inputWhatsApp" class="form-input" maxlength="24" autocomplete="tel" inputmode="tel" placeholder="Ej: 11 2345 6789" value="${escapeHTML(orderData.phone)}" required />
+                <input type="tel" id="inputWhatsApp" class="form-input" maxlength="32" autocomplete="tel" inputmode="tel" placeholder="Ej: 11 2345 6789" value="${escapeHTML(orderData.phone)}" required />
               </div>
               ${inquiryOnly ? '' : `
               <div class="form-group" style="flex: 1;">
                 <label for="inputDni">DNI ${needsShippingData ? '*' : '(opcional)'}</label>
-                <input type="text" id="inputDni" class="form-input" maxlength="10" autocomplete="off" inputmode="numeric" placeholder="Ej: 38123456" value="${escapeHTML(orderData.dni)}" ${needsShippingData ? 'required' : ''} />
+                <input type="text" id="inputDni" class="form-input" maxlength="16" autocomplete="off" inputmode="numeric" placeholder="Ej: 38123456" value="${escapeHTML(orderData.dni)}" ${needsShippingData ? 'required' : ''} />
               </div>`}
             </div>
 
@@ -1411,6 +1466,7 @@
     inputs.forEach((input, idx) => {
       input.setAttribute('enterkeyhint', idx === inputs.length - 1 ? 'go' : 'next');
       input.addEventListener('input', () => {
+        saveCurrentForm(drawer);
         if (input.hasAttribute('aria-invalid')) {
           input.removeAttribute('aria-invalid');
           input.removeAttribute('aria-describedby');
@@ -1466,10 +1522,11 @@
       return { msg: 'Ingresá tu nombre y apellido.', field: '#inputFullName' };
     }
     const phoneDigits = d.phone.replace(/\D/g, '');
-    if (!/^[+\d\s()\-.]+$/.test(d.phone) || phoneDigits.length < 8 || phoneDigits.length > 15) {
-      return { msg: 'Ingresá un teléfono válido (solo números, mín. 8 dígitos).', field: '#inputWhatsApp' };
+    if (phoneDigits.length < 8 || phoneDigits.length > 15) {
+      return { msg: 'Ingresá tu teléfono con el código de área. Ej: 11 2345 6789.', field: '#inputWhatsApp' };
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) {
+    // Igual de estricto que FormSubmit: un mail que él rechaza deja el pedido sin salir.
+    if (!/^[a-z0-9_%+'-]+(\.[a-z0-9_%+'-]+)*@([a-z0-9-]+\.)+[a-z]{2,}$/.test(d.email)) {
       return { msg: 'Ingresá un correo electrónico válido para recibir la confirmación.', field: '#inputEmail' };
     }
     if (inquiryOnly) return null;
@@ -1479,9 +1536,10 @@
     }
 
     const shipping = d.deliveryType === 'sucursal' || d.deliveryType === 'domicilio';
-    if ((shipping && !d.dni) || (d.dni && !/^\d{7,8}$/.test(d.dni))) {
+    // Sin correo de por medio el DNI es opcional: uno mal escrito no frena la compra.
+    if (shipping && !/^\d{7,8}$/.test(d.dni)) {
       return {
-        msg: shipping && !d.dni
+        msg: !d.dni
           ? 'El DNI es obligatorio para la guía de despacho por correo.'
           : 'El DNI debe tener 7 u 8 números, sin puntos.',
         field: '#inputDni',
@@ -1548,6 +1606,34 @@
     }
   }
 
+  // Los campos se guardan ya limpios: la gente pega el teléfono desde WhatsApp (viene
+  // con caracteres invisibles), el DNI con guiones o el mail con un punto al final, y
+  // nada de eso tiene que frenar una compra.
+  function cleanText(raw) {
+    return String(raw || '').replace(/[\u00AD\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF]/g, '');
+  }
+
+  function cleanDni(raw) {
+    const digits = cleanText(raw).replace(/\D/g, '');
+    // CUIT/CUIL (11 números): el DNI son los 8 del medio.
+    return digits.length === 11 ? digits.slice(2, 10).replace(/^0/, '') : digits;
+  }
+
+  function cleanPostalCode(raw) {
+    const cp = cleanText(raw).replace(/[^a-z0-9]/gi, '').toUpperCase();
+    const m = cp.match(/^(?:CPA?)?([A-Z]\d{4}[A-Z]{3}|[A-Z]?(\d{4}))$/);
+    return m ? (m[2] || m[1]) : cp;
+  }
+
+  function cleanEmail(raw) {
+    let email = cleanText(raw);
+    try { email = email.normalize('NFKC'); } catch (_) {}
+    email = email.replace(/\s+/g, '').toLowerCase()
+      .replace(/^mailto:/, '').replace(/^[<("']+|[>)"'.,;:]+$/g, '');
+    const at = email.lastIndexOf('@');
+    return at < 0 ? email : email.slice(0, at) + email.slice(at).replace(/,/g, '.');
+  }
+
   function saveCurrentForm(drawer) {
     const fn = drawer.querySelector('#inputFullName');
     const ph = drawer.querySelector('#inputWhatsApp');
@@ -1559,20 +1645,16 @@
     const pp = drawer.querySelector('#inputPickupPerson');
     const notes = drawer.querySelector('#inputDeliveryNotes');
 
-    if (fn) orderData.fullName = fn.value.replace(/\s+/g, ' ').trim();
-    if (ph) orderData.phone = ph.value.trim();
-    if (dni) orderData.dni = dni.value.replace(/[.\s]/g, '');
-    if (em) {
-      let rawEmail = String(em.value || '');
-      try { rawEmail = rawEmail.normalize('NFKC'); } catch (_) {}
-      rawEmail = rawEmail.replace(/[\uFF20\uFE6B]/g, '@').replace(/\s+/g, '').trim();
-      orderData.email = rawEmail.toLowerCase();
-    }
+    if (fn) orderData.fullName = cleanText(fn.value).replace(/\s+/g, ' ').trim();
+    if (ph) orderData.phone = cleanText(ph.value).trim();
+    if (dni) orderData.dni = cleanDni(dni.value);
+    if (em) orderData.email = cleanEmail(em.value);
     if (city) orderData.city = city.value.trim();
-    if (cp) orderData.postalCode = cp.value.replace(/\s+/g, '').toUpperCase();
+    if (cp) orderData.postalCode = cleanPostalCode(cp.value);
     if (addr) orderData.branchOrAddress = addr.value.trim();
     if (pp) orderData.pickupPerson = pp.value.trim();
     if (notes) orderData.deliveryNotes = notes.value.trim();
+    saveDraft();
   }
 
   // ─── Pedido: ids, líneas y resumen ─────────────────────────────────────────
@@ -1815,7 +1897,17 @@
   }
 
   // ─── Envío por correo vía FormSubmit ───────────────────────────────────────
+  // Un corte de un segundo no tiene que costar una venta: si la conexión falla se
+  // reintenta una vez sola. El número de pedido es el mismo, así un doble se nota.
   async function dispatchOrderEmail(snap) {
+    const first = await sendOrderEmail(snap);
+    if (first !== 'retry') return first;
+    await new Promise(resolve => setTimeout(resolve, ORDER_RETRY_MS));
+    return (await sendOrderEmail(snap)) === true;
+  }
+
+  // true: salió · false: no salió · 'retry': falla pasajera, vale la pena reintentar.
+  async function sendOrderEmail(snap) {
     const hasPieces = (snap.items && snap.items.length) || (snap.consult && snap.consult.length);
     if (!snap || !hasPieces) {
       console.warn('PopperCart: no hay piezas para despachar.');
@@ -1839,10 +1931,11 @@
       const json = await res.json().catch(() => null);
       if (json && (json.success === 'true' || json.success === true)) return true;
       console.warn('PopperCart: FormSubmit no confirmó el envío', res.status, json && json.message);
-      return false;
+      return json ? false : 'retry';
     } catch (err) {
       console.warn('PopperCart: error despachando pedido vía FormSubmit', err && err.name);
-      return false;
+      // Si se agotó el tiempo ya se esperó bastante: que elija el cliente.
+      return err && err.name === 'AbortError' ? false : 'retry';
     } finally {
       clearTimeout(timeoutId);
     }
@@ -1868,26 +1961,43 @@
       lines.push('', `Envío: ${deliveryLabel(d.deliveryType)}`);
       if (d.deliveryType === 'sucursal' || d.deliveryType === 'domicilio') {
         lines.push(`${d.branchOrAddress} · ${d.city} (CP ${d.postalCode}) · DNI ${d.dni}`);
+        if (d.deliveryType === 'domicilio' && d.deliveryNotes) lines.push(`Aclaraciones: ${d.deliveryNotes}`);
       }
+      if (d.deliveryType === 'parque' && d.pickupPerson) lines.push(`Retira: ${d.pickupPerson}`);
+      if (d.discountCode && d.discountARS > 0) lines.push(`Código de descuento: ${d.discountCode}`);
       lines.push(`Pago: ${paymentLabel(d.paymentMethod)}`, `Total: ${totalTextFor(snap)}`);
     }
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
   }
 
-  function showSubmitError(drawer, snap) {
+  // `slow`: el mail todavía está saliendo; si no, ya falló.
+  function showSubmitError(drawer, snap, slow) {
     const slot = drawer.querySelector('#submitErrorSlot');
     if (!slot) return;
     slot.innerHTML = `
       <div class="checkout-error submit-error" role="alert">
-        <strong>No pudimos enviar tu pedido.</strong>
-        <span>Revisá tu conexión y reintentá: tu carrito sigue intacto. O mandanos el pedido por WhatsApp.</span>
+        <strong>${slow ? 'Está tardando más de lo normal.' : 'Terminá tu pedido por WhatsApp.'}</strong>
+        <span>${slow
+          ? 'Podés esperar un minuto acá, o mandarlo ya por WhatsApp: el mensaje sale escrito con tus piezas y tus datos.'
+          : 'No pudimos enviarlo desde la página, pero no perdiste nada: tocá el botón y el mensaje ya sale escrito con tus piezas y tus datos.'}</span>
         <a href="${escapeHTML(buildFallbackWhatsAppURL(snap))}" target="_blank" rel="noopener noreferrer" class="cart-btn cart-btn--wpp" id="fallbackWppBtn">${WPP_ICON}Enviar pedido por WhatsApp</a>
       </div>
     `;
+    // El pedido sigue por WhatsApp: al volver a la página ve los datos para pagar.
+    slot.querySelector('#fallbackWppBtn').addEventListener('click', () => {
+      setTimeout(() => {
+        if (!cartItems.length) return;
+        setSubmitting(false);
+        finishOrder(snap, buildFallbackWhatsAppURL(snap));
+        renderDrawerContent();
+      }, 300);
+    });
+    slot.scrollIntoView({ block: 'center' });
   }
 
-  // Finaliza un envío exitoso: guarda el pedido, vacía el carrito y avanza.
-  function finishOrder(snap) {
+  // Finaliza el pedido: lo guarda, vacía el carrito y avanza. `wppURL` viene solo si
+  // el mail no salió y el cliente lo manda por WhatsApp.
+  function finishOrder(snap, wppURL) {
     lastPurchasedOrder = {
       orderId: snap.orderId,
       type: snap.type,
@@ -1904,11 +2014,13 @@
         totalUSD: snap.data.totalUSD,
         totalARS: snap.data.totalARS,
       },
-      mailCopy: snap.type === 'order' ? buildProcessingNotice(snap) : null,
+      wppURL: wppURL || '',
+      mailCopy: snap.type === 'order' && !wppURL ? buildProcessingNotice(snap) : null,
     };
     lsSetJSON(LAST_ORDER_KEY, lastPurchasedOrder);
     cartItems = [];
     saveCartToStorage();
+    clearDraft();
     orderData.orderId = '';
     orderData.paymentMethod = 'pesos';
     orderData.paymentMethodTouched = false;
@@ -2197,7 +2309,24 @@
       const snap = buildSnapshot('order');
 
       // 4) Envío: solo se vacía el carrito si el mail salió.
+      const slowId = setTimeout(() => {
+        const d = document.getElementById('cartDrawer');
+        if (d && isSubmitting) showSubmitError(d, snap, true);
+      }, ORDER_SLOW_MS);
       const ok = await dispatchOrderEmail(snap);
+      clearTimeout(slowId);
+
+      // Mientras esperaba, el cliente ya lo mandó por WhatsApp: no se toca lo que
+      // esté haciendo ahora. Si el mail también llegó, se confirma y listo.
+      if (lastPurchasedOrder && lastPurchasedOrder.orderId === snap.orderId) {
+        if (ok) {
+          lastPurchasedOrder.wppURL = '';
+          lsSetJSON(LAST_ORDER_KEY, lastPurchasedOrder);
+          softRender();
+        }
+        return;
+      }
+
       setSubmitting(false);
       if (ok) {
         finishOrder(snap);
@@ -2259,9 +2388,12 @@
       <div class="cart-drawer__body">
         <div class="order-confirmed-banner">
           <span class="confirmed-check">✓</span>
-          <h3 class="confirmed-title">Recibimos tu pedido</h3>
+          <h3 class="confirmed-title">${lo.wppURL ? 'Tu pedido va por WhatsApp' : 'Recibimos tu pedido'}</h3>
           <p class="confirmed-order-id">N° ${escapeHTML(lo.orderId)}</p>
-          <p class="confirmed-desc">Tus piezas quedan reservadas. Ahora falta el pago:</p>
+          ${lo.wppURL ? `
+          <p class="confirmed-desc">Si todavía no tocaste Enviar en WhatsApp, hacelo: así nos llega y reservamos tus piezas. Después falta el pago:</p>
+          <a href="${escapeHTML(lo.wppURL)}" target="_blank" rel="noopener noreferrer" class="cart-btn cart-btn--secondary" id="reopenWppBtn">Volver a abrir el mensaje</a>
+          ` : '<p class="confirmed-desc">Tus piezas quedan reservadas. Ahora falta el pago:</p>'}
         </div>
 
         <ol class="cart-como-sigue cart-como-sigue--final" aria-label="Qué pasa ahora">
@@ -2405,7 +2537,7 @@
           }, 1800);
         } else {
           btn.textContent = 'Copiá a mano';
-          setTimeout(() => { btn.textContent = 'COPIAR'; }, 2200);
+          setTimeout(() => { btn.textContent = 'Copiar'; }, 2200);
         }
       });
     });
@@ -2481,7 +2613,7 @@
       loadLastOrder();
       softRender();
     }
-    if (e.key === RATE_CACHE_KEY) {
+    if (e.key === RATE_CACHE_KEY && !isSubmitting) {
       const cached = lsGetJSON(RATE_CACHE_KEY);
       if (cached && Number.isFinite(cached.rate) && cached.rate > 0 && cached.rate !== blueRate) {
         blueRate = cached.rate;
@@ -2509,6 +2641,7 @@
   function init() {
     loadCartFromStorage();
     loadLastOrder();
+    loadDraft();
     loadCachedRate();
     ensureElements();
     updateBadge();
