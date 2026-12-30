@@ -26,7 +26,10 @@ https://numismaticapopper.com
                      continentes y las colecciones de la portada.
 - `museo.js`       — cabecera, selector Dólares/Pesos, diapositivas, carga única
                      de coins.json y la tarjeta de moneda.
-- `cart.js`        — carrito y cierre de compra (pedido por mail vía FormSubmit).
+- `cart.js`        — carrito y cierre de compra (pedido por mail: Gmail de la tienda si
+                     GMAIL_ENDPOINT está cargado, si no FormSubmit).
+- `pedidos_gmail.gs` — el programa que corre en script.google.com con la cuenta
+                     de la tienda y manda esos mails.
 - `catalogo.js`    — filtros, buscador, orden y grilla del catálogo.
 - `detalle.js`     — ficha: galería, visor con zoom, variantes, compra.
 - `home.js`, `sala.js`, `paginas.js` — portada, Sala y páginas de ayuda.

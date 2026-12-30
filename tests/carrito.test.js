@@ -57,17 +57,23 @@ async function cliente(browser, base, opts = {}) {
   const ctx = await browser.newContext({ ...(opts.pantalla || PC), locale: 'es-AR', reducedMotion: 'reduce', serviceWorkers: 'block' });
   const m = {
     monedas: clon(opts.monedas || MONEDAS), codigos: clon(CODIGOS), cotizacion: RATE,
-    mail: 'ok', mails: [], errores: [], demoraMail: 0,
+    mail: 'ok', mails: [], por: [], gmail: null, errores: [], demoraMail: 0,
   };
   await ctx.route('**/*', async route => {
     const u = new URL(route.request().url());
-    if (u.hostname === 'formsubmit.co') {
+    if (u.pathname === '/cart.js' && (opts.gmail || process.env.GMAIL)) {
+      const js = fs.readFileSync(path.join(ROOT, 'cart.js'), 'utf8')
+        .replace(/const GMAIL_ENDPOINT = '[^']*'/, "const GMAIL_ENDPOINT = 'https://script.google.com/macros/s/x/exec'");
+      return route.fulfill({ contentType: 'text/javascript', body: js });
+    }
+    if (u.hostname === 'formsubmit.co' || u.hostname === 'script.google.com') {
+      m.por.push(u.hostname);
       const cuerpo = route.request().postDataJSON();
       m.mails.push(cuerpo);
       if (m.demoraMail) await new Promise(r => setTimeout(r, m.demoraMail));
-      const modo = typeof m.mail === 'function' ? m.mail(m.mails.length) : m.mail;
+      const modo = u.hostname === 'script.google.com' && m.gmail ? m.gmail : typeof m.mail === 'function' ? m.mail(m.mails.length) : m.mail;
       const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
-      if (modo === 'ok') return route.fulfill({ headers: cors, json: { success: 'true' } });
+      if (modo === 'ok') return route.fulfill({ headers: cors, json: { success: u.hostname === 'script.google.com' ? true : 'true' } });
       if (modo === 'rechazo') return route.fulfill({ headers: cors, json: { success: 'false', message: 'no' } });
       if (modo === 'html') return route.fulfill({ status: 503, headers: cors, contentType: 'text/html', body: '<html>Just a moment</html>' });
       if (modo === 'error500') return route.fulfill({ status: 500, headers: cors, json: { message: 'Server Error' } });
@@ -411,6 +417,41 @@ prueba('tocar varias veces "Confirmar" manda un solo pedido', async m => {
   await aPago(m, ['T1'], 'acumular'); m.demoraMail = 300;
   await m.p.evaluate(() => { const b = document.getElementById('confirmAndPayBtn'); b.click(); b.click(); b.click(); });
   await confirmado(m); assert.strictEqual(m.mails.length, 1);
+});
+
+// Gmail de la tienda (pedidos_gmail.gs), con FormSubmit de respaldo
+prueba('Gmail: el pedido sale una sola vez y por ahí', async m => {
+  await aPago(m, ['T1'], 'acumular'); await m.p.click('#confirmAndPayBtn'); await confirmado(m);
+  assert.deepStrictEqual(m.por, ['script.google.com']);
+}, { gmail: true });
+for (const modo of ['corte', 'html', 'rechazo']) {
+  prueba(`Gmail falla (${modo}): sale por FormSubmit con el mismo número`, async m => {
+    m.gmail = modo;
+    await aPago(m, ['T1'], 'acumular'); await m.p.click('#confirmAndPayBtn'); await confirmado(m);
+    assert.deepStrictEqual(m.por, ['script.google.com', 'formsubmit.co']);
+    assert.strictEqual(m.mails[0]['Pedido N°'], m.mails[1]['Pedido N°']);
+  }, { gmail: true });
+}
+prueba('pedidos_gmail.gs: manda solo a la tienda, sin duplicar y sin dejar pasar HTML', async () => {
+  const enviados = [], cache = {};
+  const g = {
+    console: { error() {} },
+    LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
+    CacheService: { getScriptCache: () => ({ get: k => cache[k] || null, put: (k, v) => { cache[k] = v; } }) },
+    MailApp: { sendEmail: c => { if (g.falla) throw new Error('cuota'); enviados.push(c); } },
+    ContentService: { MimeType: { JSON: 'j' }, createTextOutput: t => ({ setMimeType: () => JSON.parse(t) }) },
+  };
+  require('vm').runInNewContext(fs.readFileSync(path.join(ROOT, 'pedidos_gmail.gs'), 'utf8'), g);
+  const mandar = o => g.doPost({ postData: { contents: typeof o === 'string' ? o : JSON.stringify(o) } }).success;
+  const pedido = { _subject: 'Hola\r\nBcc: x@x.com', email: 'a@b.com', 'Pedido N°': 'POP-261230-AB12', Nombre: '<script>x</script>' };
+  g.falla = true; assert.strictEqual(mandar(pedido), false); g.falla = false;
+  assert.ok(mandar(pedido)); assert.ok(mandar(pedido));
+  assert.strictEqual(enviados.length, 1);
+  assert.strictEqual(enviados[0].to, 'numismaticapopper@gmail.com');
+  assert.strictEqual(enviados[0].replyTo, 'a@b.com');
+  assert.ok(!/[\r\n]/.test(enviados[0].subject) && !enviados[0].htmlBody.includes('<script'));
+  for (const malo of ['', 'x', {}, { ...pedido, 'Pedido N°': 'otro' }, { ...pedido, 'Pedido N°': 'POP-261230-AB13', _honey: 'bot' }]) assert.strictEqual(mandar(malo), false);
+  assert.strictEqual(enviados.length, 1);
 });
 
 // Navegador
