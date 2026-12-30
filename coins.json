@@ -20392,7 +20392,9 @@
     "diametro": "21",
     "description": "Escudo grande",
     "publishedAt": "2026-11-07T23:58:20.722520+00:00",
-    "commemorates": "Escudo grande"
+    "commemorates": "Escudo grande",
+    "status": "sold",
+    "soldAt": "2026-12-30T23:21:21.678036+00:00"
   },
   {
     "id": 1764,
@@ -24472,7 +24474,9 @@
     "peso": "3.11",
     "diametro": "19",
     "description": "",
-    "publishedAt": "2026-11-18T14:22:39.948590+00:00"
+    "publishedAt": "2026-11-18T14:22:39.948590+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-30T23:21:21.678036+00:00"
   },
   {
     "id": "E47",
