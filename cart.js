@@ -213,9 +213,9 @@
           rateSource = 'live';
           lsSetJSON(RATE_CACHE_KEY, { rate: venta, at: Date.now() });
           softRender();
-          if (oldRate !== venta && getCurrentCurrency() === 'ARS') {
+          if (oldRate !== venta) {
             window.dispatchEvent(new CustomEvent('popper:currency-changed', {
-              detail: { currency: 'ARS', rate: blueRate }
+              detail: { currency: getCurrentCurrency(), rate: blueRate }
             }));
           }
           return;
@@ -260,6 +260,7 @@
     if (!Array.isArray(allCoinsList) || !cartItems.length) return report;
     const coinsMap = new Map(allCoinsList.map(c => [String(c.id), c]));
     const kept = [];
+    let priceUpdated = false;
 
     for (const item of cartItems) {
       const live = coinsMap.get(String(item.id));
@@ -267,13 +268,17 @@
         report.removed.push(item);
         continue;
       }
-      const newPrice = parsePrice(live.price);
-      if (newPrice !== item.priceUSD) {
-        report.priceChanged.push({ title: live.title || item.title, from: item.priceUSD, to: newPrice });
-      }
+      // Se compara el precio cargado (no el del día): que se mueva el dólar no es
+      // un cambio de precio de la pieza.
+      const cambio = claveDePrecio(live) !== claveDePrecio(coinDe(item));
+      const antes = unitARS(item);
       item.title = live.title || item.title;
-      item.priceUSD = newPrice;
-      item.priceStr = live.price;
+      ponerPrecio(item, live);
+      if (cambio) {
+        priceUpdated = true;
+        const ahora = unitARS(item);
+        if (ahora !== antes) report.priceChanged.push({ title: item.title, from: antes, to: ahora });
+      }
       item.country = live.country || item.country;
       const mq = maxQtyFor(live);
       item.maxQty = mq;
@@ -294,13 +299,15 @@
           : `Se quitaron ${report.removed.length} piezas que ya no están disponibles.`);
       }
       report.priceChanged.forEach(c => {
-        parts.push(`Cambió el precio de ${c.title}: ${formatUSD(c.from)} → ${formatUSD(c.to)}.`);
+        parts.push(`Cambió el precio de ${c.title}: ${formatARS(c.from)} → ${formatARS(c.to)}.`);
       });
       report.qtyAdjusted.forEach(c => {
         parts.push(`Ajustamos la cantidad de ${c.title} al stock disponible (${c.to}).`);
       });
       setNotice(parts.join(' '));
       softRender(true);
+    } else if (priceUpdated) {
+      saveCartToStorage();
     }
     return report;
   }
@@ -341,7 +348,6 @@
     }
     if (has(coin.id)) return false;
 
-    const priceNum = parsePrice(coin.price);
     if (!hasFixedPrice(coin)) {
       showToast('Esta pieza no tiene precio fijado. Consultanos por WhatsApp.');
       return false;
@@ -351,13 +357,11 @@
       ? getPrimaryImage(coin)
       : (Array.isArray(coin.images) && coin.images[0]) || '';
 
-    cartItems.push({
+    cartItems.push(ponerPrecio({
       id: coin.id,
       title: coin.title || 'Moneda sin título',
       country: coin.country || '',
       year: coin.year || '',
-      priceUSD: priceNum,
-      priceStr: coin.price || `${priceNum} USD`,
       image: imageSrc,
       grade_short: coin.grade_short || '',
       grade: coin.grade || '',
@@ -365,7 +369,7 @@
       reference: coin.reference || '',
       qty: 1,
       maxQty: maxQtyFor(coin),
-    });
+    }, coin));
 
     saveCartToStorage();
     animateFlyToCart(triggerEl);
@@ -434,20 +438,26 @@
   }
 
   // ─── Cálculos ──────────────────────────────────────────────────────────────
-  function roundARS(amount) {
-    if (window.PopperCurrency && typeof window.PopperCurrency.roundARS === 'function') {
-      return window.PopperCurrency.roundARS(amount);
-    }
-    const val = Number(amount);
-    if (!Number.isFinite(val) || val <= 0) return 0;
-    if (val <= 10000) return Math.max(100, Math.round(val / 100) * 100);
-    if (val <= 50000) return Math.round(val / 500) * 500;
-    return Math.round(val / 1000) * 1000;
-  }
-
   const qtyOf = it => Math.max(1, it.qty || 1);
-  const unitARS = it => roundARS((it.priceUSD || 0) * blueRate);
-  const lineUSD = it => (it.priceUSD || 0) * qtyOf(it);
+  // La pieza del carrito guarda los campos de precio de coins.json; lo que vale
+  // hoy, en pesos y en dólares, lo dice common.js (misma cuenta que la página).
+  const coinDe = it => ({
+    price: it.priceStr || `${it.priceUSD || 0} USD`,
+    price_ars: it.priceARS,
+    price_ars_ref: it.priceARSRef,
+  });
+  const finito = n => (Number.isFinite(n) ? n : 0);
+  const unitARS = it => finito(window.PopperCurrency.ars(coinDe(it), blueRate));
+  const unitUSD = it => finito(window.PopperCurrency.usd(coinDe(it), blueRate));
+  const claveDePrecio = c => [parsePrice(c.price), Number(c.price_ars) || 0, Number(c.price_ars_ref) || 0].join('|');
+  function ponerPrecio(item, coin) {
+    item.priceUSD = parsePrice(coin.price);
+    item.priceStr = coin.price;
+    item.priceARS = coin.price_ars;
+    item.priceARSRef = coin.price_ars_ref;
+    return item;
+  }
+  const lineUSD = it => unitUSD(it) * qtyOf(it);
   const lineARS = it => unitARS(it) * qtyOf(it);
 
   function sumUSD(list) {
@@ -479,7 +489,7 @@
       const saved = localStorage.getItem('popper_currency_pref');
       if (saved === 'ARS' || saved === 'USD') return saved;
     } catch (_) {}
-    return 'USD';
+    return 'ARS';
   }
 
   function formatDualPrice(valUSD, valARS) {
@@ -552,7 +562,7 @@
   // % que le toca a una pieza: el general, o el reducido si su precio unitario supera el umbral.
   function discountPctFor(item, rule) {
     if (!rule) return 0;
-    if (rule.highPrice && (item.priceUSD || 0) > rule.highPrice.overUSD) return rule.highPrice.percent;
+    if (rule.highPrice && unitUSD(item) > rule.highPrice.overUSD) return rule.highPrice.percent;
     return rule.percent;
   }
 
@@ -672,7 +682,7 @@
   function formatCoinLineForMessage(item) {
     const country = item.country ? String(item.country).trim() : 'País no informado';
     const year = String(item.year || '').trim();
-    const monto = item.priceStr ? String(item.priceStr).trim() : `${item.priceUSD || 0} USD`;
+    const monto = formatDualPrice(unitUSD(item), unitARS(item)).primary;
     const qtyPart = qtyOf(item) > 1 ? ` x${qtyOf(item)}` : '';
     const idRef = item.id != null ? ` (ID: ${item.id})` : '';
     return `${country}, ${facialOf(item)}, ${year || 'S/A'}, ${monto}${qtyPart}${idRef}`;
@@ -1035,7 +1045,7 @@
     const thumb = (item.image && typeof thumbFor === 'function') ? thumbFor(item.image) : (item.image || '');
     const qty = qtyOf(item);
     const dual = formatDualPrice(lineUSD(item), lineARS(item));
-    const unit = formatDualPrice(item.priceUSD, unitARS(item));
+    const unit = formatDualPrice(unitUSD(item), unitARS(item));
     const idAttr = escapeHTML(item.id);
     const qtyControl = (item.maxQty || 1) > 1 ? `
       <div class="cart-qty" role="group" aria-label="Cantidad de ${escapeHTML(item.title)}">
@@ -1691,8 +1701,8 @@
     const grade = item.grade_short || item.grade || '';
     const gradePart = grade ? ` (${grade})` : '';
     const price = qty > 1
-      ? `${qty} × ${formatUSD(item.priceUSD || 0)} = ${formatUSD(lineUSD(item))} / ${formatARS(lineARS(item))}`
-      : `${formatUSD(item.priceUSD || 0)} / ${formatARS(lineARS(item))}`;
+      ? `${qty} × ${formatARS(unitARS(item))} = ${formatARS(lineARS(item))} / ${formatUSD(lineUSD(item))}`
+      : `${formatARS(lineARS(item))} / ${formatUSD(lineUSD(item))}`;
     return `${parts.join(' · ')}${gradePart} — ${price}`;
   }
 

@@ -3,8 +3,8 @@
 """Repricia las publicaciones de Mercado Libre para que el neto sea igual al precio web.
 
 Regla: la plata que queda despues de todos los cargos de ML tiene que ser igual al
-precio de venta de la pagina pasado a pesos (USD de coins.json por el dolar blue
-venta del dia).
+precio de venta de la pagina en pesos (precios.py: fijo por debajo de $10.000, con el
+dolar blue venta del dia de ahi en mas).
 
 Cargos: comision relevada de /sites/MLA/listing_prices para MLA2061 / gold_special:
 16% + un costo fijo por venta que depende del tramo de precio (10/9/2026), y
@@ -28,6 +28,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ml_api
 import ml_bulk
+import precios
 
 COINS_JSON = "/Users/ezecarbajo/popper-site/coins.json"
 DIR_SALIDA = "/Users/ezecarbajo/popper-site/salidas_ml"
@@ -114,11 +115,11 @@ def poner_precio(item_id, precio):
     return (True, None) if st == 200 else (False, f"{st}: {str(r)[:160]}")
 
 
-def repreciar(sku, usd, cotiz):
+def repreciar(sku, web_ars, cotiz=None):
     """Repricia la publicacion de UNA moneda con la misma regla que main().
 
     La usa el widget cuando se cambia el precio en la tabla Stock: el precio web
-    (usd) ya quedo escrito en coins.json y ML se lleva al que le corresponde.
+    (pesos de hoy) ya quedo escrito en coins.json y ML se lleva al que le corresponde.
     Nunca levanta: devuelve {'ok', 'motivo', 'item_id', 'anterior', 'nuevo', 'sin_cambios'}.
     """
     import ml_stock
@@ -136,7 +137,7 @@ def repreciar(sku, usd, cotiz):
     if st != 200:
         return {"ok": False, "item_id": item_id, "motivo": f"no se pudo leer {item_id} ({st})"}
     gratis = bool((it.get("shipping") or {}).get("free_shipping"))
-    nuevo = precio_para(usd * cotiz, COSTO_ENVIO_GRATIS if gratis else 0)
+    nuevo = precio_para(web_ars, COSTO_ENVIO_GRATIS if gratis else 0)
     anterior = it.get("price")
     if anterior == nuevo:
         return {"ok": True, "sin_cambios": True, "item_id": item_id,
@@ -174,7 +175,7 @@ def main():
         usd = precio_usd(coins[sku])
         if usd is None:
             saltadas.append((it["id"], sku, "precio a consultar en la pagina")); continue
-        web = usd * cotiz
+        web = precios.precio_ars(coins[sku], cotiz)
         objetivo = web * (1 + MARGEN_OBJETIVO)
         gratis = bool((it.get("shipping") or {}).get("free_shipping"))
         extra = COSTO_ENVIO_GRATIS if gratis else 0

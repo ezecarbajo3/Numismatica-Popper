@@ -101,7 +101,7 @@ function renderColecciones(coins) {
   const wrap = document.getElementById('colecciones');
   const available = coins.filter(isAvailable);
   const byPrice = (a, b) => {
-    const pa = parsePriceUSD(a.price), pb = parsePriceUSD(b.price);
+    const pa = precioARS(a), pb = precioARS(b);
     return (Number.isFinite(pb) ? pb : -1) - (Number.isFinite(pa) ? pa : -1);
   };
   // Una pieza puede estar en dos colecciones (el Patacón es Argentina e

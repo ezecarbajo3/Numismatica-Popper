@@ -40,8 +40,8 @@ function isCoinPubliclyVisible(coin) {
 
 // ─── Precios ─────────────────────────────────────────────────────────────────
 
-// Los precios vienen como texto ("95 USD", "2,5 USD"). La coma es decimal en
-// este dataset. El `g` importa: sin él, "1,200 USD" se leía como 1.2.
+// `price` es el equivalente en dólares, como texto ("95 USD", "2,5 USD"); lo que
+// se cobra sale de precioARS(). La coma es decimal en este dataset. El `g` importa: sin él, "1,200 USD" se leía como 1.2.
 function parsePriceUSD(priceStr) {
   if (!priceStr) return Infinity;
   const n = parseFloat(String(priceStr).replace(/,/g, '.').replace(/[^\d.]/g, ''));
@@ -95,11 +95,17 @@ function getReverseImage(coin) {
   return imageB || images.find(img => img !== getPrimaryImage(coin)) || '';
 }
 
-// ─── Moneda y Conversión (USD / ARS) ──────────────────────────────────────────
+// ─── Pesos y dólares ─────────────────────────────────────────────────────────
+// Manda el precio en pesos (price_ars). Por debajo de $10.000 es fijo; desde ahí
+// acompaña al blue, partiendo del dólar con el que se fijó (price_ars_ref, 1700
+// si falta), redondeado por tramos. precios.py repite esta misma regla: si se
+// toca una, se toca la otra.
 const CURRENCY_STORAGE_KEY = 'popper_currency_pref';
-const DOLAR_FALLBACK_VENTA = 1495;
+const DOLAR_REF = 1700;
+const DOLAR_FALLBACK_VENTA = DOLAR_REF;
+const PRECIO_FIJO_HASTA = 10000;
 
-let activeCurrency = 'USD';
+let activeCurrency = 'ARS';
 try {
   const saved = localStorage.getItem(CURRENCY_STORAGE_KEY);
   if (saved === 'ARS' || saved === 'USD') {
@@ -136,53 +142,76 @@ function toggleCurrency() {
   return next;
 }
 
+// Múltiplos de 500 hasta 20.000, de 1.000 hasta 50.000, de 5.000 hasta 100.000
+// y de 10.000 de ahí en más. Mínimo $500.
 function roundPriceARS(amount) {
   const val = Number(amount);
   if (!Number.isFinite(val) || val <= 0) return 0;
-  if (val <= 10000) {
-    return Math.max(100, Math.round(val / 100) * 100);
-  }
-  if (val <= 50000) {
-    return Math.round(val / 500) * 500;
-  }
-  return Math.round(val / 1000) * 1000;
+  const paso = val <= 20000 ? 500 : val <= 50000 ? 1000 : val <= 100000 ? 5000 : 10000;
+  return Math.max(500, Math.floor(val / paso + 0.5) * paso);
 }
 
 function formatPriceARS(amount) {
-  return '$' + roundPriceARS(amount).toLocaleString('es-AR');
+  return '$' + Math.round(Number(amount) || 0).toLocaleString('es-AR');
+}
+
+// "2.5 USD": el dato y la cuenta traen punto decimal; se muestra con coma.
+function formatPriceUSD(amount) {
+  return `${String(amount).replace('.', ',')} USD`;
+}
+
+// Conversión inicial de los precios viejos en USD, para una moneda a la que le falte price_ars.
+const CONVERSION_INICIAL = { 1: 1500, 1.5: 2000, 2: 2500, 2.5: 3000, 3: 4000, 3.5: 5000 };
+
+function pesosBase(coin) {
+  const usd = parsePriceUSD(coin && coin.price);
+  if (!Number.isFinite(usd) || usd <= 0) return NaN;
+  const ars = Number(coin.price_ars);
+  return ars > 0 ? ars : CONVERSION_INICIAL[usd] || roundPriceARS(usd * DOLAR_REF);
+}
+
+function precioFijo(coin) {
+  const ars = pesosBase(coin);
+  return ars > 0 && ars < PRECIO_FIJO_HASTA;
+}
+
+// Pesos de hoy. Infinity si no tiene precio ("Consultar"), como parsePriceUSD.
+function precioARS(coin, rate = getBlueRate()) {
+  const ars = pesosBase(coin);
+  if (!(ars > 0)) return Infinity;
+  if (ars < PRECIO_FIJO_HASTA) return Math.round(ars);
+  const ref = Number(coin.price_ars_ref) > 0 ? Number(coin.price_ars_ref) : DOLAR_REF;
+  const hoy = roundPriceARS(ars * rate / ref);
+  // Mientras no cambie de escalón se respeta el número exacto que se escribió.
+  return hoy === roundPriceARS(ars) ? Math.round(ars) : hoy;
+}
+
+// Equivalente en dólares: el de precio fijo sale de los pesos, a 0,5.
+function precioUSD(coin, rate = getBlueRate()) {
+  const usd = parsePriceUSD(coin && coin.price);
+  if (!Number.isFinite(usd) || usd <= 0) return Infinity;
+  if (!precioFijo(coin)) return usd;
+  return Math.max(0.5, Math.floor(pesosBase(coin) / rate * 2 + 0.5) / 2);
+}
+
+function precioEn(coin, currency = getCurrency()) {
+  return currency === 'ARS' ? precioARS(coin) : precioUSD(coin);
 }
 
 function formatCoinPrice(coin, currency = getCurrency(), rate = getBlueRate()) {
   if (!coin) return '';
   if (coin.status === 'sold') return 'VENDIDO';
-  if (!coin.price || String(coin.price).trim().toLowerCase() === 'consultar') {
-    return 'Consultar';
-  }
+  const ars = currency === 'ARS';
+  const actual = ars ? precioARS(coin, rate) : precioUSD(coin, rate);
+  if (!Number.isFinite(actual)) return 'Consultar';
+  const texto = ars ? formatPriceARS(actual) : formatPriceUSD(actual);
 
-  if (currency === 'ARS') {
-    const curUSD = parsePriceUSD(coin.price);
-    if (!Number.isFinite(curUSD) || curUSD <= 0) {
-      return escapeHTML(coin.price);
-    }
-    const curARS = formatPriceARS(curUSD * rate);
-
-    if (coin.original_price) {
-      const origUSD = parsePriceUSD(coin.original_price);
-      if (Number.isFinite(origUSD) && origUSD > 0) {
-        const origARS = formatPriceARS(origUSD * rate);
-        return `<span class="price-original">${origARS}</span> <span class="price-current">${curARS}</span>`;
-      }
-    }
-    return curARS;
+  const antes = parsePriceUSD(coin.original_price);
+  if (Number.isFinite(antes) && antes > 0) {
+    const tachado = ars ? formatPriceARS(roundPriceARS(antes * rate)) : formatPriceUSD(antes);
+    return `<span class="price-original">${tachado}</span> <span class="price-current">${texto}</span>`;
   }
-
-  // USD (por defecto). El dato trae punto decimal ("2.5 USD"); se muestra
-  // con coma, como se escribe acá.
-  const usd = value => escapeHTML(String(value).replace(/(\d)\.(\d)/, '$1,$2'));
-  if (coin.original_price) {
-    return `<span class="price-original">${usd(coin.original_price)}</span> <span class="price-current">${usd(coin.price)}</span>`;
-  }
-  return usd(coin.price);
+  return texto;
 }
 
 window.PopperCurrency = {
@@ -193,6 +222,8 @@ window.PopperCurrency = {
   formatPrice: formatCoinPrice,
   formatARS: formatPriceARS,
   roundARS: roundPriceARS,
+  ars: precioARS,
+  usd: precioUSD,
 };
 
 // ─── Estado de conservación ──────────────────────────────────────────────────
