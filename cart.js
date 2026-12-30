@@ -1931,7 +1931,7 @@
       const json = await res.json().catch(() => null);
       if (json && (json.success === 'true' || json.success === true)) return true;
       console.warn('PopperCart: FormSubmit no confirmó el envío', res.status, json && json.message);
-      return json ? false : 'retry';
+      return json && res.status < 500 ? false : 'retry';
     } catch (err) {
       console.warn('PopperCart: error despachando pedido vía FormSubmit', err && err.name);
       // Si se agotó el tiempo ya se esperó bastante: que elija el cliente.
