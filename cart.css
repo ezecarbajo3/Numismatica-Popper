@@ -1767,6 +1767,7 @@ html.cart-drawer-lock {
 
   .cart-back-btn {
     white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .cart-drawer__body {
@@ -1979,3 +1980,7 @@ html.cart-drawer-lock {
   overflow-wrap: anywhere;
 }
 
+
+#reopenWppBtn {
+  margin-top: 14px;
+}

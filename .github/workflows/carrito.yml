@@ -1,0 +1,30 @@
+# Hace compras de prueba en un navegador cada vez que cambia el código del sitio o
+# el catálogo. No manda mails. Si algo impide comprar, GitHub avisa por mail.
+name: Pruebas del carrito
+
+on:
+  push:
+    branches: [main]
+    paths: ["*.js", "*.css", "*.html", "coins.json", "discounts.json", "tests/**", ".github/workflows/carrito.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: carrito-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i --no-save playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/carrito.test.js
