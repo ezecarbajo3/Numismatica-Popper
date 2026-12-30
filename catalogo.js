@@ -82,7 +82,7 @@ const SORTS = [
 ];
 
 // Atajos de precio, según la moneda en la que se están viendo los precios.
-const ATAJOS_PRECIO = { USD: [5, 20, 50, 100], ARS: [10000, 30000, 75000, 150000] };
+const ATAJOS_PRECIO = { USD: [5, 20, 50, 100], ARS: [5000, 10000, 50000, 100000] };
 
 // ─── Links viejos ────────────────────────────────────────────────────────────
 
@@ -151,8 +151,9 @@ const state = {
   metales: new Set(),
   epocas: new Set(),
   estados: new Set(),
-  precioMin: null,          // siempre en dólares
+  precioMin: null,
   precioMax: null,
+  precioEn: 'USD',          // moneda en la que están precioMin y precioMax
   nuevos: false,
   orden: '',
 };
@@ -262,14 +263,12 @@ function buildGroupInfo() {
     if (!coin.group_id || coin.hidden) continue;
     let g = groupInfo.get(coin.group_id);
     if (!g) {
-      g = { count: 0, minVal: Infinity, maxVal: -Infinity, minStr: '', isNew: false, latest: 0 };
+      g = { count: 0, miembros: [], isNew: false, latest: 0 };
       groupInfo.set(coin.group_id, g);
     }
     if (coin.status !== 'sold') {
       g.count += 1;
-      const p = parsePriceUSD(coin.price);
-      if (p < g.minVal) { g.minVal = p; g.minStr = coin.price; }
-      if (p > g.maxVal) g.maxVal = p;
+      g.miembros.push(coin);
     }
     if (isNewCoin(coin)) g.isNew = true;
     const ts = Date.parse(coin.publishedAt || '');
@@ -298,10 +297,10 @@ function groupOf(coin) {
 }
 
 // Precio con el que se evalúa una tarjeta: el mínimo del grupo si hay variantes.
-function groupPrice(coin) {
+function groupPrice(coin, moneda = 'ARS') {
   const g = groupOf(coin);
-  if (g && g.count > 0) return g.minVal;
-  return parsePriceUSD(coin.price);
+  if (g && g.count > 0) return Math.min(...g.miembros.map(c => precioEn(c, moneda)));
+  return precioEn(coin, moneda);
 }
 
 function isNewCard(coin) {
@@ -412,7 +411,7 @@ const MATCHERS = {
   estados(coin) { return !state.estados.size || state.estados.has(gradeKey(coin)); },
   precio(coin) {
     if (state.precioMin == null && state.precioMax == null) return true;
-    const p = groupPrice(coin);
+    const p = groupPrice(coin, state.precioEn);
     if (!Number.isFinite(p)) return false;
     return (state.precioMin == null || p >= state.precioMin) && (state.precioMax == null || p <= state.precioMax);
   },
@@ -568,6 +567,8 @@ function readUrl() {
   });
   state.epocas = new Set(p.getAll('epoca').filter(k => EPOCAS.some(e => e.key === k)));
   state.estados = new Set(p.getAll('estado').filter(k => GRADES.some(g => g.key === k)));
+  // Sin "en=ars" los montos son dólares: así venían los links viejos.
+  state.precioEn = p.get('en') === 'ars' ? 'ARS' : 'USD';
   state.precioMin = num(p.get('desde'));
   state.precioMax = num(p.get('hasta')) || LEGACY_PRECIO[p.get('precio')] || legacy.precioMax || null;
   if (state.precioMin != null && state.precioMax != null && state.precioMin > state.precioMax) {
@@ -625,6 +626,7 @@ function buildQuery() {
   state.metales.forEach(v => p.append('metal', v));
   state.epocas.forEach(v => p.append('epoca', v));
   state.estados.forEach(v => p.append('estado', v));
+  if ((state.precioMin != null || state.precioMax != null) && state.precioEn === 'ARS') p.set('en', 'ars');
   if (state.precioMin != null) p.set('desde', String(state.precioMin));
   if (state.precioMax != null) p.set('hasta', String(state.precioMax));
   if (state.nuevos) p.set('nuevos', '1');
@@ -916,23 +918,32 @@ function origenResumen() {
 
 // ─── Precio ──────────────────────────────────────────────────────────────────
 
-// El filtro guarda dólares; el campo se muestra y se escribe en la moneda en
-// la que se están viendo los precios.
-function precioAVista(usd) {
-  if (usd == null) return '';
-  if (getCurrency() === 'ARS') return String(Math.round(usd * getBlueRate() / 100) * 100);
-  return String(Math.round(usd * 100) / 100).replace('.', ',');
+// El filtro guarda el monto en la moneda en la que se escribió (precioEn). Si se
+// está mirando en la otra, el campo muestra el equivalente.
+function montoEn(monto, moneda) {
+  if (monto == null || moneda === state.precioEn) return monto;
+  return moneda === 'ARS' ? roundPriceARS(monto * getBlueRate()) : Math.round(monto / getBlueRate() * 2) / 2;
+}
+
+function precioAVista(monto) {
+  const v = montoEn(monto, getCurrency());
+  return v == null ? '' : String(v).replace('.', ',');
 }
 
 function precioDeVista(text) {
   const n = parseFloat(String(text).replace(/\./g, getCurrency() === 'ARS' ? '' : '.').replace(',', '.'));
-  if (!(n > 0)) return null;
-  return getCurrency() === 'ARS' ? Math.round(n / getBlueRate() * 100) / 100 : n;
+  return n > 0 ? n : null;
 }
 
-function formatMonto(usd) {
-  if (getCurrency() === 'ARS') return formatPriceARS(usd * getBlueRate());
-  return `${String(Math.round(usd * 100) / 100).replace('.', ',')} USD`;
+// Pasa los dos extremos a la moneda en pantalla antes de cambiar uno.
+function precioEnPantalla() {
+  const m = getCurrency();
+  return { precioMin: montoEn(state.precioMin, m), precioMax: montoEn(state.precioMax, m), precioEn: m };
+}
+
+function formatMonto(monto) {
+  const v = montoEn(monto, getCurrency());
+  return getCurrency() === 'ARS' ? formatPriceARS(v) : formatPriceUSD(v);
 }
 
 function precioResumen() {
@@ -961,8 +972,8 @@ function campoPrecio() {
     const aplicar = () => {
       clearTimeout(precioTimer);
       const v = precioDeVista(input.value);
-      if (v === state[key]) return;
-      state[key] = v;
+      if (precioAVista(state[key]) === (v == null ? '' : String(v).replace('.', ','))) return;
+      Object.assign(state, precioEnPantalla(), { [key]: v });
       if (state.precioMin != null && state.precioMax != null && state.precioMin > state.precioMax) {
         // Al revés: se acomoda solo en vez de dejar la grilla vacía.
         [state.precioMin, state.precioMax] = [state.precioMax, state.precioMin];
@@ -987,19 +998,18 @@ function campoPrecio() {
   // Atajos: un toque y listo.
   const atajos = el('div', 'precio__atajos');
   ATAJOS_PRECIO[ars ? 'ARS' : 'USD'].forEach(monto => {
-    const usd = ars ? Math.round(monto / getBlueRate() * 100) / 100 : monto;
-    const activo = state.precioMin == null && state.precioMax != null && Math.abs(state.precioMax - usd) < 0.005;
+    const activo = state.precioMin == null && montoEn(state.precioMax, getCurrency()) === monto;
     const b = el('button', `atajo${activo ? ' is-activo' : ''}`,
       `Hasta ${ars ? `$${monto.toLocaleString('es-AR')}` : `${monto} USD`}`);
     b.type = 'button';
     b.setAttribute('aria-pressed', String(activo));
-    b.addEventListener('click', () => update(activo ? { precioMax: null } : { precioMin: null, precioMax: usd }));
+    b.addEventListener('click', () => update(activo ? { precioMax: null } : { precioMin: null, precioMax: monto, precioEn: getCurrency() }));
     atajos.appendChild(b);
   });
   wrap.appendChild(atajos);
   wrap.appendChild(el('p', 'precio__nota', ars
-    ? 'En pesos, al dólar blue del día.'
-    : 'En dólares. Podés ver todo en pesos desde el menú de arriba.'));
+    ? 'En pesos. Podés ver todo en dólares desde el menú de arriba.'
+    : 'En dólares, al blue del día. Podés ver todo en pesos desde el menú de arriba.'));
   return wrap;
 }
 
@@ -1203,36 +1213,26 @@ function syncCartButtons() {
   });
 }
 
-// Grupo de variantes: el rango de precios, cada punta redondeada para abajo
-// ("12,5-15 USD" queda "12-15 USD"). Debajo de 1 USD no se redondea (0,7
-// quedaría en 0). Si todas valen lo mismo, va el precio tal cual.
-function puntaRango(usd) {
-  return usd >= 1 ? Math.floor(usd) : usd;
-}
-
+// Grupo de variantes: el rango de precios. En dólares cada punta va redondeada
+// para abajo ("12,5-15 USD" queda "12-15 USD"), salvo debajo de 1 USD (0,7
+// quedaría en 0). En pesos van los precios tal cual.
 function formatRango(g) {
-  const lo = puntaRango(g.minVal);
-  const hi = puntaRango(g.maxVal);
+  const precios = g.miembros.map(c => precioEn(c)).filter(Number.isFinite);
+  let lo = Math.min(...precios), hi = Math.max(...precios);
   if (getCurrency() === 'ARS') {
-    const rate = getBlueRate();
-    const a = formatPriceARS(lo * rate);
-    const b = formatPriceARS(hi * rate);
-    return a === b ? a : `${a}-${b}`;
+    return lo === hi ? formatPriceARS(lo) : `${formatPriceARS(lo)}-${formatPriceARS(hi)}`;
   }
-  const fmt = n => String(n).replace('.', ',');
-  return lo === hi ? `${fmt(lo)} USD` : `${fmt(lo)}-${fmt(hi)} USD`;
+  if (lo === hi) return formatPriceUSD(lo);
+  const punta = usd => (usd >= 1 ? Math.floor(usd) : usd);
+  lo = punta(lo); hi = punta(hi);
+  return lo === hi ? formatPriceUSD(lo) : `${String(lo).replace('.', ',')}-${formatPriceUSD(hi)}`;
 }
 
 function paintCardPrice(node, coin) {
   const g = groupOf(coin);
-  if (g && g.count > 1 && coin.status !== 'sold' && Number.isFinite(g.minVal) && g.minVal !== g.maxVal) {
+  if (g && g.count > 1 && coin.status !== 'sold' && g.miembros.some(c => Number.isFinite(precioARS(c)))) {
     node.dataset.rango = coin.group_id;
     node.textContent = formatRango(g);
-    return;
-  }
-  if (g && g.count > 1 && coin.status !== 'sold' && g.minStr) {
-    // Todas las variantes al mismo precio: ese precio, sin rango.
-    paintPrice(node, { id: `g:${coin.group_id}`, price: g.minStr });
     return;
   }
   paintPrice(node, coin);

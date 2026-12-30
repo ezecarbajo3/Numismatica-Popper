@@ -87,11 +87,10 @@ function buildWhatsAppLink(coin) {
   const title   = coin.title   || "Sin título";
   const country = coin.country || "País no informado";
   let price     = coin.price   || "precio no informado";
-  if (getCurrency() === "ARS" && coin.price) {
-    const curUSD = parsePriceUSD(coin.price);
-    if (Number.isFinite(curUSD) && curUSD > 0) {
-      price = `${formatPriceARS(curUSD * getBlueRate())} (${coin.price})`;
-    }
+  if (Number.isFinite(precioARS(coin))) {
+    const ars = formatPriceARS(precioARS(coin));
+    const usd = formatPriceUSD(precioUSD(coin));
+    price = getCurrency() === "ARS" ? `${ars} (${usd})` : `${usd} (${ars})`;
   }
   const id       = coin.id || "sin id";
   const descLine = coin.description ? `\n*${coin.description}*` : "";
@@ -742,9 +741,9 @@ function renderRelacionadas(coin) {
   const section = document.getElementById("relacionadas");
   if (!section) return;
   const country = countryLabel(coin);
-  const target = parsePriceUSD(coin.price);
+  const target = precioARS(coin);
   const distance = (c) => {
-    const p = parsePriceUSD(c.price);
+    const p = precioARS(c);
     if (!Number.isFinite(p) || !Number.isFinite(target) || p <= 0 || target <= 0) return 99;
     return Math.abs(Math.log(p / target));
   };

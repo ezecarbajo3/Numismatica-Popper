@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ml_api
 import ml_bulk
 import ml_mapeos as mp
+import precios
 import ml_placa
 import ml_precios
 import ml_stock
@@ -138,10 +139,10 @@ def _subir_fotos(coin):
 COSTO_ENVIO_GRATIS = ml_precios.COSTO_ENVIO_GRATIS
 
 
-def precio_neto_igual(usd, cotizacion, margen=0.0):
+def precio_neto_igual(usd, cotizacion, margen=0.0, web_ars=None):
     """Precio ML con el que, descontada la comision (16% + fijo por tramo), queda
-    en mano lo mismo que vendiendo por la pagina (USD x blue), mas `margen`."""
-    web = usd * cotizacion
+    en mano lo mismo que vendiendo por la pagina (precio en pesos), mas `margen`."""
+    web = usd * cotizacion if web_ars is None else web_ars
     gratis = usd >= ml_bulk.UMBRAL_ENVIO_GRATIS_USD
     extra = COSTO_ENVIO_GRATIS if (gratis and COSTO_ENVIO_GRATIS) else 0
     p = ml_precios.precio_para(web * (1 + margen), extra)
@@ -186,7 +187,7 @@ def publicar(coin, cotizacion=None, dry_run=False, margen=0.0):
         except Exception as e:
             return {"ok": False, "id": cid, "motivo": f"no se pudo cotizar el blue: {e}"}
     try:
-        precio = precio_neto_igual(usd, cotizacion, margen)
+        precio = precio_neto_igual(usd, cotizacion, margen, precios.precio_ars(coin, cotizacion))
     except Exception as e:
         return {"ok": False, "id": cid, "motivo": f"no se pudo calcular el precio: {e}"}
 

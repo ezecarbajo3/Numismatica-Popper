@@ -24,7 +24,10 @@ import html
 import json
 import os
 import re
+import urllib.request
 from datetime import datetime, timezone, timedelta
+
+import precios
 
 BASE_URL = "https://numismaticapopper.com"
 REPO_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -125,6 +128,30 @@ def parse_price_usd(price):
         return None
 
 
+# Dólar blue con el que se escriben los precios en las fichas; lo carga main().
+BLUE = precios.DOLAR_REF
+
+
+def leer_blue():
+    """Misma cotización que cart.js. Si no responde, el dólar de referencia: la ficha
+    igual muestra el precio al día apenas carga el JavaScript."""
+    try:
+        req = urllib.request.Request("https://dolarapi.com/v1/dolares/blue",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            venta = float(json.load(r)["venta"])
+        if 100 < venta < 100000:
+            return venta
+    except Exception as e:
+        print(f"Aviso: sin cotización ({e}); se usa ${precios.DOLAR_REF}")
+    return precios.DOLAR_REF
+
+
+def price_text(coin):
+    price = precios.precio_ars(coin, BLUE)
+    return "Consultar" if price is None else precios.formato_ars(price)
+
+
 def format_price_number(value):
     return f"{value:.2f}".rstrip("0").rstrip(".")
 
@@ -192,16 +219,16 @@ def meta_description(coin, sold):
     if sold:
         parts.append("Vendida. Mirá monedas similares en el catálogo.")
     else:
-        price = parse_price_usd(coin.get("price"))
+        price = precios.precio_ars(coin, BLUE)
         if price is not None:
-            parts.append(f"{format_price_number(price)} USD.")
+            parts.append(f"{precios.formato_ars(price)}.")
         parts.append("Comprá online con envío a todo el país.")
     return truncate(" ".join(parts), META_DESC_MAX)
 
 
 def og_description(coin):
-    # Sin cambios respecto de la versión anterior: así se ve en WhatsApp.
-    return f"{coin.get('country', '')} · {coin.get('price', 'Consultar')}".strip(" ·")
+    # Así se ve en WhatsApp.
+    return f"{coin.get('country', '')} · {price_text(coin)}".strip(" ·")
 
 
 def json_ld(coin, page_url, sold):
@@ -237,13 +264,13 @@ def json_ld(coin, page_url, sold):
     if props:
         product["additionalProperty"] = props
 
-    price = parse_price_usd(coin.get("price"))
+    price = precios.precio_ars(coin, BLUE)
     if price is not None:
         product["offers"] = {
             "@type": "Offer",
             "url": page_url,
-            "priceCurrency": "USD",
-            "price": format_price_number(price),
+            "priceCurrency": "ARS",
+            "price": str(price),
             "availability": "https://schema.org/SoldOut" if sold else "https://schema.org/InStock",
             "itemCondition": "https://schema.org/UsedCondition",
             "seller": {"@type": "Organization", "name": SITE_NAME},
@@ -314,7 +341,7 @@ def prerendered_detail(coin, visible, sold):
             f'        <p class="detail-description">{body}</p>\n'
         )
 
-    price = "Vendida" if sold else esc(coin.get("price") or "Consultar")
+    price = "Vendida" if sold else esc(price_text(coin))
 
     return (
         '<div class="detail-row">\n'
@@ -422,6 +449,8 @@ Sitemap: {BASE_URL}/sitemap.xml
 
 
 def main():
+    global BLUE
+    BLUE = leer_blue()
     with open(os.path.join(REPO_DIR, "coins.json"), encoding="utf-8") as f:
         coins = json.load(f)
 

@@ -47,6 +47,7 @@ import openpyxl
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ml_mapeos as mp
+import precios
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 " \
      "(KHTML, like Gecko) Chrome/122.0 Safari/537.36"
@@ -204,9 +205,9 @@ def techo_mil(x):
     return int(math.ceil(x / 1000.0)) * 1000
 
 
-def calcular_precio(usd, cotiz):
+def calcular_precio(usd, cotiz, web_ars=None):
     """Devuelve un dict con todo el detalle del precio de la moneda."""
-    precio_web_ars = usd * cotiz
+    precio_web_ars = usd * cotiz if web_ars is None else web_ars
     envio_gratis = usd >= UMBRAL_ENVIO_GRATIS_USD
     p = precio_web_ars * MARKUP + FIJO_ARS
     if envio_gratis:
@@ -334,7 +335,7 @@ def main():
             titulos_largos.append((str(c["id"]), len(titulo), titulo))
             excluidas.append((str(c["id"]), "titulo > 60 caracteres (revisar a mano)"))
             continue
-        precio = calcular_precio(precio_usd(c), cotiz)
+        precio = calcular_precio(precio_usd(c), cotiz, precios.precio_ars(c, cotiz))
         if precio["corregido"]:
             correcciones.append((str(c["id"]), titulo, precio["precio_original"],
                                  precio["precio_ml"],

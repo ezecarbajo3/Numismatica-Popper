@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const key = li.dataset.grado;
       const pool = candidatas.filter(c => String(c.grade_short || '').trim().toUpperCase() === key);
       if (!pool.length) return;
-      const coin = pool.sort((a, b) => parsePriceUSD(b.price) - parsePriceUSD(a.price))[0];
+      const coin = pool.sort((a, b) => precioARS(b) - precioARS(a))[0];
       const link = li.querySelector('.grado__ejemplo');
       link.href = `detalle.html?id=${encodeURIComponent(coin.id)}`;
       const img = el('img', 'fundido');

@@ -23,10 +23,10 @@ const CHICO = { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch:
 const ACOSTADO = { viewport: { width: 667, height: 375 }, isMobile: true, hasTouch: true };
 
 const MONEDAS = [
-  { id: 'T1', title: '1 Peso 1960', country: 'Argentina', year: '1960', price: '2.5 USD', metal: 'Níquel', grade_short: 'EX', images: ['images/T1A.jpeg'] },
-  { id: 'T2', title: '5 "Francos" 1873 <b>', country: 'Francia', year: '1873', price: '60 USD', metal: 'Plata', grade_short: 'MB', images: ['images/T2A.jpeg'], cantidad: 1 },
-  { id: 'T3', title: 'Cartoncitos', country: 'Insumos', price: '1 USD', images: ['images/T3A.jpeg'], cantidad: 5 },
-  { id: 77, title: '10 Centavos 1950', country: 'Argentina', year: '1950', price: '3 USD', images: ['images/77A.jpeg'] },
+  { id: 'T1', title: '1 Peso 1960', country: 'Argentina', year: '1960', price: '2.5 USD', price_ars: 3800, metal: 'Níquel', grade_short: 'EX', images: ['images/T1A.jpeg'] },
+  { id: 'T2', title: '5 "Francos" 1873 <b>', country: 'Francia', year: '1873', price: '60 USD', price_ars: 90000, price_ars_ref: 1500, metal: 'Plata', grade_short: 'MB', images: ['images/T2A.jpeg'], cantidad: 1 },
+  { id: 'T3', title: 'Cartoncitos', country: 'Insumos', price: '1 USD', price_ars: 1500, images: ['images/T3A.jpeg'], cantidad: 5 },
+  { id: 77, title: '10 Centavos 1950', country: 'Argentina', year: '1950', price: '3 USD', price_ars: 4500, images: ['images/77A.jpeg'] },
   { id: 'T4', title: '20 Pesos 1910', country: 'Argentina', year: '1910', price: 'Consultar', images: ['images/T4A.jpeg'] },
 ];
 const CODIGOS = {
@@ -213,7 +213,7 @@ prueba('cantidades: suma, tope de stock y total', async m => {
   await m.p.click('#cartStartCheckoutBtn'); await completar(m, 'acumular'); await seguir(m);
   assert.strictEqual((await total(m)).trim(), ars(6000));
   await m.p.click('#confirmAndPayBtn'); await confirmado(m);
-  assert.match(m.mails[0].Moneda, /4 × 1 USD/);
+  assert.match(m.mails[0].Moneda, /4 × \$1\.500/);
 });
 
 prueba('quitar piezas y vaciar', async m => {
@@ -325,7 +325,7 @@ prueba('se vendió todo: avisa y vuelve al carrito vacío', async m => {
   assert.match(await texto(m, '.cart-notice'), /ya no está disponible/);
 });
 prueba('cambió el precio: avisa antes de confirmar', async m => {
-  await aPago(m, ['T1'], 'acumular'); m.monedas[0].price = '4 USD';
+  await aPago(m, ['T1'], 'acumular'); m.monedas[0].price = '4 USD'; m.monedas[0].price_ars = 6000;
   await m.p.click('#confirmAndPayBtn'); await m.p.waitForSelector(D + '.cart-notice');
   assert.strictEqual((await total(m)).trim(), ars(6000));
   await m.p.click('#confirmAndPayBtn'); await confirmado(m);
@@ -348,6 +348,11 @@ for (const c of [null, 0, 'x', 999999]) {
     assert.match(m.mails[0]['Cotización usada'], /REFERENCIAL/);
   });
 }
+prueba('sin cotización, una pieza cara no sale más barata que su precio cargado', async m => {
+  m.cotizacion = null;
+  await aPago(m, ['T5'], 'acumular');
+  assert.strictEqual((await total(m)).trim(), ars(170000));
+}, { monedas: [...MONEDAS, { id: 'T5', title: '1 Dólar 1890', country: 'Estados Unidos', year: '1890', price: '100 USD', price_ars: 170000, price_ars_ref: 1700, images: ['images/T5A.jpeg'] }] });
 prueba('la cotización cambia mientras se envía: el mail lleva el total que se vio', async m => {
   await aPago(m, ['T2'], 'acumular');
   const visto = (await total(m)).trim();

@@ -52,7 +52,7 @@ Estado → Precio → Novedades. Todo vive en la URL:
     ?origen=argentina   ?origen=mundo   ?seccion=Patria
     ?continente=Europa  ?pais=Francia   (se pueden repetir y combinar)
     ?metal=Plata  ?epoca=antes-1900|1900-1949|1950-1999|2000  ?estado=SC
-    ?desde=10&hasta=50 (siempre en dólares)  ?nuevos=1  ?q=texto  ?orden=precio
+    ?desde=5000&hasta=20000&en=ars (pesos; sin en=ars son dólares)  ?nuevos=1  ?q=texto  ?orden=precio
 
 Los links viejos (?cat=argentina, ?cat=plata, ?precio=5-20, ?tipo=…) se siguen
 entendiendo: CAT_LEGACY y TIPO_LEGACY los traducen. Un país nuevo que no esté en
@@ -81,6 +81,8 @@ CONTINENTS (categorias.js) aparece bajo "Otros": conviene sumarlo a su lista.
 - `stamp_published.py`     — sella la fecha de alta (publishedAt) para el cartel "NUEVO".
                              `python3 stamp_published.py 1043 1044` o `--from 1019`.
 - `validate_grades.py`     — verifica grade/grade_short. Correr tras tocar grados.
+- `precios.py`     — la regla de precios: mandan los pesos (`price_ars`), fijos por debajo de
+                     $10.000 y atados al blue de ahí en más. Repetida en common.js (precioARS).
 - `ml_*.py`, `ngc_precios.py` — herramientas de MercadoLibre y precios (no son del sitio).
 
 ## Cómo cargar una moneda
