@@ -28429,7 +28429,9 @@
     "peso": "10",
     "diametro": "30",
     "description": "",
-    "publishedAt": "2026-12-29T17:17:03.369285+00:00"
+    "publishedAt": "2026-12-29T17:17:03.369285+00:00",
+    "status": "sold",
+    "soldAt": "2026-12-30T13:05:13.077336+00:00"
   },
   {
     "id": "R40",
@@ -28546,7 +28548,9 @@
     "diametro": "26.5",
     "description": "Annie Jump Cannon",
     "publishedAt": "2026-12-29T17:17:03.369285+00:00",
-    "commemorates": "Annie Jump Cannon"
+    "commemorates": "Annie Jump Cannon",
+    "status": "sold",
+    "soldAt": "2026-12-30T13:05:13.077336+00:00"
   },
   {
     "id": "G15",
@@ -28626,7 +28630,9 @@
     "diametro": "24.3",
     "description": "James Madison",
     "publishedAt": "2026-12-29T17:17:03.369285+00:00",
-    "commemorates": "James Madison"
+    "commemorates": "James Madison",
+    "status": "sold",
+    "soldAt": "2026-12-30T13:05:13.077336+00:00"
   },
   {
     "id": "R41",
@@ -28646,6 +28652,8 @@
     "diametro": "22",
     "description": "Vladivostok - Ceca СПМД (San Petersburgo) - Hermosa pátina",
     "publishedAt": "2026-12-29T17:17:03.369285+00:00",
-    "commemorates": "Vladivostok"
+    "commemorates": "Vladivostok",
+    "status": "sold",
+    "soldAt": "2026-12-30T13:05:13.077336+00:00"
   }
 ]
