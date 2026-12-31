@@ -21,8 +21,8 @@
   const DOLAR_API_URL = 'https://dolarapi.com/v1/dolares/blue';
   const DOLAR_FALLBACK_VENTA = 1495;
   const SHIPPING_PARQUE_ARS = 1000;
-  const SHIPPING_SUCURSAL_ARS = 8500;
-  const SHIPPING_DOMICILIO_ARS = 11500;
+  const SHIPPING_SUCURSAL_ARS = 10000;
+  const SHIPPING_DOMICILIO_ARS = 14000;
   const WHATSAPP_NUMBER = '5492235429132';
   const WHATSAPP_DISPLAY = '+54 9 223 542-9132';
   const FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/numismaticapopper@gmail.com';
