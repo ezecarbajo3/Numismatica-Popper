@@ -130,7 +130,7 @@ const ars = n => '$' + n.toLocaleString('es-AR');
 const pruebas = [];
 const prueba = (nombre, fn, opts) => pruebas.push({ nombre, fn, opts });
 
-const ENVIO = { parque: 1000, sucursal: 8500, domicilio: 11500, acumular: 0 };
+const ENVIO = { parque: 1000, sucursal: 10000, domicilio: 14000, acumular: 0 };
 for (const [disp, pantalla] of [['compu', PC], ['celular', CELU], ['celular chico', CHICO], ['celular acostado', ACOSTADO]]) {
   for (const entrega of Object.keys(ENVIO)) {
     for (const medio of ['pesos', 'usd', 'deposito_mp']) {
@@ -364,7 +364,7 @@ for (const modo of ['corte', 'html', 'rechazo', 'error500']) {
     const link = m.p.locator('#fallbackWppBtn'); await link.waitFor();
     assert.ok(await link.evaluate(e => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }), 'el botón de WhatsApp tiene que quedar a la vista');
     const msg = new URL(await link.getAttribute('href')).searchParams.get('text');
-    for (const x of ['T1', 'T2', JUAN.nombre, JUAN.dir, 'Rosario', JUAN.dni, 'Pesos', ars(105300)]) assert.ok(msg.includes(x), `falta ${x} en el WhatsApp`);
+    for (const x of ['T1', 'T2', JUAN.nombre, JUAN.dir, 'Rosario', JUAN.dni, 'Pesos', ars(107800)]) assert.ok(msg.includes(x), `falta ${x} en el WhatsApp`);
     assert.strictEqual((await guardado(m)).length, 2);
     await link.click();
     await confirmado(m); // ve los datos para pagar
