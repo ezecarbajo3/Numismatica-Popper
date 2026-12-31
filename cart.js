@@ -19,12 +19,15 @@
   const RATE_CACHE_KEY = 'popper_blue_rate_v1';
   const DRAFT_KEY = 'popper_checkout_draft_v1';
   const DOLAR_API_URL = 'https://dolarapi.com/v1/dolares/blue';
-  const DOLAR_FALLBACK_VENTA = 1495;
+  const DOLAR_FALLBACK_VENTA = 1700; // igual que DOLAR_REF en common.js
   const SHIPPING_PARQUE_ARS = 1000;
   const SHIPPING_SUCURSAL_ARS = 10000;
   const SHIPPING_DOMICILIO_ARS = 14000;
   const WHATSAPP_NUMBER = '5492235429132';
   const WHATSAPP_DISPLAY = '+54 9 223 542-9132';
+  // Dirección /exec de pedidos_gmail.gs (Gmail de la tienda). Vacía = solo FormSubmit.
+  const GMAIL_ENDPOINT = '';
+  const GMAIL_TIMEOUT_MS = 20000;
   const FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/numismaticapopper@gmail.com';
   const FORMSUBMIT_NATIVE_ENDPOINT = 'https://formsubmit.co/numismaticapopper@gmail.com';
   const DISCOUNTS_URL = 'discounts.json';
@@ -1909,11 +1912,36 @@
   // ─── Envío por correo vía FormSubmit ───────────────────────────────────────
   // Un corte de un segundo no tiene que costar una venta: si la conexión falla se
   // reintenta una vez sola. El número de pedido es el mismo, así un doble se nota.
+  // Primero sale por el Gmail de la tienda; FormSubmit queda de respaldo.
   async function dispatchOrderEmail(snap) {
+    if (GMAIL_ENDPOINT && await sendOrderGmail(snap)) return true;
     const first = await sendOrderEmail(snap);
     if (first !== 'retry') return first;
     await new Promise(resolve => setTimeout(resolve, ORDER_RETRY_MS));
     return (await sendOrderEmail(snap)) === true;
+  }
+
+  async function sendOrderGmail(snap) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), GMAIL_TIMEOUT_MS);
+    try {
+      // text/plain a propósito: con application/json el navegador manda antes un
+      // OPTIONS que Apps Script no contesta.
+      const res = await fetch(GMAIL_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(buildOrderPayload(snap)),
+        signal: controller.signal,
+      });
+      const json = await res.json();
+      if (json && json.success === true) return true;
+      console.warn('PopperCart: Gmail no confirmó el envío', json && json.message);
+    } catch (err) {
+      console.warn('PopperCart: error despachando pedido vía Gmail', err && err.name);
+    } finally {
+      clearTimeout(timeoutId);
+    }
+    return false;
   }
 
   // true: salió · false: no salió · 'retry': falla pasajera, vale la pena reintentar.
